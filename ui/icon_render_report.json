@@ -1,864 +1,930 @@
 {
-	"failures": [],
-	"rendered": [
-		{
-			"alpha_bounds": [
-				49,
-				126,
-				440,
-				242
-			],
-			"height": 512,
-			"id": "weapon_arrow",
-			"image": "assets/ui/eternal_items/weapon_arrow.png",
-			"model": "assets/equipment/weapons/Arrow.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				97,
-				52,
-				280,
-				427
-			],
-			"height": 512,
-			"id": "weapon_axe",
-			"image": "assets/ui/eternal_items/weapon_axe.png",
-			"model": "assets/equipment/weapons/Axe.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				86,
-				47,
-				320,
-				414
-			],
-			"height": 512,
-			"id": "weapon_axe_double",
-			"image": "assets/ui/eternal_items/weapon_axe_double.png",
-			"model": "assets/equipment/weapons/Axe_Double.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				47,
-				43,
-				306,
-				430
-			],
-			"height": 512,
-			"id": "weapon_axe_small",
-			"image": "assets/ui/eternal_items/weapon_axe_small.png",
-			"model": "assets/equipment/weapons/Axe_Small.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				147,
-				38,
-				294,
-				415
-			],
-			"height": 512,
-			"id": "weapon_bow_evil",
-			"image": "assets/ui/eternal_items/weapon_bow_evil.png",
-			"model": "assets/equipment/weapons/Bow_Evil.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				127,
-				31,
-				325,
-				426
-			],
-			"height": 512,
-			"id": "weapon_bow_golden",
-			"image": "assets/ui/eternal_items/weapon_bow_golden.png",
-			"model": "assets/equipment/weapons/Bow_Golden.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				133,
-				31,
-				316,
-				415
-			],
-			"height": 512,
-			"id": "weapon_bow_wooden",
-			"image": "assets/ui/eternal_items/weapon_bow_wooden.png",
-			"model": "assets/equipment/weapons/Bow_Wooden.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				120,
-				31,
-				329,
-				415
-			],
-			"height": 512,
-			"id": "weapon_bow_wooden2",
-			"image": "assets/ui/eternal_items/weapon_bow_wooden2.png",
-			"model": "assets/equipment/weapons/Bow_Wooden2.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				111,
-				41,
-				292,
-				432
-			],
-			"height": 512,
-			"id": "weapon_claymore",
-			"image": "assets/ui/eternal_items/weapon_claymore.png",
-			"model": "assets/equipment/weapons/Claymore.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				98,
-				57,
-				315,
-				405
-			],
-			"height": 512,
-			"id": "weapon_dagger",
-			"image": "assets/ui/eternal_items/weapon_dagger.png",
-			"model": "assets/equipment/weapons/Dagger.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				117,
-				51,
-				286,
-				415
-			],
-			"height": 512,
-			"id": "weapon_dagger_2",
-			"image": "assets/ui/eternal_items/weapon_dagger_2.png",
-			"model": "assets/equipment/weapons/Dagger_2.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				44,
-				35,
-				343,
-				407
-			],
-			"height": 512,
-			"id": "weapon_hammer_double",
-			"image": "assets/ui/eternal_items/weapon_hammer_double.png",
-			"model": "assets/equipment/weapons/Hammer_Double.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				79,
-				36,
-				279,
-				420
-			],
-			"height": 512,
-			"id": "weapon_hammer_small",
-			"image": "assets/ui/eternal_items/weapon_hammer_small.png",
-			"model": "assets/equipment/weapons/Hammer_Small.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				42,
-				85,
-				277,
-				384
-			],
-			"height": 512,
-			"id": "weapon_scythe",
-			"image": "assets/ui/eternal_items/weapon_scythe.png",
-			"model": "assets/equipment/weapons/Scythe.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				119,
-				59,
-				277,
-				340
-			],
-			"height": 512,
-			"id": "weapon_shield_celtic_golden",
-			"image": "assets/ui/eternal_items/weapon_shield_celtic_golden.png",
-			"model": "assets/equipment/weapons/Shield_Celtic_Golden.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				108,
-				62,
-				275,
-				390
-			],
-			"height": 512,
-			"id": "weapon_shield_heater",
-			"image": "assets/ui/eternal_items/weapon_shield_heater.png",
-			"model": "assets/equipment/weapons/Shield_Heater.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				112,
-				61,
-				271,
-				389
-			],
-			"height": 512,
-			"id": "weapon_shield_heater_2",
-			"image": "assets/ui/eternal_items/weapon_shield_heater_2.png",
-			"model": "assets/equipment/weapons/Shield_Heater_2.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				83,
-				76,
-				329,
-				368
-			],
-			"height": 512,
-			"id": "weapon_shield_round",
-			"image": "assets/ui/eternal_items/weapon_shield_round.png",
-			"model": "assets/equipment/weapons/Shield_Round.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				83,
-				76,
-				329,
-				368
-			],
-			"height": 512,
-			"id": "weapon_shield_round_2",
-			"image": "assets/ui/eternal_items/weapon_shield_round_2.png",
-			"model": "assets/equipment/weapons/Shield_Round_2.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				104,
-				33,
-				311,
-				447
-			],
-			"height": 512,
-			"id": "weapon_spear",
-			"image": "assets/ui/eternal_items/weapon_spear.png",
-			"model": "assets/equipment/weapons/Spear.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				113,
-				46,
-				296,
-				425
-			],
-			"height": 512,
-			"id": "weapon_sword",
-			"image": "assets/ui/eternal_items/weapon_sword.png",
-			"model": "assets/equipment/weapons/Sword.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				101,
-				53,
-				307,
-				411
-			],
-			"height": 512,
-			"id": "weapon_sword_2",
-			"image": "assets/ui/eternal_items/weapon_sword_2.png",
-			"model": "assets/equipment/weapons/Sword_2.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				111,
-				41,
-				302,
-				438
-			],
-			"height": 512,
-			"id": "weapon_sword_big",
-			"image": "assets/ui/eternal_items/weapon_sword_big.png",
-			"model": "assets/equipment/weapons/Sword_Big.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				113,
-				44,
-				298,
-				432
-			],
-			"height": 512,
-			"id": "weapon_sword_golden",
-			"image": "assets/ui/eternal_items/weapon_sword_golden.png",
-			"model": "assets/equipment/weapons/Sword_Golden.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				47,
-				83,
-				393,
-				324
-			],
-			"height": 512,
-			"id": "prop_anvil",
-			"image": "assets/ui/eternal_items/prop_anvil.png",
-			"model": "assets/props/Exports/glTF/Anvil.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				56,
-				48,
-				370,
-				406
-			],
-			"height": 512,
-			"id": "prop_axe_bronze",
-			"image": "assets/ui/eternal_items/prop_axe_bronze.png",
-			"model": "assets/props/Exports/glTF/Axe_Bronze.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				125,
-				76,
-				277,
-				370
-			],
-			"height": 512,
-			"id": "prop_bag",
-			"image": "assets/ui/eternal_items/prop_bag.png",
-			"model": "assets/props/Exports/glTF/Bag.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				121,
-				60,
-				270,
-				396
-			],
-			"height": 512,
-			"id": "prop_barrel",
-			"image": "assets/ui/eternal_items/prop_barrel.png",
-			"model": "assets/props/Exports/glTF/Barrel.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				121,
-				60,
-				270,
-				396
-			],
-			"height": 512,
-			"id": "prop_barrel_apples",
-			"image": "assets/ui/eternal_items/prop_barrel_apples.png",
-			"model": "assets/props/Exports/glTF/Barrel_Apples.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				23,
-				130,
-				466,
-				257
-			],
-			"height": 512,
-			"id": "prop_book_5",
-			"image": "assets/ui/eternal_items/prop_book_5.png",
-			"model": "assets/props/Exports/glTF/Book_5.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				24,
-				136,
-				465,
-				247
-			],
-			"height": 512,
-			"id": "prop_book_7",
-			"image": "assets/ui/eternal_items/prop_book_7.png",
-			"model": "assets/props/Exports/glTF/Book_7.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				139,
-				24,
-				243,
-				460
-			],
-			"height": 512,
-			"id": "prop_book_simplified_single",
-			"image": "assets/ui/eternal_items/prop_book_simplified_single.png",
-			"model": "assets/props/Exports/glTF/Book_Simplified_Single.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				115,
-				65,
-				298,
-				387
-			],
-			"height": 512,
-			"id": "prop_bottle_1",
-			"image": "assets/ui/eternal_items/prop_bottle_1.png",
-			"model": "assets/props/Exports/glTF/Bottle_1.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				85,
-				79,
-				326,
-				331
-			],
-			"height": 512,
-			"id": "prop_bucket_metal",
-			"image": "assets/ui/eternal_items/prop_bucket_metal.png",
-			"model": "assets/props/Exports/glTF/Bucket_Metal.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				103,
-				104,
-				299,
-				307
-			],
-			"height": 512,
-			"id": "prop_bucket_wooden_1",
-			"image": "assets/ui/eternal_items/prop_bucket_wooden_1.png",
-			"model": "assets/props/Exports/glTF/Bucket_Wooden_1.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				96,
-				49,
-				289,
-				368
-			],
-			"height": 512,
-			"id": "prop_carrot",
-			"image": "assets/ui/eternal_items/prop_carrot.png",
-			"model": "assets/props/Exports/glTF/Carrot.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				71,
-				43,
-				358,
-				417
-			],
-			"height": 512,
-			"id": "prop_chalice",
-			"image": "assets/ui/eternal_items/prop_chalice.png",
-			"model": "assets/props/Exports/glTF/Chalice.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				32,
-				104,
-				448,
-				333
-			],
-			"height": 512,
-			"id": "prop_chest_wood",
-			"image": "assets/ui/eternal_items/prop_chest_wood.png",
-			"model": "assets/props/Exports/glTF/Chest_Wood.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				91,
-				67,
-				330,
-				378
-			],
-			"height": 512,
-			"id": "prop_coin",
-			"image": "assets/ui/eternal_items/prop_coin.png",
-			"model": "assets/props/Exports/glTF/Coin.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				101,
-				182,
-				303,
-				184
-			],
-			"height": 512,
-			"id": "prop_coin_pile",
-			"image": "assets/ui/eternal_items/prop_coin_pile.png",
-			"model": "assets/props/Exports/glTF/Coin_Pile.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				54,
-				39,
-				406,
-				434
-			],
-			"height": 512,
-			"id": "prop_crate_wooden",
-			"image": "assets/ui/eternal_items/prop_crate_wooden.png",
-			"model": "assets/props/Exports/glTF/Crate_Wooden.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				63,
-				171,
-				372,
-				171
-			],
-			"height": 512,
-			"id": "prop_key_gold",
-			"image": "assets/ui/eternal_items/prop_key_gold.png",
-			"model": "assets/props/Exports/glTF/Key_Gold.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				104,
-				166,
-				347,
-				173
-			],
-			"height": 512,
-			"id": "prop_key_metal",
-			"image": "assets/ui/eternal_items/prop_key_metal.png",
-			"model": "assets/props/Exports/glTF/Key_Metal.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				88,
-				57,
-				321,
-				393
-			],
-			"height": 512,
-			"id": "prop_mug",
-			"image": "assets/ui/eternal_items/prop_mug.png",
-			"model": "assets/props/Exports/glTF/Mug.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				131,
-				54,
-				244,
-				401
-			],
-			"height": 512,
-			"id": "prop_pickaxe_bronze",
-			"image": "assets/ui/eternal_items/prop_pickaxe_bronze.png",
-			"model": "assets/props/Exports/glTF/Pickaxe_Bronze.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				117,
-				77,
-				278,
-				360
-			],
-			"height": 512,
-			"id": "prop_potion_1",
-			"image": "assets/ui/eternal_items/prop_potion_1.png",
-			"model": "assets/props/Exports/glTF/Potion_1.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				129,
-				86,
-				281,
-				350
-			],
-			"height": 512,
-			"id": "prop_potion_2",
-			"image": "assets/ui/eternal_items/prop_potion_2.png",
-			"model": "assets/props/Exports/glTF/Potion_2.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				126,
-				79,
-				260,
-				359
-			],
-			"height": 512,
-			"id": "prop_potion_4",
-			"image": "assets/ui/eternal_items/prop_potion_4.png",
-			"model": "assets/props/Exports/glTF/Potion_4.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				74,
-				69,
-				391,
-				364
-			],
-			"height": 512,
-			"id": "prop_pouch_large",
-			"image": "assets/ui/eternal_items/prop_pouch_large.png",
-			"model": "assets/props/Exports/glTF/Pouch_Large.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				73,
-				199,
-				371,
-				139
-			],
-			"height": 512,
-			"id": "prop_rope_1",
-			"image": "assets/ui/eternal_items/prop_rope_1.png",
-			"model": "assets/props/Exports/glTF/Rope_1.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				24,
-				145,
-				440,
-				213
-			],
-			"height": 512,
-			"id": "prop_scroll_1",
-			"image": "assets/ui/eternal_items/prop_scroll_1.png",
-			"model": "assets/props/Exports/glTF/Scroll_1.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				47,
-				145,
-				421,
-				215
-			],
-			"height": 512,
-			"id": "prop_scroll_2",
-			"image": "assets/ui/eternal_items/prop_scroll_2.png",
-			"model": "assets/props/Exports/glTF/Scroll_2.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				126,
-				63,
-				305,
-				363
-			],
-			"height": 512,
-			"id": "prop_shield_wooden",
-			"image": "assets/ui/eternal_items/prop_shield_wooden.png",
-			"model": "assets/props/Exports/glTF/Shield_Wooden.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				116,
-				49,
-				288,
-				420
-			],
-			"height": 512,
-			"id": "prop_sword_bronze",
-			"image": "assets/ui/eternal_items/prop_sword_bronze.png",
-			"model": "assets/props/Exports/glTF/Sword_Bronze.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				87,
-				95,
-				324,
-				320
-			],
-			"height": 512,
-			"id": "prop_torch_metal",
-			"image": "assets/ui/eternal_items/prop_torch_metal.png",
-			"model": "assets/props/Exports/glTF/Torch_Metal.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				77,
-				82,
-				380,
-				391
-			],
-			"height": 512,
-			"id": "prop_whetstone",
-			"image": "assets/ui/eternal_items/prop_whetstone.png",
-			"model": "assets/props/Exports/glTF/Whetstone.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				47,
-				127,
-				418,
-				255
-			],
-			"height": 512,
-			"id": "loot_bone",
-			"image": "assets/ui/eternal_items/loot_bone.png",
-			"model": "assets/props/rpg/Bone.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				113,
-				83,
-				284,
-				376
-			],
-			"height": 512,
-			"id": "loot_skull",
-			"image": "assets/ui/eternal_items/loot_skull.png",
-			"model": "assets/props/rpg/Skull.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				73,
-				60,
-				366,
-				392
-			],
-			"height": 512,
-			"id": "loot_crystal",
-			"image": "assets/ui/eternal_items/loot_crystal.png",
-			"model": "assets/props/rpg/Crystal1.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				25,
-				106,
-				460,
-				336
-			],
-			"height": 512,
-			"id": "loot_gold_ingots",
-			"image": "assets/ui/eternal_items/loot_gold_ingots.png",
-			"model": "assets/props/rpg/Gold_Ingots.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				83,
-				69,
-				346,
-				381
-			],
-			"height": 512,
-			"id": "ring_guardian",
-			"image": "assets/ui/eternal_items/ring_guardian.png",
-			"model": "assets/props/rpg/Ring1.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				104,
-				55,
-				328,
-				399
-			],
-			"height": 512,
-			"id": "amulet_wanderer",
-			"image": "assets/ui/eternal_items/amulet_wanderer.png",
-			"model": "assets/props/rpg/Necklace1.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				89,
-				105,
-				334,
-				291
-			],
-			"height": 512,
-			"id": "relic_guardian_crown",
-			"image": "assets/ui/eternal_items/relic_guardian_crown.png",
-			"model": "assets/props/rpg/Crown.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				83,
-				44,
-				336,
-				418
-			],
-			"height": 512,
-			"id": "quest_parchment_map",
-			"image": "assets/ui/eternal_items/quest_parchment_map.png",
-			"model": "assets/props/rpg/Parchment.glb",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				110,
-				70,
-				303,
-				357
-			],
-			"height": 512,
-			"id": "res_herb",
-			"image": "assets/ui/eternal_items/res_herb.png",
-			"model": "assets/nature/glTF/Flower_4_Single.gltf",
-			"width": 512
-		},
-		{
-			"alpha_bounds": [
-				116,
-				155,
-				302,
-				243
-			],
-			"height": 512,
-			"id": "res_mushroom",
-			"image": "assets/ui/eternal_items/res_mushroom.png",
-			"model": "assets/nature/glTF/Mushroom_Common.gltf",
-			"width": 512
-		}
-	],
-	"resolution": 512
+  "failures": [],
+  "rendered": [
+    {
+      "alpha_bounds": [
+        49,
+        126,
+        440,
+        242
+      ],
+      "height": 512,
+      "id": "weapon_arrow",
+      "image": "assets/ui/eternal_items/weapon_arrow.png",
+      "model": "assets/equipment/weapons/Arrow.glb",
+      "width": 512,
+      "sha256": "83474a619503b05d079bf30d5aa74480ea5f5c8d95de40bd66549cdfed70a068"
+    },
+    {
+      "alpha_bounds": [
+        97,
+        52,
+        280,
+        427
+      ],
+      "height": 512,
+      "id": "weapon_axe",
+      "image": "assets/ui/eternal_items/weapon_axe.png",
+      "model": "assets/equipment/weapons/Axe.glb",
+      "width": 512,
+      "sha256": "9883ba7c5663809a2c7d36cde48a37a1e5fb449f0c2ca60448287fe654af550e"
+    },
+    {
+      "alpha_bounds": [
+        86,
+        47,
+        320,
+        414
+      ],
+      "height": 512,
+      "id": "weapon_axe_double",
+      "image": "assets/ui/eternal_items/weapon_axe_double.png",
+      "model": "assets/equipment/weapons/Axe_Double.glb",
+      "width": 512,
+      "sha256": "0fdfbf126362a062386114c2fe90094c12f6be54ddabdf3030359137099eb458"
+    },
+    {
+      "alpha_bounds": [
+        47,
+        43,
+        306,
+        430
+      ],
+      "height": 512,
+      "id": "weapon_axe_small",
+      "image": "assets/ui/eternal_items/weapon_axe_small.png",
+      "model": "assets/equipment/weapons/Axe_Small.glb",
+      "width": 512,
+      "sha256": "ba52ed1ed9a07b6476648784d059a53a1cea14cc9b343ecbc39f31951477e69f"
+    },
+    {
+      "alpha_bounds": [
+        147,
+        38,
+        294,
+        415
+      ],
+      "height": 512,
+      "id": "weapon_bow_evil",
+      "image": "assets/ui/eternal_items/weapon_bow_evil.png",
+      "model": "assets/equipment/weapons/Bow_Evil.glb",
+      "width": 512,
+      "sha256": "471c660da81d9f15d6cc09230d37262846e9c15f6a3c5a2bfc30d91b3673dfa5"
+    },
+    {
+      "alpha_bounds": [
+        127,
+        31,
+        325,
+        426
+      ],
+      "height": 512,
+      "id": "weapon_bow_golden",
+      "image": "assets/ui/eternal_items/weapon_bow_golden.png",
+      "model": "assets/equipment/weapons/Bow_Golden.glb",
+      "width": 512,
+      "sha256": "23fb4ace6350cb0a6b29888acedbed7ec3d000a82b69a3624f6bd5fedfe923a7"
+    },
+    {
+      "alpha_bounds": [
+        133,
+        31,
+        316,
+        415
+      ],
+      "height": 512,
+      "id": "weapon_bow_wooden",
+      "image": "assets/ui/eternal_items/weapon_bow_wooden.png",
+      "model": "assets/equipment/weapons/Bow_Wooden.glb",
+      "width": 512,
+      "sha256": "6b43cfd6cc8e7366290336a946e668f34fe0f4f269c7bfa228991e571526b52d"
+    },
+    {
+      "alpha_bounds": [
+        120,
+        31,
+        329,
+        415
+      ],
+      "height": 512,
+      "id": "weapon_bow_wooden2",
+      "image": "assets/ui/eternal_items/weapon_bow_wooden2.png",
+      "model": "assets/equipment/weapons/Bow_Wooden2.glb",
+      "width": 512,
+      "sha256": "a77addc721e88d5d190f89cac83eef63a4c1762e7b6f97b95807e6217fef34c2"
+    },
+    {
+      "alpha_bounds": [
+        111,
+        41,
+        292,
+        432
+      ],
+      "height": 512,
+      "id": "weapon_claymore",
+      "image": "assets/ui/eternal_items/weapon_claymore.png",
+      "model": "assets/equipment/weapons/Claymore.glb",
+      "width": 512,
+      "sha256": "3b9add6b7dfd07255ff68f4585668754aeff8911fdeaf69f4438ef7d8d66b60f"
+    },
+    {
+      "alpha_bounds": [
+        98,
+        57,
+        315,
+        405
+      ],
+      "height": 512,
+      "id": "weapon_dagger",
+      "image": "assets/ui/eternal_items/weapon_dagger.png",
+      "model": "assets/equipment/weapons/Dagger.glb",
+      "width": 512,
+      "sha256": "dd91eddf407d43d0fdbcedabf3310b6ef2a4f970f31a828b685a8f1f642a113a"
+    },
+    {
+      "alpha_bounds": [
+        117,
+        51,
+        286,
+        415
+      ],
+      "height": 512,
+      "id": "weapon_dagger_2",
+      "image": "assets/ui/eternal_items/weapon_dagger_2.png",
+      "model": "assets/equipment/weapons/Dagger_2.glb",
+      "width": 512,
+      "sha256": "9d7c8429dadd757257bd154029995220b3a32173979b07843d82351b6662a5d9"
+    },
+    {
+      "alpha_bounds": [
+        44,
+        35,
+        343,
+        407
+      ],
+      "height": 512,
+      "id": "weapon_hammer_double",
+      "image": "assets/ui/eternal_items/weapon_hammer_double.png",
+      "model": "assets/equipment/weapons/Hammer_Double.glb",
+      "width": 512,
+      "sha256": "63c6f6509abda954a3f666e1d35e4f1fdd3f1497023e2a75120d3f9311bfe5da"
+    },
+    {
+      "alpha_bounds": [
+        79,
+        36,
+        279,
+        420
+      ],
+      "height": 512,
+      "id": "weapon_hammer_small",
+      "image": "assets/ui/eternal_items/weapon_hammer_small.png",
+      "model": "assets/equipment/weapons/Hammer_Small.glb",
+      "width": 512,
+      "sha256": "bd73933ec16d2551a817eef83657bb8029bf3395a84c80f9e823a195b6cf2a25"
+    },
+    {
+      "alpha_bounds": [
+        42,
+        85,
+        277,
+        384
+      ],
+      "height": 512,
+      "id": "weapon_scythe",
+      "image": "assets/ui/eternal_items/weapon_scythe.png",
+      "model": "assets/equipment/weapons/Scythe.glb",
+      "width": 512,
+      "sha256": "27308a279e3042e60dac3fea0dd83a8cab9573102c5cd89dc2bc8595d7030bf8"
+    },
+    {
+      "alpha_bounds": [
+        119,
+        59,
+        277,
+        340
+      ],
+      "height": 512,
+      "id": "weapon_shield_celtic_golden",
+      "image": "assets/ui/eternal_items/weapon_shield_celtic_golden.png",
+      "model": "assets/equipment/weapons/Shield_Celtic_Golden.glb",
+      "width": 512,
+      "sha256": "4afad7061c434b40c05f8d466de001e0559723ed7d8aef9ff53429634c72281b"
+    },
+    {
+      "alpha_bounds": [
+        108,
+        62,
+        275,
+        390
+      ],
+      "height": 512,
+      "id": "weapon_shield_heater",
+      "image": "assets/ui/eternal_items/weapon_shield_heater.png",
+      "model": "assets/equipment/weapons/Shield_Heater.glb",
+      "width": 512,
+      "sha256": "80fa5ea81f0fea969d390ec70058fe2a777e173e0e278729e28139ca56fb3afb"
+    },
+    {
+      "alpha_bounds": [
+        112,
+        61,
+        271,
+        389
+      ],
+      "height": 512,
+      "id": "weapon_shield_heater_2",
+      "image": "assets/ui/eternal_items/weapon_shield_heater_2.png",
+      "model": "assets/equipment/weapons/Shield_Heater_2.glb",
+      "width": 512,
+      "sha256": "323b39430d9489bf9011b5cea59e021df07bd4381ad6fded3c7f231d16ab1728"
+    },
+    {
+      "alpha_bounds": [
+        83,
+        76,
+        329,
+        368
+      ],
+      "height": 512,
+      "id": "weapon_shield_round",
+      "image": "assets/ui/eternal_items/weapon_shield_round.png",
+      "model": "assets/equipment/weapons/Shield_Round.glb",
+      "width": 512,
+      "sha256": "33b129f09fdd1b65cad292c45fe1217a04f4fdbc03788997e4725e0ec45114f5"
+    },
+    {
+      "alpha_bounds": [
+        83,
+        76,
+        329,
+        368
+      ],
+      "height": 512,
+      "id": "weapon_shield_round_2",
+      "image": "assets/ui/eternal_items/weapon_shield_round_2.png",
+      "model": "assets/equipment/weapons/Shield_Round_2.glb",
+      "width": 512,
+      "sha256": "36463a06cea587488d9736cb6623266689df9d5d219db260b6be24ca9a2c55b8"
+    },
+    {
+      "alpha_bounds": [
+        104,
+        33,
+        311,
+        447
+      ],
+      "height": 512,
+      "id": "weapon_spear",
+      "image": "assets/ui/eternal_items/weapon_spear.png",
+      "model": "assets/equipment/weapons/Spear.glb",
+      "width": 512,
+      "sha256": "32da8d85d7254dfa417fda98cf82db931e5863db0d3829ee49997f858b5b5c71"
+    },
+    {
+      "alpha_bounds": [
+        113,
+        46,
+        296,
+        425
+      ],
+      "height": 512,
+      "id": "weapon_sword",
+      "image": "assets/ui/eternal_items/weapon_sword.png",
+      "model": "assets/equipment/weapons/Sword.glb",
+      "width": 512,
+      "sha256": "7bd8670d341458080e932695edebe67218a04817b2a011d91560c7ed5a510714"
+    },
+    {
+      "alpha_bounds": [
+        101,
+        53,
+        307,
+        411
+      ],
+      "height": 512,
+      "id": "weapon_sword_2",
+      "image": "assets/ui/eternal_items/weapon_sword_2.png",
+      "model": "assets/equipment/weapons/Sword_2.glb",
+      "width": 512,
+      "sha256": "ef2f7d58f59a3b52351d59778452fb6b6f640047ecb3d9f894db3b510ec998e5"
+    },
+    {
+      "alpha_bounds": [
+        111,
+        41,
+        302,
+        438
+      ],
+      "height": 512,
+      "id": "weapon_sword_big",
+      "image": "assets/ui/eternal_items/weapon_sword_big.png",
+      "model": "assets/equipment/weapons/Sword_Big.glb",
+      "width": 512,
+      "sha256": "c6f4b3cfedaedcbad1531bbeff230730b40931033689dadbec83779bca418594"
+    },
+    {
+      "alpha_bounds": [
+        113,
+        44,
+        298,
+        432
+      ],
+      "height": 512,
+      "id": "weapon_sword_golden",
+      "image": "assets/ui/eternal_items/weapon_sword_golden.png",
+      "model": "assets/equipment/weapons/Sword_Golden.glb",
+      "width": 512,
+      "sha256": "8a4c799fd356e56d0856b7e1a56d56f495652be540c2851f3daa8dc4837b3e16"
+    },
+    {
+      "alpha_bounds": [
+        47,
+        83,
+        393,
+        324
+      ],
+      "height": 512,
+      "id": "prop_anvil",
+      "image": "assets/ui/eternal_items/prop_anvil.png",
+      "model": "assets/props/Exports/glTF/Anvil.gltf",
+      "width": 512,
+      "sha256": "8080eaf5b84298affc62e67fd4ceda0d6b4d2f3dca48ec3219f4f4fa40cebfa5"
+    },
+    {
+      "alpha_bounds": [
+        56,
+        48,
+        370,
+        406
+      ],
+      "height": 512,
+      "id": "prop_axe_bronze",
+      "image": "assets/ui/eternal_items/prop_axe_bronze.png",
+      "model": "assets/props/Exports/glTF/Axe_Bronze.gltf",
+      "width": 512,
+      "sha256": "8f7801dcdaa57cab0dab6bc103bae7c54c3340a0c54611daf4c422eabc980d82"
+    },
+    {
+      "alpha_bounds": [
+        125,
+        76,
+        277,
+        370
+      ],
+      "height": 512,
+      "id": "prop_bag",
+      "image": "assets/ui/eternal_items/prop_bag.png",
+      "model": "assets/props/Exports/glTF/Bag.gltf",
+      "width": 512,
+      "sha256": "5071055bda61988b5900e1fe6f97c594338adbf3b1fd928f016941fbc60927df"
+    },
+    {
+      "alpha_bounds": [
+        121,
+        60,
+        270,
+        396
+      ],
+      "height": 512,
+      "id": "prop_barrel",
+      "image": "assets/ui/eternal_items/prop_barrel.png",
+      "model": "assets/props/Exports/glTF/Barrel.gltf",
+      "width": 512,
+      "sha256": "e3c96fa2b895672bc657655861d614e4ac9429c5f36f9ffd301d4b295994e96c"
+    },
+    {
+      "alpha_bounds": [
+        121,
+        60,
+        270,
+        396
+      ],
+      "height": 512,
+      "id": "prop_barrel_apples",
+      "image": "assets/ui/eternal_items/prop_barrel_apples.png",
+      "model": "assets/props/Exports/glTF/Barrel_Apples.gltf",
+      "width": 512,
+      "sha256": "783fc7499d7683fef14b60782c8481fbef0488e5145c20449f270c041f4f8be3"
+    },
+    {
+      "alpha_bounds": [
+        23,
+        130,
+        466,
+        257
+      ],
+      "height": 512,
+      "id": "prop_book_5",
+      "image": "assets/ui/eternal_items/prop_book_5.png",
+      "model": "assets/props/Exports/glTF/Book_5.gltf",
+      "width": 512,
+      "sha256": "d7360fff0e9bb7ec7c8a71b4714083430d9be0fd616d941950026e9ef7d69b96"
+    },
+    {
+      "alpha_bounds": [
+        24,
+        136,
+        465,
+        247
+      ],
+      "height": 512,
+      "id": "prop_book_7",
+      "image": "assets/ui/eternal_items/prop_book_7.png",
+      "model": "assets/props/Exports/glTF/Book_7.gltf",
+      "width": 512,
+      "sha256": "386380b1d5644ccdbfd771c7136989ad61ee036a785f4b7cb25f04324faa6d22"
+    },
+    {
+      "alpha_bounds": [
+        139,
+        24,
+        243,
+        460
+      ],
+      "height": 512,
+      "id": "prop_book_simplified_single",
+      "image": "assets/ui/eternal_items/prop_book_simplified_single.png",
+      "model": "assets/props/Exports/glTF/Book_Simplified_Single.gltf",
+      "width": 512,
+      "sha256": "edebf396cf1f11522b70245490969a8241a081121dd01fc37b95531b9427605f"
+    },
+    {
+      "alpha_bounds": [
+        115,
+        65,
+        298,
+        387
+      ],
+      "height": 512,
+      "id": "prop_bottle_1",
+      "image": "assets/ui/eternal_items/prop_bottle_1.png",
+      "model": "assets/props/Exports/glTF/Bottle_1.gltf",
+      "width": 512,
+      "sha256": "5cdea2fccc82311f047eaadda620684515e37425efb7c432463fcc993706988e"
+    },
+    {
+      "alpha_bounds": [
+        85,
+        79,
+        326,
+        331
+      ],
+      "height": 512,
+      "id": "prop_bucket_metal",
+      "image": "assets/ui/eternal_items/prop_bucket_metal.png",
+      "model": "assets/props/Exports/glTF/Bucket_Metal.gltf",
+      "width": 512,
+      "sha256": "222edc13980e9cecf8521d656e28d5abdb20ec8ae7d45483b4281f13156cee03"
+    },
+    {
+      "alpha_bounds": [
+        103,
+        104,
+        299,
+        307
+      ],
+      "height": 512,
+      "id": "prop_bucket_wooden_1",
+      "image": "assets/ui/eternal_items/prop_bucket_wooden_1.png",
+      "model": "assets/props/Exports/glTF/Bucket_Wooden_1.gltf",
+      "width": 512,
+      "sha256": "c439d26b0c0718cdf95663a01d28e3b2ffc206d7e1271c1bb6e04a0824724f27"
+    },
+    {
+      "alpha_bounds": [
+        96,
+        49,
+        289,
+        368
+      ],
+      "height": 512,
+      "id": "prop_carrot",
+      "image": "assets/ui/eternal_items/prop_carrot.png",
+      "model": "assets/props/Exports/glTF/Carrot.gltf",
+      "width": 512,
+      "sha256": "72c5ffcf545f8ce1cfbd347f511527713900d00404d7bd097e601dd03efdad9d"
+    },
+    {
+      "alpha_bounds": [
+        71,
+        43,
+        358,
+        417
+      ],
+      "height": 512,
+      "id": "prop_chalice",
+      "image": "assets/ui/eternal_items/prop_chalice.png",
+      "model": "assets/props/Exports/glTF/Chalice.gltf",
+      "width": 512,
+      "sha256": "9cf156bc78f4d116181daea59e2299eee4f5cd95f6b34d631a0b1a7c8572da62"
+    },
+    {
+      "alpha_bounds": [
+        32,
+        104,
+        448,
+        333
+      ],
+      "height": 512,
+      "id": "prop_chest_wood",
+      "image": "assets/ui/eternal_items/prop_chest_wood.png",
+      "model": "assets/props/Exports/glTF/Chest_Wood.gltf",
+      "width": 512,
+      "sha256": "e7368ab365496e1af109722ab894891e4c8e9607b883fd532c8b2e6ac352d864"
+    },
+    {
+      "alpha_bounds": [
+        91,
+        67,
+        330,
+        378
+      ],
+      "height": 512,
+      "id": "prop_coin",
+      "image": "assets/ui/eternal_items/prop_coin.png",
+      "model": "assets/props/Exports/glTF/Coin.gltf",
+      "width": 512,
+      "sha256": "367f836c0415425a0a7d3b3607a206fa5f7a20819f10418b3add348cab85f59b"
+    },
+    {
+      "alpha_bounds": [
+        101,
+        182,
+        303,
+        184
+      ],
+      "height": 512,
+      "id": "prop_coin_pile",
+      "image": "assets/ui/eternal_items/prop_coin_pile.png",
+      "model": "assets/props/Exports/glTF/Coin_Pile.gltf",
+      "width": 512,
+      "sha256": "8ca622b694f3f8a6a9d5edf5a4344a4872ba14a61e68acbeb574f0b204c15e71"
+    },
+    {
+      "alpha_bounds": [
+        54,
+        39,
+        406,
+        434
+      ],
+      "height": 512,
+      "id": "prop_crate_wooden",
+      "image": "assets/ui/eternal_items/prop_crate_wooden.png",
+      "model": "assets/props/Exports/glTF/Crate_Wooden.gltf",
+      "width": 512,
+      "sha256": "66f24dfca4b3916490f5f36eb7d32955488a862663aeba39c490d7d64bd660f9"
+    },
+    {
+      "alpha_bounds": [
+        63,
+        171,
+        372,
+        171
+      ],
+      "height": 512,
+      "id": "prop_key_gold",
+      "image": "assets/ui/eternal_items/prop_key_gold.png",
+      "model": "assets/props/Exports/glTF/Key_Gold.gltf",
+      "width": 512,
+      "sha256": "8ae0bfa3d4bce4e824299ba2e9b18d73f869d67ed14413fc173c098b6b6b76b4"
+    },
+    {
+      "alpha_bounds": [
+        104,
+        166,
+        347,
+        173
+      ],
+      "height": 512,
+      "id": "prop_key_metal",
+      "image": "assets/ui/eternal_items/prop_key_metal.png",
+      "model": "assets/props/Exports/glTF/Key_Metal.gltf",
+      "width": 512,
+      "sha256": "92c740240d7ce05b9327baa43b68ba8b1ecc230724cfb7e6f7dfe86c05e127b9"
+    },
+    {
+      "alpha_bounds": [
+        88,
+        57,
+        321,
+        393
+      ],
+      "height": 512,
+      "id": "prop_mug",
+      "image": "assets/ui/eternal_items/prop_mug.png",
+      "model": "assets/props/Exports/glTF/Mug.gltf",
+      "width": 512,
+      "sha256": "94d1c5d89a26d2f660a24d1dc120c4afdd6f6a9f8c7f5767c65e5223e38a6533"
+    },
+    {
+      "alpha_bounds": [
+        131,
+        54,
+        244,
+        401
+      ],
+      "height": 512,
+      "id": "prop_pickaxe_bronze",
+      "image": "assets/ui/eternal_items/prop_pickaxe_bronze.png",
+      "model": "assets/props/Exports/glTF/Pickaxe_Bronze.gltf",
+      "width": 512,
+      "sha256": "06a7b8bc55eace74acb7724dadd283b54d3c340af136271ef655277e0e04f7ad"
+    },
+    {
+      "alpha_bounds": [
+        117,
+        77,
+        278,
+        360
+      ],
+      "height": 512,
+      "id": "prop_potion_1",
+      "image": "assets/ui/eternal_items/prop_potion_1.png",
+      "model": "assets/props/Exports/glTF/Potion_1.gltf",
+      "width": 512,
+      "sha256": "5541a0bc35e722f71590cf8557dd1b225617954101460bce7d2c46ec01bb87a0"
+    },
+    {
+      "alpha_bounds": [
+        129,
+        86,
+        281,
+        350
+      ],
+      "height": 512,
+      "id": "prop_potion_2",
+      "image": "assets/ui/eternal_items/prop_potion_2.png",
+      "model": "assets/props/Exports/glTF/Potion_2.gltf",
+      "width": 512,
+      "sha256": "a486486bbf0ebea50078df226aefb4cd64e273d97ec740fd6b8de9cc2bc741ca"
+    },
+    {
+      "alpha_bounds": [
+        126,
+        79,
+        260,
+        359
+      ],
+      "height": 512,
+      "id": "prop_potion_4",
+      "image": "assets/ui/eternal_items/prop_potion_4.png",
+      "model": "assets/props/Exports/glTF/Potion_4.gltf",
+      "width": 512,
+      "sha256": "899f7d5be3aad3e2eba4115539c2d7f0d5f5bb85f57b7a1491d143574fc4d58b"
+    },
+    {
+      "alpha_bounds": [
+        74,
+        69,
+        391,
+        364
+      ],
+      "height": 512,
+      "id": "prop_pouch_large",
+      "image": "assets/ui/eternal_items/prop_pouch_large.png",
+      "model": "assets/props/Exports/glTF/Pouch_Large.gltf",
+      "width": 512,
+      "sha256": "830604907d029051c244b92878d451d5d30f9a6d2fdf6c3b03d77d627b50643b"
+    },
+    {
+      "alpha_bounds": [
+        73,
+        199,
+        371,
+        139
+      ],
+      "height": 512,
+      "id": "prop_rope_1",
+      "image": "assets/ui/eternal_items/prop_rope_1.png",
+      "model": "assets/props/Exports/glTF/Rope_1.gltf",
+      "width": 512,
+      "sha256": "c2fee42f36696160141ea5f37ef62494a96fe4d3c6787139a7456455ba996cb6"
+    },
+    {
+      "alpha_bounds": [
+        24,
+        145,
+        440,
+        213
+      ],
+      "height": 512,
+      "id": "prop_scroll_1",
+      "image": "assets/ui/eternal_items/prop_scroll_1.png",
+      "model": "assets/props/Exports/glTF/Scroll_1.gltf",
+      "width": 512,
+      "sha256": "79bea674ea75e36b4419c18e1195765ed7a59bf9ae11d102bfde1fee729b0644"
+    },
+    {
+      "alpha_bounds": [
+        47,
+        145,
+        421,
+        215
+      ],
+      "height": 512,
+      "id": "prop_scroll_2",
+      "image": "assets/ui/eternal_items/prop_scroll_2.png",
+      "model": "assets/props/Exports/glTF/Scroll_2.gltf",
+      "width": 512,
+      "sha256": "e19c407f452083c62a5453f4f93a184f8763c63b6048121286de9b5de639bdf9"
+    },
+    {
+      "alpha_bounds": [
+        126,
+        63,
+        305,
+        363
+      ],
+      "height": 512,
+      "id": "prop_shield_wooden",
+      "image": "assets/ui/eternal_items/prop_shield_wooden.png",
+      "model": "assets/props/Exports/glTF/Shield_Wooden.gltf",
+      "width": 512,
+      "sha256": "e2a1762e70a3a39d69320cbdff4e26d240c7ac8bcd14656c4a34ae730088a236"
+    },
+    {
+      "alpha_bounds": [
+        116,
+        49,
+        288,
+        420
+      ],
+      "height": 512,
+      "id": "prop_sword_bronze",
+      "image": "assets/ui/eternal_items/prop_sword_bronze.png",
+      "model": "assets/props/Exports/glTF/Sword_Bronze.gltf",
+      "width": 512,
+      "sha256": "2ea147c04fa496c0829bb45e5399170a51a2ddaceff858bb56ec81af818e72e9"
+    },
+    {
+      "alpha_bounds": [
+        87,
+        95,
+        324,
+        320
+      ],
+      "height": 512,
+      "id": "prop_torch_metal",
+      "image": "assets/ui/eternal_items/prop_torch_metal.png",
+      "model": "assets/props/Exports/glTF/Torch_Metal.gltf",
+      "width": 512,
+      "sha256": "5b33427c925a326efae04ab093a85fc6e236109ece43422960d1893e0379be44"
+    },
+    {
+      "alpha_bounds": [
+        77,
+        82,
+        380,
+        391
+      ],
+      "height": 512,
+      "id": "prop_whetstone",
+      "image": "assets/ui/eternal_items/prop_whetstone.png",
+      "model": "assets/props/Exports/glTF/Whetstone.gltf",
+      "width": 512,
+      "sha256": "79a75f4ded70a2d2af34ddbb4f551cbb501581e143190c505cfdd20b0459b661"
+    },
+    {
+      "alpha_bounds": [
+        47,
+        127,
+        418,
+        255
+      ],
+      "height": 512,
+      "id": "loot_bone",
+      "image": "assets/ui/eternal_items/loot_bone.png",
+      "model": "assets/props/rpg/Bone.glb",
+      "width": 512,
+      "sha256": "bd4f9635e3c0221e694ed974cb57bc0aa852f159a3157392c0fd57f885f485e1"
+    },
+    {
+      "alpha_bounds": [
+        113,
+        83,
+        284,
+        376
+      ],
+      "height": 512,
+      "id": "loot_skull",
+      "image": "assets/ui/eternal_items/loot_skull.png",
+      "model": "assets/props/rpg/Skull.glb",
+      "width": 512,
+      "sha256": "f616885ac91ba28daf56c9c793f37d78767d6238578c5cabf759595c4b7f07f3"
+    },
+    {
+      "alpha_bounds": [
+        73,
+        60,
+        366,
+        392
+      ],
+      "height": 512,
+      "id": "loot_crystal",
+      "image": "assets/ui/eternal_items/loot_crystal.png",
+      "model": "assets/props/rpg/Crystal1.glb",
+      "width": 512,
+      "sha256": "c941faa9d4de8a2df707eddfe0b51ff0e10c5fba681aa5606463d1a90851b2f3"
+    },
+    {
+      "alpha_bounds": [
+        25,
+        106,
+        460,
+        336
+      ],
+      "height": 512,
+      "id": "loot_gold_ingots",
+      "image": "assets/ui/eternal_items/loot_gold_ingots.png",
+      "model": "assets/props/rpg/Gold_Ingots.glb",
+      "width": 512,
+      "sha256": "a843173b43ababa254b5c494c59d4782a268603a1043d11bd20c06bcb5783321"
+    },
+    {
+      "alpha_bounds": [
+        83,
+        69,
+        346,
+        381
+      ],
+      "height": 512,
+      "id": "ring_guardian",
+      "image": "assets/ui/eternal_items/ring_guardian.png",
+      "model": "assets/props/rpg/Ring1.glb",
+      "width": 512,
+      "sha256": "1b4d604264c0bdb535912e90cea4ce8fcf62aa4ad99a159bc7a3fda9bc6cb595"
+    },
+    {
+      "alpha_bounds": [
+        104,
+        55,
+        328,
+        399
+      ],
+      "height": 512,
+      "id": "amulet_wanderer",
+      "image": "assets/ui/eternal_items/amulet_wanderer.png",
+      "model": "assets/props/rpg/Necklace1.glb",
+      "width": 512,
+      "sha256": "022403a044fce175f1db9ba3e582eb596222102c7058596f645ba5a8d65f5b22"
+    },
+    {
+      "alpha_bounds": [
+        89,
+        105,
+        334,
+        291
+      ],
+      "height": 512,
+      "id": "relic_guardian_crown",
+      "image": "assets/ui/eternal_items/relic_guardian_crown.png",
+      "model": "assets/props/rpg/Crown.glb",
+      "width": 512,
+      "sha256": "acdf6e8ca1eb371ce782f0236d9bcf0d107ae59125da1e6af086bff47c438859"
+    },
+    {
+      "alpha_bounds": [
+        83,
+        44,
+        336,
+        418
+      ],
+      "height": 512,
+      "id": "quest_parchment_map",
+      "image": "assets/ui/eternal_items/quest_parchment_map.png",
+      "model": "assets/props/rpg/Parchment.glb",
+      "width": 512,
+      "sha256": "27160680707fcabcb3047f9cef74c39130ba161d44dc6c40be6de33620be9b49"
+    },
+    {
+      "alpha_bounds": [
+        110,
+        70,
+        303,
+        357
+      ],
+      "height": 512,
+      "id": "res_herb",
+      "image": "assets/ui/eternal_items/res_herb.png",
+      "model": "assets/nature/glTF/Flower_4_Single.gltf",
+      "width": 512,
+      "sha256": "e53da31a56a1eeeeb3b42055aa9f2101e5f5636c0f66277574117127192ea780"
+    },
+    {
+      "alpha_bounds": [
+        116,
+        155,
+        302,
+        243
+      ],
+      "height": 512,
+      "id": "res_mushroom",
+      "image": "assets/ui/eternal_items/res_mushroom.png",
+      "model": "assets/nature/glTF/Mushroom_Common.gltf",
+      "width": 512,
+      "sha256": "0ae6ce81ae0f38c9ee9ace527da5d83345fa2a35ed4e4b407f1349075da96bfe"
+    }
+  ],
+  "resolution": 512
 }
