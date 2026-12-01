@@ -32,6 +32,11 @@ jobs:
                 target.parent.mkdir(parents=True,exist_ok=True)
                 shutil.copy2(p,target)
           shutil.copy2(src/'License_Standard.txt',dst/'License_Standard.txt')
+          # Repair known filename mismatches in the mirror using matching same-folder normal maps.
+          aliases={'T_Eye_Normal_png.png':'T_Eye_Normal.png','T_Hair_1_Normal_png.png':'T_Hair_1_Normal.png'}
+          base=dst/'Base Characters/Godot - UE'
+          for old,new in aliases.items():
+            if not (base/old).exists(): shutil.copy2(base/new,base/old)
           models=[]
           for p in sorted(dst.rglob('*.gltf')):
             d=json.loads(p.read_text())
