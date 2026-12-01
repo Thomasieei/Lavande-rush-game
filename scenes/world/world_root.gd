@@ -17,6 +17,7 @@ var _zone_label: Label
 var _switching := false
 var _last_safe := Vector3.ZERO
 var _safe_timer := 0.0
+var _music: AudioStreamPlayer
 
 func _ready() -> void:
 	if not SaveService.has_active_game():
@@ -58,6 +59,7 @@ func _load_zone(id: String) -> void:
 	zone = (load("res://" + str(info.scene)) as PackedScene).instantiate() as Node3D
 	add_child(zone)
 	move_child(zone, 0)
+	_canonical_points(zone)
 	# Lumière et ciel : les zones intérieures (donjon) fournissent leur propre éclairage.
 	var interior := zone.has_meta("interior") and bool(zone.get_meta("interior"))
 	sun.visible = not interior
@@ -67,6 +69,37 @@ func _load_zone(id: String) -> void:
 			portal.travel_requested.connect(request_zone)
 	if _zone_label:
 		_zone_label.text = _zone_title()
+	_play_music(str(info.get("music", "")))
+
+## Points des bâtiments : les prefabs portent des IDs locaux (« entrance »...) ; dans la zone,
+## ils deviennent « <région>:<lot>:<point> », IDs stables tirés du plan validé.
+func _canonical_points(z: Node) -> void:
+	for lot in z.find_children("*", "Node3D", true, false):
+		if not lot.has_meta("lot_id"):
+			continue
+		for m in lot.find_children("*", "Marker3D", true, false):
+			if m.has_meta("activity_id"):
+				var local := str(m.get_meta("activity_id")).split(":")[-1].split(".")[-1]
+				m.set_meta("activity_id", "%s:%s:%s" % [region.get("id", ""), lot.get_meta("lot_id"), local])
+
+## Musique de zone (boucle). Fondu d'entrée court ; le fondu au noir couvre la coupure.
+func _play_music(key: String) -> void:
+	if _music == null:
+		_music = AudioStreamPlayer.new()
+		_music.name = "Music"
+		add_child(_music)
+	var path := "res://assets/audio/music/%s.mp3" % key
+	if key.is_empty() or not ResourceLoader.exists(path):
+		_music.stop()
+		return
+	var st := load(path) as AudioStreamMP3
+	if _music.stream == st and _music.playing:
+		return
+	st.loop = true
+	_music.stream = st
+	_music.volume_db = -40.0
+	_music.play()
+	create_tween().tween_property(_music, "volume_db", -10.0, 1.6)
 
 func spawn_point(spawn_id: String) -> Marker3D:
 	for m in zone.find_children("*", "Marker3D", true, false):

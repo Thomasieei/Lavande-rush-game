@@ -50,7 +50,7 @@ static func bake_navigation(region: Node3D, filter: AABB) -> NavigationMesh:
 	var nav := NavigationRegion3D.new()
 	nav.name = "Navigation"
 	var nm := NavigationMesh.new()
-	nm.agent_radius = 0.35
+	nm.agent_radius = 0.3   # portes de 1,2 m : l'érosion à 0,35 coupait certains intérieurs
 	nm.agent_height = 1.8
 	nm.agent_max_climb = 0.35
 	nm.agent_max_slope = 40.0
@@ -69,6 +69,8 @@ static func bake_navigation(region: Node3D, filter: AABB) -> NavigationMesh:
 
 static func own(n: Node, owner_node: Node) -> void:
 	for c in n.get_children():
+		if c.has_meta("runtime"):
+			continue
 		c.owner = owner_node
 		if c.scene_file_path.is_empty():
 			own(c, owner_node)

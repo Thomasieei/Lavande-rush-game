@@ -21,7 +21,7 @@ var root: Node3D
 var shell := Node3D.new()          # modules de coque (fusionnés)
 var interior := Node3D.new()       # mobilier intérieur (fusionné)
 var detail := Node3D.new()         # décor extérieur proche (fusionné, distance réduite)
-var body := StaticBody3D.new()
+var body := StaticBody3D.new()   # méta « surface » = bois (planchers), posée dans build()
 var camera_body := StaticBody3D.new()
 var points := Node3D.new()
 var doors := Node3D.new()
@@ -50,6 +50,7 @@ func build(s: Dictionary) -> Node3D:
 	doors.name = "Doors"
 	points.name = "ActivityPoints"
 	body.name = "Collision"
+	body.set_meta("surface", "wood")
 	body.collision_layer = WORLD_LAYER
 	camera_body.name = "CameraBlock"
 	camera_body.collision_layer = CAMERA_LAYER

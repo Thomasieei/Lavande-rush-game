@@ -96,10 +96,11 @@ SPECS.append({
     "chimneys": [[0.0, -2.6, 0.45]],
     "interior": [
         it("Workbench", 1.9, 0, -3.2, 0, col=[2.0, 0.9, 1.0]), it("Anvil_Log", 0.2, 0, -1.6), it("Cauldron", -1.9, 0, -3.1),
-        it("WeaponStand", 2.45, 0, 1.2, -90), it("Barrel", -2.4, 0, 2.9), it("Crate_Wooden", -2.4, 0, 2.0),
+        it("WeaponStand", -2.45, 0, 0.7, 90), it("Barrel", -2.4, 0, 2.9), it("Crate_Wooden", -2.4, 0, 2.0),
         it("Peg_Rack", -2.66, 1.6, -0.6, 90), it("Axe_Bronze", -2.6, 1.35, -0.9, 90), it("Pickaxe_Bronze", -2.6, 1.35, -0.3, 90),
         it("Sword_Bronze", 1.6, 0.9, -3.2, 90), it("Whetstone", 2.4, 0.9, -3.3), it("Bucket_Metal", -1.2, 0, -3.3),
-        it("Table_Large", 0.8, 0, 2.6, 0, col=[2.8, 0.9, 1.1]), it("Shield_Wooden", 0.4, 0.81, 2.6), it("Axe_Bronze", 1.3, 0.81, 2.5),
+        # Comptoir le long du mur droit : l'entrée reste dégagée (passage PNJ et joueur).
+        it("Table_Large", 2.0, 0, 1.7, 90, col=[2.8, 0.9, 1.1]), it("Shield_Wooden", 2.0, 0.81, 1.1), it("Axe_Bronze", 2.0, 0.81, 2.3),
     ],
     "exterior": [
         it("Anvil_Log", -4.5, 0, 0.8), it("Workbench", -4.9, 0, -1.6, 90, col=[1.0, 0.9, 2.0]), it("Barrel", -4.4, 0, 3.0),
@@ -110,7 +111,7 @@ SPECS.append({
         it("Torch_Metal", -3.1, 1.9, 0.0, -90), lantern(1.0, 4.08, 0),
     ],
     "points": [pt("entrance", "entrance", 0.0, 5.4, 180), pt("work_forge_yard", "work", -4.0, 0.8, 90),
-               pt("work_anvil", "work", 0.2, -0.9), pt("shop_counter", "shop", 0.8, 1.8, 180)],
+               pt("work_anvil", "work", 0.2, -0.9), pt("shop_counter", "shop", 1.0, 1.7, 90)],
 })
 
 # 4. Entrepôt : stockage des marchandises du bourg.

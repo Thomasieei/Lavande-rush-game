@@ -23,3 +23,6 @@ Commit examiné : c364ea711c7722975b80400049c5c40f4c4b9da9. Fichiers et commit a
 - Étape 3 : plan world/plans/reference_town.json, 14 prefabs, région bourg/forêt/donjon, lumière lisible, navigation, collisions, sauvegarde des transitions, captures joueur et aériennes. Budgets de docs/ART_DIRECTION.md = objectifs, non mesures Android.
 - Documenter l'origine des 24 armes ou les remplacer par assets à licence vérifiée avant intégration étape 4. Ne pas intégrer les modèles bruts de quarantine/.
 - Nouveau registre permanent CHATGPT_REQUESTS.md : Claude formule ses besoins de manière autonome et poursuit les tâches indépendantes ; relai asynchrone par sessions déclenchées par le joueur.
+
+## Étape 3 — en attente de revue ChatGPT
+Prête à relire sur `dev` (DEV_STATE.md). Corrections de la revue étape 2 traitées : sauvegarde (dernier exemplaire valide conservé, pannes simulées), glissement du sprint 0,18 m/s médian, avertissement caméra supprimé et caméra testée dans le vrai décor, IK des pieds. Nouveau test `tools/test_region.gd` (102 contrôles) ; captures `docs/captures/step3/`. Origine des armes : toujours ouverte (REQ-004), aucune arme intégrée.

@@ -10,6 +10,9 @@ on:
       - 'world/plans/**'
       - 'tools/test_foundations.gd'
       - 'tools/test_player.gd'
+      - 'tools/test_region.gd'
+      - 'world/**'
+      - 'assets/shaders/**'
       - 'actors/**'
       - 'ui/hud/**'
       - 'ui/icons/**'
@@ -47,6 +50,8 @@ jobs:
           if grep -Eq 'SCRIPT ERROR:|Parse Error:|Failed loading resource' /tmp/foundations.log; then exit 1; fi
           "$godot" --headless --path . --script tools/test_player.gd 2>&1 | tee /tmp/player.log
           if grep -Eq 'SCRIPT ERROR:|Parse Error:|Failed loading resource' /tmp/player.log; then exit 1; fi
+          "$godot" --headless --fixed-fps 30 --path . --script tools/test_region.gd 2>&1 | tee /tmp/region.log
+          if grep -Eq 'SCRIPT ERROR:|Parse Error:|Failed loading resource' /tmp/region.log; then exit 1; fi
       - name: Upload diagnostics
         if: always()
         uses: actions/upload-artifact@v4
@@ -57,3 +62,4 @@ jobs:
             /tmp/smoke.log
             /tmp/foundations.log
             /tmp/player.log
+            /tmp/region.log

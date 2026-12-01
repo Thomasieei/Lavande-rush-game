@@ -43,9 +43,9 @@
   "id": "bourg_reference:lot_1_1:shop_counter",
   "kind": "shop",
   "p": [
-   -40.8,
+   -41.0,
    0.02,
-   -37.2
+   -37.1
   ],
   "zone": "overworld"
  },
@@ -643,9 +643,9 @@
   "id": "bourg_reference:market_stall_1",
   "kind": "shop",
   "p": [
-   -9.0,
-   -0.03,
-   -9.0
+   -10.7,
+   -0.13,
+   -10.7
   ],
   "zone": "overworld"
  },
@@ -653,9 +653,9 @@
   "id": "bourg_reference:market_stall_2",
   "kind": "shop",
   "p": [
-   9.0,
-   -0.08,
-   -9.0
+   10.7,
+   -0.04,
+   -10.7
   ],
   "zone": "overworld"
  },
@@ -663,9 +663,9 @@
   "id": "bourg_reference:market_stall_3",
   "kind": "shop",
   "p": [
-   -9.0,
-   0.14,
-   9.0
+   -10.7,
+   0.02,
+   10.7
   ],
   "zone": "overworld"
  },
@@ -673,9 +673,9 @@
   "id": "bourg_reference:market_stall_4",
   "kind": "shop",
   "p": [
-   9.0,
-   0.0,
-   9.0
+   10.7,
+   -0.05,
+   10.7
   ],
   "zone": "overworld"
  },
@@ -693,8 +693,8 @@
   "id": "bourg_reference:plaza_center",
   "kind": "talk",
   "p": [
-   0.0,
-   0.0,
+   5.5,
+   -0.04,
    0.0
   ],
   "zone": "overworld"
@@ -763,9 +763,9 @@
   "id": "bourg_reference:res_ore",
   "kind": "resource",
   "p": [
-   30.0,
-   12.87,
-   -246.0
+   38.0,
+   10.23,
+   -236.0
   ],
   "zone": "overworld"
  },

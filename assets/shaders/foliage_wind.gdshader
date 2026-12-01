@@ -1,22 +1,34 @@
 shader_type spatial;
-render_mode cull_disabled;
-uniform sampler2D albedo_texture : source_color, filter_linear_mipmap;
-uniform vec4 tint : source_color = vec4(1.0);
-uniform float bend_start = 0.0;
-uniform float bend_height : hint_range(0.1, 30.0) = 1.0;
-uniform float strength : hint_range(0.0, 0.6) = 0.07;
-uniform float speed : hint_range(0.0, 4.0) = 1.1;
+// Feuillages, herbes et fleurs : texture d'origine, découpe alpha, et balancement au vent
+// (vertex uniquement : quelques instructions, ombres comprises). Phase tirée de la position
+// mondiale de l'instance, amplitude croissante avec la hauteur du sommet.
+render_mode cull_disabled, depth_draw_opaque;
+
+uniform sampler2D albedo_tex : source_color, filter_linear_mipmap_anisotropic, repeat_enable;
+uniform vec4 albedo_color : source_color = vec4(1.0);
+uniform float alpha_cut = 0.35;
+uniform float roughness = 0.85;
+uniform float height_ref = 4.0;     // hauteur du modèle (m) : 0 au pied, 1 au sommet
+uniform float sway = 0.08;          // amplitude au sommet (m)
+uniform float speed = 1.3;
+uniform vec2 wind_dir = vec2(0.8, 0.6);
+
 void vertex() {
-    vec3 origin = MODEL_MATRIX[3].xyz;
-    float mask = clamp((VERTEX.y - bend_start) / bend_height, 0.0, 1.0);
-    float phase = TIME * speed + origin.x * 0.24 + origin.z * 0.19;
-    VERTEX.x += sin(phase + VERTEX.y) * strength * mask * mask;
-    VERTEX.z += cos(phase * 0.83) * strength * mask * mask * 0.55;
+	vec3 origin = (MODEL_MATRIX * vec4(0.0, 0.0, 0.0, 1.0)).xyz;
+	float h = clamp(VERTEX.y / height_ref, 0.0, 1.0);
+	float k = h * h;
+	float phase = dot(origin.xz, vec2(0.13, 0.17));
+	float gust = 0.65 + 0.35 * sin(TIME * 0.37 + origin.x * 0.02);
+	float w = sin(TIME * speed + phase) * gust + 0.35 * sin(TIME * speed * 2.3 + phase * 1.7 + VERTEX.x);
+	VERTEX.xz += wind_dir * w * sway * k;
+	VERTEX.y -= abs(w) * sway * 0.15 * k;
 }
+
 void fragment() {
-    vec4 tex = texture(albedo_texture, UV) * tint;
-    ALBEDO = tex.rgb;
-    ALPHA = tex.a;
-    ALPHA_SCISSOR_THRESHOLD = 0.5;
-    ROUGHNESS = 0.95;
+	vec4 c = texture(albedo_tex, UV) * albedo_color;
+	ALBEDO = c.rgb * COLOR.rgb;
+	ALPHA = c.a;
+	ALPHA_SCISSOR_THRESHOLD = alpha_cut;
+	ROUGHNESS = roughness;
+	SPECULAR = 0.25;
 }

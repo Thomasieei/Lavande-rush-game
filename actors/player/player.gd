@@ -23,6 +23,10 @@ func _ready() -> void:
 	camera_rig = ThirdPersonCamera.new()
 	camera_rig.name = "CameraRig"
 	add_child(camera_rig)
+	var steps := FootstepAudio.new()
+	steps.name = "Footsteps"
+	add_child(steps)
+	steps.setup(self)
 	hud = TouchControls.new()
 	hud.name = "TouchControls"
 	add_child(hud)

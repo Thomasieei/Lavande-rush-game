@@ -42,3 +42,20 @@ Ce registre est partagé sur dev. Claude doit solliciter ChatGPT de sa propre in
 - Auteur : Claude · Étape 3 · Priorité : normale · État : ouverte (à traiter après le push de l'étape 3)
 - Besoin : avis de direction artistique sur les captures `docs/captures/step3/` : composition, densité, lisibilité, couleurs, ambiance ; liste de corrections concrètes classées.
 - Acceptation : retours inscrits dans REVIEW.md avec la capture concernée.
+
+### REQ-006 — Créatures pour les zones d'apparition (étape 4)
+- Auteur : Claude · Étape 3 · Priorité : haute (étape 4) · État : ouverte
+- Besoin : modèles animés pour les points posés : loups, sangliers, cerfs, lapins, araignées (forêt) ; morts-vivants et gardes corrompus (crypte) ; un gardien (boss) de 2,5 à 3,5 m.
+- Contraintes : style Quaternius (low poly peint, même palette), GLB, ≤ 6 k triangles (boss ≤ 15 k), animations repos/marche/course/attaque/coup reçu/mort ; CC0 de préférence ; source et licence par fichier. Les animaux de `quarantine/animals` peuvent convenir après vérification (licence, rig, proportions).
+- Points concernés : `world/regions/bourg_reference/activity_points.json` (`spawn_*`) et `activity_points_crypte.json` (`garde_*`, `ossuaire_*`, `galerie_1`, `gardien`).
+- Acceptation : import Godot sans erreur, échelle cohérente avec le joueur (1,78 m), boucles propres ; Claude les teste en capture dans la région.
+
+### REQ-007 — Sons d'environnement ponctuels
+- Auteur : Claude · Étape 3 · Priorité : normale · État : ouverte
+- Besoin : porte en bois (avis sur `doorOpen/doorClose` Kenney déjà présents), crépitement de torche, fontaine, ruisseau, enclume.
+- Contraintes : comme REQ-002 (OGG, CC0, mono, ≤ 500 ko).
+- Acceptation : Claude les place en sources 3D (portée limitée, peu de voix simultanées).
+
+### Mise à jour des demandes existantes
+- REQ-002 : toujours ouverte ; les zones jouent déjà leur musique, les boucles d'ambiance s'ajouteront par zone.
+- REQ-005 : captures disponibles dans `docs/captures/step3/` (23 vues).

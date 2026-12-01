@@ -53,7 +53,7 @@ func _run() -> void:
 	quit(0)
 
 func _bake_navigation(region: Node3D) -> void:
-	var nm := SceneBaker.bake_navigation(region, AABB(Vector3(-110, -20, -260), Vector3(220, 60, 410)))
+	var nm := SceneBaker.bake_navigation(region, AABB(Vector3(-172, -20, -292), Vector3(344, 80, 436)))
 	print("NAV polygones : ", nm.get_polygon_count())
 
 func _export_points(region: Node3D) -> int:
@@ -77,6 +77,8 @@ func _export_points(region: Node3D) -> int:
 
 func _own(n: Node, owner_node: Node) -> void:
 	for c in n.get_children():
+		if c.has_meta("runtime"):
+			continue
 		c.owner = owner_node
 		if c.scene_file_path.is_empty():
 			_own(c, owner_node)

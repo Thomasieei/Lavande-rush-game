@@ -6,28 +6,13 @@ extends SceneTree
 
 var out_dir := "user://captures_region"
 var world
-var shots: Array = [
-	{"name": "01_vue_aerienne", "free": [95, 75, 85], "look": [0, 0, -20], "fov": 60},
-	{"name": "02_entree_nord_du_bourg", "player": [2, -76], "facing": 180, "yaw": 0.15, "pitch": -0.18, "zoom": 5.0},
-	{"name": "03_place_du_marche", "player": [-4, 14], "facing": 160, "yaw": 0.3, "pitch": -0.22, "zoom": 6.0},
-	{"name": "04_rue_avec_personnage", "player": [30, -4], "facing": 90, "yaw": -0.6, "pitch": -0.2, "zoom": 4.2},
-	{"name": "05_auberge_facade", "player": [40, -44], "facing": 0, "yaw": 0.4, "pitch": -0.1, "zoom": 5.5},
-	{"name": "06_auberge_interieur", "door": "lot_1_4", "inside": 3.0, "yaw": 0.0, "pitch": -0.25, "zoom": 3.0},
-	{"name": "07_guilde_interieur", "door": "lot_1_3", "inside": 3.0, "yaw": 0.5, "pitch": -0.25, "zoom": 3.0},
-	{"name": "08_forge", "player": [-40, -46], "facing": 0, "yaw": -0.5, "pitch": -0.2, "zoom": 6.0},
-	{"name": "09_champs_sud", "player": [-6, 92], "facing": 270, "yaw": 0.3, "pitch": -0.15, "zoom": 6.0},
-	{"name": "10_foret_sentier", "player": [-14, -112], "facing": 220, "yaw": 0.2, "pitch": -0.12, "zoom": 4.5},
-	{"name": "11_clairiere_pierre", "player": [-30, -144], "facing": 230, "yaw": 0.2, "pitch": -0.2, "zoom": 6.0},
-	{"name": "12_ruisseau_pont", "player": [-84, 2], "facing": 270, "yaw": 0.5, "pitch": -0.18, "zoom": 6.5},
-	{"name": "13_entree_donjon", "player": [8, -214], "facing": 180, "yaw": 0.1, "pitch": -0.08, "zoom": 5.5},
-]
+var shots: Array = []   # liste par défaut : tools/capture_region_shots.json
 
 func _initialize() -> void:
 	var args := OS.get_cmdline_user_args()
 	if args.size() > 0:
 		out_dir = args[0]
-	if args.size() > 1:
-		shots = JSON.parse_string(FileAccess.get_file_as_string(args[1]))
+	shots = JSON.parse_string(FileAccess.get_file_as_string(args[1] if args.size() > 1 else "res://tools/capture_region_shots.json"))
 	DirAccess.make_dir_recursive_absolute(out_dir)
 	call_deferred("_run")
 
@@ -49,10 +34,25 @@ func _run() -> void:
 		if s.get("zone", "overworld") != world.zone_id:
 			await world.request_zone(s.get("zone", "overworld"), s.get("spawn", "player_start"))
 			await _frames(20)
+		for n in get_nodes_in_group("capture_npc"):
+			n.queue_free()
+		# PNJ de figuration : [acteur, x, z, orientation°, (x, z) de destination facultative]
+		for npc in s.get("npcs", []):
+			var w = load("res://actors/npc/npc_walker.gd").new()
+			w.add_to_group("capture_npc")
+			world.zone.add_child(w)
+			w.setup_actor(str(npc[0]))
+			var np := Vector3(npc[1], 0, npc[2])
+			np.y = _ground(np, float(s.get("y", 198.0)) + 2.0) + 0.05
+			w.global_position = np
+			w.facing = deg_to_rad(float(npc[3]))
+			if npc.size() > 5:
+				w.go_to(Vector3(npc[4], np.y, npc[5]))
 		var cam: Camera3D = p.camera_rig.camera
 		if s.has("free"):
 			p.camera_rig.set_process(false)
 			cam.fov = float(s.get("fov", 62))
+			cam.far = 500.0   # vue libre : indépendante du volume intérieur où se trouve le joueur
 			cam.global_position = Vector3(s.free[0], s.free[1], s.free[2])
 			cam.look_at(Vector3(s.look[0], s.look[1], s.look[2]))
 			await _frames(14)
@@ -79,7 +79,7 @@ func _run() -> void:
 			p.camera_rig.zoom = float(s.get("zoom", 4.2))
 			var ex: Array[RID] = [p.get_rid()]
 			p.camera_rig.attach(p, ex)
-			await _frames(14)
+			await _frames(int(s.get("frames", 14)))
 		await RenderingServer.frame_post_draw
 		root.get_texture().get_image().save_png(out_dir.path_join(s.name + ".png"))
 		print("capture ", s.name, " · ", root.get_node("PerfMonitor").last_sample)

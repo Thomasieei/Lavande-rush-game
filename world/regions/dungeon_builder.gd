@@ -113,7 +113,7 @@ func _floors_and_ceilings() -> void:
 			var ang := atan2(rise, run)
 			var dir3 := Vector3(d.x, 0, d.y)
 			var axis := Vector3.UP.cross(dir3).normalized()
-			var b := Basis(axis, -ang) * Basis.looking_at(dir3, Vector3.UP)
+			var b := Basis(axis, ang) * Basis.looking_at(dir3, Vector3.UP)   # +dir vers le bas
 			_box(p + Vector3(0, (s.top + s.bottom) * 0.5 - 0.15, 0), Vector3(2.0, 0.3, sqrt(run * run + rise * rise) + 0.05), b)
 		else:
 			var floor_model: String = info.area.get("floor", "Floor_Brick")

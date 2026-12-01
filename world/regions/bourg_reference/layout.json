@@ -770,7 +770,7 @@
   [
    "plaza_center",
    "talk",
-   0,
+   5.5,
    0
   ],
   [
@@ -788,26 +788,26 @@
   [
    "market_stall_1",
    "shop",
-   -9,
-   -9
+   -10.7,
+   -10.7
   ],
   [
    "market_stall_2",
    "shop",
-   9,
-   -9
+   10.7,
+   -10.7
   ],
   [
    "market_stall_3",
    "shop",
-   -9,
-   9
+   -10.7,
+   10.7
   ],
   [
    "market_stall_4",
    "shop",
-   9,
-   9
+   10.7,
+   10.7
   ],
   [
    "training_ground",
@@ -860,8 +860,8 @@
   [
    "res_ore",
    "resource",
-   30,
-   -246
+   38,
+   -236
   ],
   [
    "res_fish",

@@ -80,11 +80,11 @@ L = {
   ],
   # Points d'activité hors bâtiments (ID stables). Ceux des bâtiments viennent des prefabs.
   "points": [
-    ["plaza_center", "talk", 0, 0], ["plaza_fountain_n", "rest", 0, -6], ["plaza_fountain_s", "rest", 0, 6],
-    ["market_stall_1", "shop", -9, -9], ["market_stall_2", "shop", 9, -9], ["market_stall_3", "shop", -9, 9], ["market_stall_4", "shop", 9, 9],
+    ["plaza_center", "talk", 5.5, 0], ["plaza_fountain_n", "rest", 0, -6], ["plaza_fountain_s", "rest", 0, 6],
+    ["market_stall_1", "shop", -10.7, -10.7], ["market_stall_2", "shop", 10.7, -10.7], ["market_stall_3", "shop", -10.7, 10.7], ["market_stall_4", "shop", 10.7, 10.7],
     ["training_ground", "train", 30, -56], ["gate_north_guard", "work", 4, -62], ["gate_south_guard", "work", -4, 62],
     ["res_wood_1", "resource", -30, -100], ["res_wood_2", "resource", 30, -140], ["res_herbs_1", "resource", -44, -144],
-    ["res_herbs_2", "resource", -100, 48], ["res_mushrooms", "resource", 45, -95], ["res_ore", "resource", 30, -246],
+    ["res_herbs_2", "resource", -100, 48], ["res_mushrooms", "resource", 45, -95], ["res_ore", "resource", 38, -236],
     ["res_fish", "resource", -95, 34], ["res_wheat_w", "resource", -45, 112], ["res_wheat_e", "resource", 42, 120],
     ["spawn_wolves", "creature_spawn", -60, -190], ["spawn_boars", "creature_spawn", 70, -140], ["spawn_deer", "creature_spawn", -120, -30],
     ["spawn_spiders", "creature_spawn", 40, -205], ["spawn_rabbits", "creature_spawn", 60, 80],

@@ -15,7 +15,13 @@ var _base_yaw := 0.0
 
 func _ready() -> void:
 	_base_yaw = rotation_degrees.y
+	# Les nœuds créés ici n'appartiennent qu'à l'exécution : jamais enregistrés par les outils
+	# de cuisson (meta « runtime »), sinon un second battant fermé resterait dans la scène.
+	for c in get_children():
+		if c.has_meta("runtime"):
+			c.free()
 	_area = Area3D.new()
+	_area.set_meta("runtime", true)
 	_area.collision_layer = 0
 	_area.collision_mask = 1 << 1
 	var cs := CollisionShape3D.new()
@@ -26,6 +32,7 @@ func _ready() -> void:
 	_area.add_child(cs)
 	add_child(_area)
 	_blocker = AnimatableBody3D.new()
+	_blocker.set_meta("runtime", true)
 	_blocker.collision_layer = 1
 	var bc := CollisionShape3D.new()
 	var bx := BoxShape3D.new()

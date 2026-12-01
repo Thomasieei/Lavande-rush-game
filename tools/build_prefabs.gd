@@ -84,6 +84,21 @@ func _build_one(s: Dictionary) -> Dictionary:
 		(d as MeshInstance3D).visibility_range_end = NEAR
 		(d as MeshInstance3D).visibility_range_end_margin = 4.0
 	if bool(s.get("enterable", false)):
+		# Éclairage intérieur chaud : 1 à 2 lumières sans ombre, coupées au-delà de 24 m.
+		var n_lights := 2 if float(s.length) >= 10.0 else 1
+		for li in n_lights:
+			var l := OmniLight3D.new()
+			l.name = "InteriorLight%d" % li
+			l.light_color = Color(1.0, 0.72, 0.42)
+			l.light_energy = 1.1
+			l.omni_range = 6.5
+			l.omni_attenuation = 1.2
+			var zl := 0.0 if n_lights == 1 else (-0.25 + 0.5 * li) * float(s.length)
+			l.position = Vector3(0, 2.4, zl)
+			l.distance_fade_enabled = true
+			l.distance_fade_begin = 20.0
+			l.distance_fade_length = 4.0
+			frame.add_child(l)
 		var vol := Area3D.new()
 		vol.name = "InteriorVolume"
 		vol.set_script(load("res://world/interactables/interior_volume.gd"))
@@ -116,6 +131,8 @@ func _build_one(s: Dictionary) -> Dictionary:
 
 func _own(n: Node, owner_node: Node) -> void:
 	for c in n.get_children():
+		if c.has_meta("runtime"):
+			continue
 		c.owner = owner_node
 		# Les portes contiennent des instances de modules : on garde leur scène liée.
 		if c.scene_file_path.is_empty():

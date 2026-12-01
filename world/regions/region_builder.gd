@@ -588,12 +588,26 @@ func _build_landmarks() -> void:
 	for l in L.landmarks:
 		var p := Vector3(l[1], height(l[1], l[2]) - 0.15 * float(l[4]), l[2])
 		var s := float(l[4])
-		_place_model(lm, NATURE + str(l[0]) + ".gltf", p, float(l[3]), Vector3.ONE * s)
-		var r := (1.6 if str(l[0]).begins_with("Rock") else 0.35) * s
+		var inst := _place_model(lm, NATURE + str(l[0]) + ".gltf", p, float(l[3]), Vector3.ONE * s)
+		if str(l[0]).begins_with("Rock"):
+			# Rochers : enveloppe convexe réelle du modèle (les cylindres débordaient de 10 m).
+			for mi in inst.find_children("*", "MeshInstance3D", true, false):
+				var hull := (mi as MeshInstance3D).mesh.create_convex_shape(true, true) as ConvexPolygonShape3D
+				var pts := PackedVector3Array()
+				var xf := Basis(Vector3.UP, deg_to_rad(float(l[3]))).scaled(Vector3.ONE * s) * (mi as MeshInstance3D).transform.basis
+				for v in hull.points:
+					pts.append(xf * v)
+				hull.points = pts
+				var hc := CollisionShape3D.new()
+				hc.shape = hull
+				hc.position = p
+				body.add_child(hc)
+			continue
+		var r := 0.35 * s
 		var cs := CollisionShape3D.new()
 		var cyl := CylinderShape3D.new()
 		cyl.radius = r
-		cyl.height = 4.0 * s if str(l[0]).begins_with("Rock") else 6.0 * s
+		cyl.height = 6.0 * s
 		cs.shape = cyl
 		cs.position = p + Vector3.UP * cyl.height * 0.3
 		body.add_child(cs)
@@ -890,8 +904,36 @@ func _mesh_of(path: String) -> Array:
 	root.add_child(scene)
 	var mesh := BuildingBuilder.merge(scene, scene)
 	scene.free()
+	_windify(mesh, path)
 	_mesh_cache[path] = [mesh]
 	return _mesh_cache[path]
+
+var _wind_mats := {}
+
+## Feuillages et herbes : matériau d'origine remplacé par le shader de vent (même texture).
+func _windify(mesh: ArrayMesh, path: String) -> void:
+	if not path.begins_with(NATURE):
+		return
+	var model := path.get_file().get_basename()
+	var hgt := maxf(mesh.get_aabb().end.y, 0.3)
+	var grass := model.begins_with("Grass") or model.begins_with("Flower") or model.begins_with("Clover") or model.begins_with("Fern") or model.begins_with("Plant")
+	for i in mesh.get_surface_count():
+		var m := mesh.surface_get_material(i) as BaseMaterial3D
+		if m == null or not (m.resource_name.begins_with("Leaves") or m.resource_name in ["Grass", "Flowers"]):
+			continue
+		var key := "%s|%s" % [m.resource_name, model]
+		if not _wind_mats.has(key):
+			var sm := ShaderMaterial.new()
+			sm.shader = load("res://assets/shaders/foliage_wind.gdshader")
+			sm.resource_name = "Wind_" + m.resource_name
+			sm.set_shader_parameter("albedo_tex", m.albedo_texture)
+			sm.set_shader_parameter("albedo_color", m.albedo_color)
+			sm.set_shader_parameter("alpha_cut", m.alpha_scissor_threshold if m.transparency == BaseMaterial3D.TRANSPARENCY_ALPHA_SCISSOR else 0.01)
+			sm.set_shader_parameter("height_ref", hgt)
+			sm.set_shader_parameter("sway", 0.09 if grass else clampf(hgt * 0.018, 0.04, 0.16))
+			sm.set_shader_parameter("speed", 1.7 if grass else 1.1)
+			_wind_mats[key] = sm
+		mesh.surface_set_material(i, _wind_mats[key])
 
 func _multimesh(parent: Node3D, label: String, path: String, xf: Array[Transform3D], vis_end: float, shadows: bool) -> MultiMeshInstance3D:
 	var mm := MultiMesh.new()

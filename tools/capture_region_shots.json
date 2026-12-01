@@ -1,0 +1,357 @@
+[
+ {
+  "name": "01_vue_aerienne",
+  "free": [
+   95,
+   75,
+   85
+  ],
+  "look": [
+   0,
+   0,
+   -20
+  ],
+  "fov": 60
+ },
+ {
+  "name": "02_entree_nord_du_bourg",
+  "player": [
+   2,
+   -78
+  ],
+  "facing": 0,
+  "yaw": 0.15,
+  "pitch": -0.15,
+  "zoom": 5.0,
+  "npcs": [
+   [
+    "villager_female",
+    -1.5,
+    -70,
+    180,
+    -1.5,
+    -60
+   ],
+   [
+    "villager_male",
+    4.5,
+    -66,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "03_place_du_marche",
+  "player": [
+   -4,
+   16
+  ],
+  "facing": 180,
+  "yaw": 0.3,
+  "pitch": -0.22,
+  "zoom": 6.5,
+  "npcs": [
+   [
+    "villager_female",
+    -10.7,
+    -10.7,
+    45
+   ],
+   [
+    "villager_female_ranger",
+    10.7,
+    -10.7,
+    -45
+   ],
+   [
+    "villager_male",
+    5.5,
+    0,
+    270
+   ],
+   [
+    "villager_female",
+    3,
+    8,
+    200,
+    -6,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "04_rue_avec_personnage",
+  "player": [
+   30,
+   -4
+  ],
+  "facing": 90,
+  "yaw": -0.6,
+  "pitch": -0.2,
+  "zoom": 4.2,
+  "npcs": [
+   [
+    "villager_female_ranger",
+    36,
+    -2,
+    270,
+    20,
+    -2
+   ],
+   [
+    "villager_male",
+    40,
+    2,
+    180
+   ]
+  ]
+ },
+ {
+  "name": "05_auberge_facade",
+  "player": [
+   40,
+   -44
+  ],
+  "facing": 0,
+  "yaw": 0.4,
+  "pitch": -0.1,
+  "zoom": 5.5,
+  "npcs": [
+   [
+    "villager_female",
+    44,
+    -42,
+    200
+   ]
+  ]
+ },
+ {
+  "name": "06_auberge_interieur",
+  "door": "lot_1_4",
+  "inside": 3.0,
+  "yaw": 0.0,
+  "pitch": -0.25,
+  "zoom": 3.0
+ },
+ {
+  "name": "07_guilde_interieur",
+  "door": "lot_1_3",
+  "inside": 3.0,
+  "yaw": 0.5,
+  "pitch": -0.25,
+  "zoom": 3.0
+ },
+ {
+  "name": "08_forge",
+  "player": [
+   -40,
+   -46
+  ],
+  "facing": 0,
+  "yaw": -0.5,
+  "pitch": -0.2,
+  "zoom": 6.0
+ },
+ {
+  "name": "09_champs_sud",
+  "player": [
+   -6,
+   92
+  ],
+  "facing": 270,
+  "yaw": 0.3,
+  "pitch": -0.15,
+  "zoom": 6.0
+ },
+ {
+  "name": "10_foret_sentier",
+  "player": [
+   -14,
+   -112
+  ],
+  "facing": 220,
+  "yaw": 0.2,
+  "pitch": -0.12,
+  "zoom": 4.5
+ },
+ {
+  "name": "11_clairiere_pierre",
+  "player": [
+   -36,
+   -140
+  ],
+  "facing": 200,
+  "yaw": 0.6,
+  "pitch": -0.15,
+  "zoom": 6.5
+ },
+ {
+  "name": "12_ruisseau_pont",
+  "player": [
+   -84,
+   2
+  ],
+  "facing": 270,
+  "yaw": 0.5,
+  "pitch": -0.18,
+  "zoom": 6.5
+ },
+ {
+  "name": "13_entree_donjon",
+  "player": [
+   8,
+   -224
+  ],
+  "facing": 180,
+  "yaw": 0.3,
+  "pitch": 0.0,
+  "zoom": 6.5
+ },
+ {
+  "name": "14_villageoise_gros_plan",
+  "player": [
+   12,
+   26
+  ],
+  "facing": 0,
+  "yaw": 0.9,
+  "pitch": -0.08,
+  "zoom": 2.6,
+  "npcs": [
+   [
+    "villager_female",
+    12.9,
+    27.6,
+    250
+   ],
+   [
+    "villager_female_ranger",
+    11.2,
+    28.4,
+    200
+   ]
+  ]
+ },
+ {
+  "name": "15_crypte_entree",
+  "zone": "dungeon",
+  "spawn": "entrance",
+  "player": [
+   6,
+   7
+  ],
+  "y": 0,
+  "facing": 180,
+  "yaw": 0.35,
+  "pitch": -0.15,
+  "zoom": 4.5
+ },
+ {
+  "name": "16_salle_des_piliers",
+  "zone": "dungeon",
+  "player": [
+   5,
+   24
+  ],
+  "y": 0,
+  "facing": 0,
+  "yaw": 0.3,
+  "pitch": -0.15,
+  "zoom": 5.0
+ },
+ {
+  "name": "17_corps_de_garde",
+  "zone": "dungeon",
+  "player": [
+   -16,
+   27
+  ],
+  "y": 0,
+  "facing": 270,
+  "yaw": 0.3,
+  "pitch": -0.18,
+  "zoom": 5.0
+ },
+ {
+  "name": "18_ossuaire",
+  "zone": "dungeon",
+  "player": [
+   28,
+   27
+  ],
+  "y": 0,
+  "facing": 90,
+  "yaw": -0.3,
+  "pitch": -0.18,
+  "zoom": 5.0
+ },
+ {
+  "name": "19_escalier_vers_le_gardien",
+  "zone": "dungeon",
+  "free": [
+   6,
+   0.2,
+   50
+  ],
+  "look": [
+   5,
+   -0.5,
+   42
+  ],
+  "fov": 70
+ },
+ {
+  "name": "20_salle_du_gardien",
+  "zone": "dungeon",
+  "player": [
+   5,
+   66
+  ],
+  "y": -2,
+  "facing": 180,
+  "yaw": 0.2,
+  "pitch": -0.1,
+  "zoom": 6.0
+ },
+ {
+  "name": "21_salle_du_tresor",
+  "zone": "dungeon",
+  "player": [
+   5,
+   79
+  ],
+  "y": -2,
+  "facing": 0,
+  "yaw": 0.3,
+  "pitch": -0.2,
+  "zoom": 4.5
+ },
+ {
+  "name": "22_galerie_retour",
+  "zone": "dungeon",
+  "player": [
+   34,
+   70
+  ],
+  "y": -2,
+  "facing": 180,
+  "yaw": 0.2,
+  "pitch": -0.15,
+  "zoom": 4.2
+ },
+ {
+  "name": "23_sortie_vers_le_jour",
+  "zone": "dungeon",
+  "free": [
+   6,
+   2.2,
+   8.5
+  ],
+  "look": [
+   6,
+   1.0,
+   0.5
+  ],
+  "fov": 70
+ }
+]
