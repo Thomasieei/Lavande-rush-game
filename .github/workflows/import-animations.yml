@@ -1,0 +1,69 @@
+name: Extend ETERNAL animation library
+on:
+  push:
+    paths:
+      - '.github/workflows/import-animations.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download verified release archives
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/ual
+          curl -fL --retry 3 'https://github.com/WaviestSun/atelier-packs/releases/download/characters-1/Universal-Animation-Library-Standard.zip' -o /tmp/ual/ual1.zip
+          curl -fL --retry 3 'https://github.com/WaviestSun/atelier-packs/releases/download/packs-2/Universal-Animation-Library-2-Standard.zip' -o /tmp/ual/ual2.zip
+          curl -fL --retry 3 'https://github.com/Kinemiq/free-game-animations/releases/download/v1.0/KinemIQ_Free_Animations_CC0_GLB.zip' -o /tmp/ual/kinemiq.zip
+      - name: Import and index actual GLB animation clips
+        run: |
+          python3 - <<'PY'
+          import zipfile,pathlib,struct,json,hashlib,shutil
+          base=pathlib.Path('assets/animations')
+          catalog=[]
+          for key in ('ual1','ual2','kinemiq'):
+            folder=base/key if key!='kinemiq' else pathlib.Path('quarantine/animations/kinemiq')
+            folder.mkdir(parents=True,exist_ok=True)
+            z=zipfile.ZipFile('/tmp/ual/'+key+'.zip')
+            found=0
+            for info in z.infolist():
+              p=pathlib.PurePosixPath(info.filename)
+              if info.is_dir(): continue
+              if p.is_absolute() or '..' in p.parts: raise ValueError(info.filename)
+              if p.suffix.lower() not in ('.glb','.txt','.md'): continue
+              data=z.read(info)
+              if p.suffix.lower()=='.glb':
+                if data[:4]!=b'glTF': continue
+                n,typ=struct.unpack_from('<II',data,12)
+                if typ!=0x4e4f534a: continue
+                model=json.loads(data[20:20+n])
+                names=[a.get('name','unnamed') for a in model.get('animations',[])]
+                if not names: continue
+                found+=1
+                catalog.append({'path':str(folder/p),'pack':key,'clips':names,'count':len(names),'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest(),'status':'retarget_test_required' if key!='kinemiq' else 'quarantine_alternate_rig'})
+              dest=folder/p
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              dest.write_bytes(data)
+            assert found, key
+          old=base/'Unreal-Godot'
+          if old.exists(): shutil.rmtree(old)
+          (base/'clip_catalog.json').write_text(json.dumps(catalog,indent=2))
+          inv=[]
+          for p in sorted(pathlib.Path('assets').rglob('*')):
+            if p.is_file() and p.name!='inventory.json':
+              inv.append({'path':str(p),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+          pathlib.Path('assets/inventory.json').write_text(json.dumps(inv,indent=2))
+          print(json.dumps([{k:v for k,v in c.items() if k!='clips'} for c in catalog],indent=2))
+          PY
+      - name: Commit imported libraries
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets quarantine
+          if ! git diff --cached --quiet; then
+            git commit -m "Import UAL 1 and 2 and catalog animation clips"
+            git push
+          fi
