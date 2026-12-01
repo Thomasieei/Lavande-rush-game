@@ -1,0 +1,8 @@
+[
+  {"id": "outfit_peasant", "slot": "outfit", "name": "Tenue de paysan", "hides_hair": false,
+   "models": {"male": "assets/characters/eternal/male_outfit_peasant.glb", "female": "assets/characters/eternal/female_outfit_peasant.glb"},
+   "body_models": {"male": "assets/characters/eternal/male_base_for_peasant.glb", "female": "assets/characters/eternal/female_base_for_peasant.glb"}},
+  {"id": "outfit_ranger", "slot": "outfit", "name": "Tenue de rôdeur", "hides_hair": true,
+   "models": {"male": "assets/characters/eternal/male_outfit_ranger.glb", "female": "assets/characters/eternal/female_outfit_ranger.glb"},
+   "body_models": {"male": "assets/characters/eternal/male_base_for_ranger.glb", "female": "assets/characters/eternal/female_base_for_ranger.glb"}}
+]

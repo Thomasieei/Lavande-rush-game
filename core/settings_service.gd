@@ -23,6 +23,7 @@ var sfx_volume := 1.0
 var camera_sensitivity := 1.0
 
 func _ready() -> void:
+	InputActions.ensure()
 	quality = _default_tier()
 	load_settings()
 	apply()

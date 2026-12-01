@@ -1,0 +1,5 @@
+[
+  {"id": "ual1", "path": "assets/animations/ual1/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb", "root_motion": false},
+  {"id": "ual2", "path": "assets/animations/ual2/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb", "root_motion": false},
+  {"id": "ual1_rm", "path": "assets/animations/ual1/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb", "root_motion": true}
+]

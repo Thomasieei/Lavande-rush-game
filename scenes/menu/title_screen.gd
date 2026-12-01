@@ -3,6 +3,7 @@ extends Control
 ## Aucune logique de jeu ici : tout passe par SaveService, Settings et SceneRouter.
 
 const WORLD_SCENE := "res://scenes/world/world_root.tscn"
+const LAB_SCENE := "res://scenes/test/movement_lab.tscn"   # outil de validation (versions de test)
 const QUALITY_NAMES := {&"low": "Basse", &"medium": "Moyenne", &"high": "Haute"}
 
 var main_menu: VBoxContainer
@@ -57,6 +58,8 @@ func _ready() -> void:
 	continue_button = _menu_button(main_menu, "Continuer", _on_continue)
 	_menu_button(main_menu, "Nouvelle partie", _open_slots)
 	_menu_button(main_menu, "Options", _open_options)
+	if OS.is_debug_build():
+		_menu_button(main_menu, "Terrain d'essai", func(): SceneRouter.goto(LAB_SCENE))
 	_menu_button(main_menu, "Quitter", _quit)
 
 	slots_panel = _panel(column, "Choisir un emplacement")

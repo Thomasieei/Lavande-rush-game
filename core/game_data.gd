@@ -74,8 +74,11 @@ func _load_table(table: StringName, spec: Dictionary, id_re: RegEx) -> void:
 			if str(row.get(field)) not in enums[field]:
 				_fail("%s/%s : %s='%s' hors liste" % [table, id, field, row.get(field)])
 		for field in spec.get("files", []):
-			if not _res_exists(str(row[field])):
-				_fail("%s/%s : fichier absent %s" % [table, id, row[field]])
+			var value = row.get(field)
+			var paths: Array = value.values() if value is Dictionary else [value]
+			for path in paths:
+				if not _res_exists(str(path)):
+					_fail("%s/%s : fichier absent %s" % [table, id, path])
 		for pattern in spec.get("file_patterns", []):
 			var p := str(pattern).replace("{id}", id)
 			if not _res_exists(p):
@@ -91,9 +94,20 @@ func _check_refs(table: StringName, spec: Dictionary) -> void:
 	for field in refs:
 		var target := StringName(refs[field])
 		for id in _order.get(table, []):
-			var value := str(_tables[table][id][field])
+			var value := str(_field(_tables[table][id], field))
+			if value.is_empty():
+				continue  # référence optionnelle absente
 			if not has(target, value):
 				_fail("%s/%s : %s='%s' introuvable dans %s" % [table, id, field, value, target])
+
+## Lit un champ éventuellement imbriqué ("equipment.outfit").
+func _field(row: Dictionary, path: String) -> Variant:
+	var cur: Variant = row
+	for part in path.split("."):
+		if not cur is Dictionary or not cur.has(part):
+			return ""
+		cur = cur[part]
+	return cur
 
 # --- Lecture publique (lecture seule) -------------------------------------
 

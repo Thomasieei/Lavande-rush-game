@@ -63,6 +63,7 @@ func close_game() -> void:
 func save_current() -> bool:
 	if not has_active_game():
 		return false
+	EventBus.save_preparing.emit()
 	return write_slot(active_slot, data)
 
 func autosave() -> void:
@@ -111,12 +112,20 @@ func write_slot(slot: int, payload: Dictionary) -> bool:
 	if write_err != OK or _read_envelope(tmp).is_empty():
 		DirAccess.remove_absolute(tmp)
 		return _write_failed(slot, "vérification après écriture échouée")
-	if FileAccess.file_exists(path):
-		if FileAccess.file_exists(path + ".bak"):
+	# Rotation : l'ancienne sauvegarde valide devient .bak. Si la rotation échoue,
+	# on abandonne en laissant le fichier principal intact (jamais de perte).
+	var had_main := FileAccess.file_exists(path)
+	if had_main:
+		if FileAccess.file_exists(path + ".bak") or DirAccess.dir_exists_absolute(path + ".bak"):
 			DirAccess.remove_absolute(path + ".bak")
-		DirAccess.rename_absolute(path, path + ".bak")
+		if DirAccess.rename_absolute(path, path + ".bak") != OK:
+			DirAccess.remove_absolute(tmp)
+			return _write_failed(slot, "rotation vers .bak impossible ; sauvegarde précédente conservée")
 	if DirAccess.rename_absolute(tmp, path) != OK:
-		return _write_failed(slot, "renommage final impossible")
+		if had_main:
+			DirAccess.rename_absolute(path + ".bak", path)  # restaure la sauvegarde précédente
+		DirAccess.remove_absolute(tmp)
+		return _write_failed(slot, "renommage final impossible ; sauvegarde précédente restaurée")
 	last_save_ms = (Time.get_ticks_usec() - t0) / 1000.0
 	EventBus.save_completed.emit(slot, true)
 	return true
@@ -168,7 +177,8 @@ func _default_payload() -> Dictionary:
 	var region := "bourg_reference" if GameData.has(&"regions", "bourg_reference") else ""
 	return {
 		"player": {"display_name": "", "region_id": region, "position": [0.0, 0.0, 0.0],
-			"yaw": 0.0, "level": 1, "xp": 0, "coins": 0, "inventory": {}},
+			"yaw": 0.0, "level": 1, "xp": 0, "coins": 0, "inventory": {},
+			"has_spawned": false, "equipment": {}, "appearance": {}, "stats": {}},
 		"world": {"minute": 0, "seed": randi()},
 		"flags": {},
 		"stats": {"play_time_s": 0.0},
@@ -193,6 +203,20 @@ func sanitize(payload: Dictionary) -> Dictionary:
 			elif qty > 0:
 				inv[str(item_id)] = qty
 	player.inventory = inv
+	var equip := {}
+	if player.get("equipment") is Dictionary:
+		for slot in player.equipment:
+			var item := str(player.equipment[slot])
+			if GameData.has(&"outfits", item):
+				equip[str(slot)] = item
+			else:
+				push_warning("SaveService: équipement inconnu retiré '%s'" % item)
+	player.equipment = equip
+	if player.get("appearance") is Dictionary:
+		for key in ["hair", "facial_hair"]:
+			var hair := str(player.appearance.get(key, ""))
+			if not hair.is_empty() and not GameData.has(&"hairstyles", hair):
+				player.appearance[key] = ""
 	player.coins = maxi(0, int(player.coins))
 	player.level = maxi(1, int(player.level))
 	return clean

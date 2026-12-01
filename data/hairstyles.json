@@ -1,0 +1,8 @@
+[
+  {"id": "hair_simple_parted", "body": "male", "name": "Raie sur le côté", "model": "assets/characters/eternal/male_hair_simpleparted.glb"},
+  {"id": "hair_buzzed", "body": "male", "name": "Rasé", "model": "assets/characters/eternal/male_hair_buzzed.glb"},
+  {"id": "beard_full", "body": "male", "name": "Barbe", "model": "assets/characters/eternal/male_hair_beard.glb", "facial": true},
+  {"id": "hair_long", "body": "female", "name": "Longs", "model": "assets/characters/eternal/female_hair_long.glb"},
+  {"id": "hair_buns", "body": "female", "name": "Chignons", "model": "assets/characters/eternal/female_hair_buns.glb"},
+  {"id": "hair_buzzed_female", "body": "female", "name": "Rasé", "model": "assets/characters/eternal/female_hair_buzzedfemale.glb"}
+]

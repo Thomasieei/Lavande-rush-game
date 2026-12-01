@@ -1,21 +1,25 @@
 extends Node3D
 ## Racine du monde : charge la région de la sauvegarde active, applique la qualité,
-## fournit le HUD minimal (sauvegarder, menu). La région elle-même est construite à l'étape 3 :
-## ici, seuls le terrain de base, le ciel et la lumière sont présents (aucun bâtiment factice).
+## place le joueur (position sauvegardée ou point d'apparition) et le HUD minimal.
+## La région elle-même est construite à l'étape 3 : ici, terrain de base, ciel et lumière.
 
 const TITLE_SCENE := "res://scenes/menu/title_screen.tscn"
 
 @onready var sun: DirectionalLight3D = $Sun
-@onready var camera: Camera3D = $Camera3D
 var region: Dictionary = {}
+var player: Player
 var _status: Label
-var _orbit := 0.0
 
 func _ready() -> void:
 	if not SaveService.has_active_game():
 		SaveService.new_game(0)  # lancement direct de la scène depuis l'éditeur
 	region = GameData.get_entry(&"regions", str(SaveService.data.player.region_id))
 	_apply_quality(Settings.quality)
+	player = Player.new()
+	player.name = "Player"
+	add_child(player)
+	if not SaveService.data.player.get("has_spawned", false):
+		player.global_position = $PlayerSpawn.global_position + Vector3.UP * 0.05
 	EventBus.quality_changed.connect(_apply_quality)
 	EventBus.save_completed.connect(_on_saved)
 	EventBus.save_failed.connect(func(_s, reason): _status.text = "Échec : " + reason)
@@ -23,12 +27,6 @@ func _ready() -> void:
 
 func _apply_quality(_tier: StringName) -> void:
 	sun.shadow_enabled = bool(Settings.tier_values().shadows)
-
-func _process(delta: float) -> void:
-	# Caméra d'observation lente en attendant le personnage (étape 2).
-	_orbit += delta * 0.04
-	camera.position = Vector3(sin(_orbit) * 34.0, 13.0, cos(_orbit) * 34.0)
-	camera.look_at(Vector3(0, 1.5, 0))
 
 func _build_hud() -> void:
 	var hud := CanvasLayer.new()

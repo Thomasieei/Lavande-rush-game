@@ -1,0 +1,93 @@
+{
+  "generator": "tools/build_characters.py",
+  "sources": [
+    "quarantine/characters/universal_base (CC0)",
+    "quarantine/equipment/outfits (CC0)"
+  ],
+  "outputs": [
+    {
+      "file": "male_outfit_peasant.glb",
+      "triangles": 12894,
+      "removed_triangles": 0,
+      "surfaces": 2
+    },
+    {
+      "file": "male_base_for_peasant.glb",
+      "triangles": 4758,
+      "removed_triangles": 9560,
+      "surfaces": 3
+    },
+    {
+      "file": "male_outfit_ranger.glb",
+      "triangles": 26982,
+      "removed_triangles": 0,
+      "surfaces": 2
+    },
+    {
+      "file": "male_base_for_ranger.glb",
+      "triangles": 4744,
+      "removed_triangles": 9574,
+      "surfaces": 3
+    },
+    {
+      "file": "male_hair_simpleparted.glb",
+      "triangles": 1301,
+      "removed_triangles": 0,
+      "surfaces": 1
+    },
+    {
+      "file": "male_hair_buzzed.glb",
+      "triangles": 830,
+      "removed_triangles": 0,
+      "surfaces": 1
+    },
+    {
+      "file": "male_hair_beard.glb",
+      "triangles": 1034,
+      "removed_triangles": 0,
+      "surfaces": 1
+    },
+    {
+      "file": "female_outfit_peasant.glb",
+      "triangles": 13568,
+      "removed_triangles": 0,
+      "surfaces": 1
+    },
+    {
+      "file": "female_base_for_peasant.glb",
+      "triangles": 5422,
+      "removed_triangles": 9638,
+      "surfaces": 3
+    },
+    {
+      "file": "female_outfit_ranger.glb",
+      "triangles": 26966,
+      "removed_triangles": 0,
+      "surfaces": 2
+    },
+    {
+      "file": "female_base_for_ranger.glb",
+      "triangles": 5418,
+      "removed_triangles": 9642,
+      "surfaces": 3
+    },
+    {
+      "file": "female_hair_long.glb",
+      "triangles": 2906,
+      "removed_triangles": 0,
+      "surfaces": 1
+    },
+    {
+      "file": "female_hair_buns.glb",
+      "triangles": 3284,
+      "removed_triangles": 0,
+      "surfaces": 1
+    },
+    {
+      "file": "female_hair_buzzedfemale.glb",
+      "triangles": 830,
+      "removed_triangles": 0,
+      "surfaces": 1
+    }
+  ]
+}

@@ -4,36 +4,167 @@
   "tables": {
     "items": {
       "source": "data/items.json",
-      "required": ["id", "model", "category"],
-      "files": ["model"],
-      "file_patterns": ["assets/ui/eternal_items/{id}.png"],
-      "enums": {"category": ["equipment", "items"]}
+      "required": [
+        "id",
+        "model",
+        "category"
+      ],
+      "files": [
+        "model"
+      ],
+      "file_patterns": [
+        "assets/ui/eternal_items/{id}.png"
+      ],
+      "enums": {
+        "category": [
+          "equipment",
+          "items"
+        ]
+      }
     },
     "skills": {
       "source": "assets/ui/skills_draft/catalog.json",
-      "required": ["id", "name", "category", "icon"],
-      "files": ["icon"]
+      "required": [
+        "id",
+        "name",
+        "category",
+        "icon"
+      ],
+      "files": [
+        "icon"
+      ]
     },
     "prefabs": {
       "source": "world/prefabs_draft/catalog.json",
       "id_field": "role",
-      "required": ["role", "path", "size_m", "activity_points"],
-      "files": ["path"]
+      "required": [
+        "role",
+        "path",
+        "size_m",
+        "activity_points"
+      ],
+      "files": [
+        "path"
+      ]
     },
     "npc_roles": {
       "source": "data/npc_roles.json",
-      "required": ["id", "produces", "quantity"]
+      "required": [
+        "id",
+        "produces",
+        "quantity"
+      ]
     },
     "regions": {
       "source": "data/regions.json",
-      "required": ["id", "name", "plan", "zones"],
-      "files": ["plan"]
+      "required": [
+        "id",
+        "name",
+        "plan",
+        "zones"
+      ],
+      "files": [
+        "plan"
+      ]
     },
     "town_lots": {
       "source": "world/plans/reference_town.json",
       "key": "lots",
-      "required": ["id", "prefab", "x", "z", "yaw"],
-      "refs": {"prefab": "prefabs"}
+      "required": [
+        "id",
+        "prefab",
+        "x",
+        "z",
+        "yaw"
+      ],
+      "refs": {
+        "prefab": "prefabs"
+      }
+    },
+    "animation_libraries": {
+      "source": "data/animation_libraries.json",
+      "required": [
+        "id",
+        "path",
+        "root_motion"
+      ],
+      "files": [
+        "path"
+      ]
+    },
+    "animations": {
+      "source": "data/animations.json",
+      "required": [
+        "id",
+        "library",
+        "clip",
+        "role"
+      ],
+      "enums": {
+        "role": [
+          "locomotion",
+          "idle_variant",
+          "air",
+          "action"
+        ]
+      },
+      "refs": {
+        "library": "animation_libraries",
+        "root_motion_library": "animation_libraries"
+      }
+    },
+    "outfits": {
+      "source": "data/outfits.json",
+      "required": [
+        "id",
+        "slot",
+        "name",
+        "models",
+        "body_models",
+        "hides_hair"
+      ],
+      "files": [
+        "models",
+        "body_models"
+      ],
+      "enums": {
+        "slot": [
+          "outfit"
+        ]
+      }
+    },
+    "hairstyles": {
+      "source": "data/hairstyles.json",
+      "required": [
+        "id",
+        "body",
+        "name",
+        "model"
+      ],
+      "files": [
+        "model"
+      ],
+      "enums": {
+        "body": [
+          "male",
+          "female"
+        ]
+      }
+    },
+    "actors": {
+      "source": "data/actors.json",
+      "required": [
+        "id",
+        "appearance",
+        "equipment",
+        "stats",
+        "movement"
+      ],
+      "refs": {
+        "equipment.outfit": "outfits",
+        "appearance.hair": "hairstyles",
+        "appearance.facial_hair": "hairstyles"
+      }
     }
   }
 }

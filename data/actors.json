@@ -1,0 +1,15 @@
+[
+  {
+    "id": "player_default",
+    "appearance": {"body": "male", "hair": "hair_simple_parted", "facial_hair": "", "hair_color": "#3b2a20"},
+    "equipment": {"outfit": "outfit_peasant"},
+    "stats": {"max_health": 100, "max_stamina": 100, "max_mana": 50,
+              "stamina_regen": 22.0, "stamina_regen_delay": 0.9, "sprint_cost": 16.0,
+              "jump_cost": 8.0, "dodge_cost": 22.0},
+    "movement": {"walk_speed": 0.975, "jog_speed": 5.357, "sprint_speed": 8.25,
+                 "walk_threshold": 0.55, "acceleration": 22.0, "deceleration": 26.0,
+                 "air_control": 0.35, "turn_speed_deg": 720.0, "jump_height": 1.15,
+                 "step_height": 0.35, "max_slope_deg": 46.0, "coyote_time": 0.12, "jump_buffer": 0.15,
+                 "capsule_radius": 0.32, "capsule_height": 1.78}
+  }
+]

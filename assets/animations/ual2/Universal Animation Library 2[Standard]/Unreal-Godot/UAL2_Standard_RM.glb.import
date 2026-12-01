@@ -1,15 +1,15 @@
 [remap]
 
-importer="scene"
+importer="animation_library"
 importer_version=1
-type="PackedScene"
+type="AnimationLibrary"
 uid="uid://cxfy8t1fkq7hw"
-path="res://.godot/imported/UAL2_Standard_RM.glb-242fe8739899c21518cc9bcf105dfd30.scn"
+path="res://.godot/imported/UAL2_Standard_RM.glb-242fe8739899c21518cc9bcf105dfd30.res"
 
 [deps]
 
 source_file="res://assets/animations/ual2/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb"
-dest_files=["res://.godot/imported/UAL2_Standard_RM.glb-242fe8739899c21518cc9bcf105dfd30.scn"]
+dest_files=["res://.godot/imported/UAL2_Standard_RM.glb-242fe8739899c21518cc9bcf105dfd30.res"]
 
 [params]
 

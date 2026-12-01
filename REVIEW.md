@@ -10,3 +10,6 @@ Code examiné : dev @ e8a754adc410406aeff1cce7ec2f780722516830; CI sur 8c309b3a5
 - Le sol, la calibration des moteurs et l'export Android (JSON et icône) restent aux jalons prévus. Aucun APK étape 2.
 - Branche officielle : dev, main = ressources. Ne pas fusionner le jeu vers main; ne pas déplacer le travail vers develop/eternal. Pousser code et DEV_STATE.md sur dev. Lire docs/HANDOFF.md et cette revue avant chaque étape.
 - Étape suivante autorisée : 2 uniquement, sous réserve de transmission du prompt par le joueur.
+
+## Étape 2 — en attente de revue ChatGPT
+Prête à relire sur `dev` (voir DEV_STATE.md, tests `tools/test_player.gd` et `tools/test_foundations.gd`). Correction demandée à l'étape 1 (retour du renommage `.bak`) traitée dans `core/save_service.gd`, test ciblé ajouté.

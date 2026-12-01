@@ -9,6 +9,13 @@ on:
       - 'ui/theme/**'
       - 'world/plans/**'
       - 'tools/test_foundations.gd'
+      - 'tools/test_player.gd'
+      - 'actors/**'
+      - 'ui/hud/**'
+      - 'ui/icons/**'
+      - 'scenes/test/**'
+      - 'assets/characters/**'
+      - 'world/interactables/**'
       - 'tools/smoke_prefabs.gd'
       - 'project.godot'
       - 'assets/shaders/**'
@@ -19,7 +26,7 @@ permissions:
 jobs:
   smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - name: Fetch pinned Godot 4.7.2
@@ -38,6 +45,8 @@ jobs:
           if grep -Eq 'SCRIPT ERROR:|Parse Error:|Failed loading resource' /tmp/smoke.log; then exit 1; fi
           "$godot" --headless --path . --script tools/test_foundations.gd 2>&1 | tee /tmp/foundations.log
           if grep -Eq 'SCRIPT ERROR:|Parse Error:|Failed loading resource' /tmp/foundations.log; then exit 1; fi
+          "$godot" --headless --path . --script tools/test_player.gd 2>&1 | tee /tmp/player.log
+          if grep -Eq 'SCRIPT ERROR:|Parse Error:|Failed loading resource' /tmp/player.log; then exit 1; fi
       - name: Upload diagnostics
         if: always()
         uses: actions/upload-artifact@v4
@@ -47,3 +56,4 @@ jobs:
             /tmp/import.log
             /tmp/smoke.log
             /tmp/foundations.log
+            /tmp/player.log

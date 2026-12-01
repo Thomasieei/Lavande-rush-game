@@ -6,6 +6,7 @@ extends Node
 signal data_loaded(report: Dictionary)
 signal quality_changed(tier: StringName)
 signal game_started(slot: int, is_new: bool)
+signal save_preparing  # juste avant l'écriture : chaque système recopie son état dans SaveService.data
 signal save_completed(slot: int, ok: bool)
 signal save_failed(slot: int, reason: String)
 signal scene_change_started(path: String)

@@ -1,0 +1,15 @@
+[
+  {"id": "idle", "library": "ual1", "clip": "Idle", "role": "locomotion"},
+  {"id": "idle_fold_arms", "library": "ual2", "clip": "Idle_FoldArms", "role": "idle_variant"},
+  {"id": "idle_look", "library": "ual1", "clip": "Idle_Talking", "role": "idle_variant"},
+  {"id": "walk", "library": "ual1", "clip": "Walk", "role": "locomotion", "native_speed": 0.975},
+  {"id": "jog", "library": "ual1", "clip": "Jog_Fwd", "role": "locomotion", "native_speed": 5.357},
+  {"id": "sprint", "library": "ual1", "clip": "Sprint", "role": "locomotion", "native_speed": 8.25},
+  {"id": "jump_start", "library": "ual1", "clip": "Jump_Start", "role": "air"},
+  {"id": "fall", "library": "ual1", "clip": "Jump", "role": "air"},
+  {"id": "land", "library": "ual1", "clip": "Jump_Land", "role": "air"},
+  {"id": "dodge_roll", "library": "ual1", "clip": "Roll", "role": "action", "root_motion_library": "ual1_rm"},
+  {"id": "interact", "library": "ual1", "clip": "Interact", "role": "action"},
+  {"id": "pick_up", "library": "ual1", "clip": "PickUp_Table", "role": "action"},
+  {"id": "open_chest", "library": "ual2", "clip": "Chest_Open", "role": "action"}
+]

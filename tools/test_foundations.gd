@@ -84,6 +84,21 @@ func _test_save() -> void:
 	var rec: Dictionary = s.read_slot(1)
 	_ok(s.last_result == s.Result.RECOVERED_FROM_BACKUP, "corruption détectée, repli sur .bak")
 	_ok(int(rec.player.coins) == 42, "données de secours = sauvegarde précédente")
+	# Rotation .bak impossible (un dossier non vide occupe le nom) : échec propre, sauvegarde intacte.
+	s.write_slot(1, data)
+	var blocker: String = s.slot_path(1) + ".bak"
+	DirAccess.remove_absolute(blocker)
+	DirAccess.make_dir_recursive_absolute(blocker)
+	var pin := FileAccess.open(blocker.path_join("verrou"), FileAccess.WRITE)
+	pin.store_string("x")
+	pin.close()
+	data.player.coins = 99
+	_ok(not s.write_slot(1, data), "rotation .bak impossible -> écriture refusée")
+	var kept: Dictionary = s.read_slot(1)
+	_ok(s.last_result == s.Result.OK and int(kept.player.coins) == 43, "sauvegarde précédente intacte après échec")
+	DirAccess.remove_absolute(blocker.path_join("verrou"))
+	DirAccess.remove_absolute(blocker)
+	_ok(not FileAccess.file_exists(s.slot_path(1) + ".tmp"), "aucun fichier temporaire abandonné")
 	# Tout corrompu -> erreur propre, aucune donnée inventée
 	for p in [s.slot_path(1), s.slot_path(1) + ".bak"]:
 		var w := FileAccess.open(p, FileAccess.WRITE)
