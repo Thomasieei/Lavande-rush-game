@@ -1,0 +1,56 @@
+name: Import ETERNAL assets
+on:
+  push:
+    paths:
+      - '.github/workflows/import-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned free Quaternius mirror
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --filter=blob:none --no-checkout https://github.com/agentkaerf/FreeModels.git /tmp/eternal-source
+          git -C /tmp/eternal-source checkout $(git -C /tmp/eternal-source rev-parse origin/main)
+          mkdir -p assets
+          python3 - <<'PY'
+          import shutil, pathlib, json, hashlib
+          src=pathlib.Path('/tmp/eternal-source')
+          packs={
+            'Medieval Village MegaKit[Standard]':'architecture',
+            'Fantasy Props MegaKit[Standard]':'props',
+            'Stylized Nature MegaKit[Standard]':'nature',
+            'Ultimate Animated Animals - July 2021':'animals',
+            'Universal Animation Library 2[Standard]':'animations',
+          }
+          records=[]
+          for source,dest in packs.items():
+            root=src/source
+            licenses=list(root.glob('License*.txt'))
+            assert licenses and any('CC0' in p.read_text(errors='replace') for p in licenses), source
+            for p in root.rglob('*'):
+              if not p.is_file(): continue
+              rel=p.relative_to(root)
+              if not (p.suffix.lower() in {'.gltf','.glb','.bin','.png','.jpg','.jpeg','.txt'} and not p.name.lower().startswith('preview')): continue
+              if 'Female Mannequin' in rel.parts: continue
+              target=pathlib.Path('assets')/dest/rel
+              target.parent.mkdir(parents=True,exist_ok=True)
+              shutil.copy2(p,target)
+              records.append({'path':str(target),'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest()})
+          pathlib.Path('assets/inventory.json').write_text(json.dumps(records,indent=2))
+          print('Imported',len(records),'files')
+          PY
+      - name: Commit imported assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          if ! git diff --cached --quiet; then
+            git commit -m "Import ETERNAL 3D assets and checksum inventory"
+            git push
+          fi
