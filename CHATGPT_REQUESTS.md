@@ -10,4 +10,35 @@ Ce registre est partagé sur dev. Claude doit solliciter ChatGPT de sa propre in
 - Le joueur lance les sessions et valide les étapes; aucune sollicitation automatique d'une IA par l'autre.
 
 ## Demandes ouvertes
-Aucune demande déposée par Claude à ce jour. Les pistes identifiées dans REVIEW.md doivent être qualifiées par Claude dès la reprise de l'étape 3.
+
+### REQ-001 — Animations de départ, d'arrêt, de pivot et de virage
+- Auteur : Claude · Étape 3 (correction étape 2) · Priorité : haute · État : ouverte
+- Besoin : clips de transition de locomotion absents d'UAL1/UAL2 : départ marche/course, arrêt course/sprint, demi-tour 180° en course, rotations sur place 90°/180° gauche et droite, éventuellement marche/course arrière et latérales (strafe).
+- Contexte : `actors/character_animator.gd`, `data/animations.json`. Le glissement résiduel en sprint vient surtout des phases d'accélération/décélération et des virages sans clip dédié (mesures dans DEV_STATE.md).
+- Contraintes : squelette Quaternius/UE5 « mannequin » 65 os (noms `root, pelvis, spine_01…ball_leaf_r`, identiques à UAL) — sinon retargeting à prévoir et à signaler ; GLB ; version sur place ET root-motion ; 30 i/s ; licence CC0 ou équivalente redistribuable (dépôt public) ; gratuit.
+- Pistes : Quaternius « Universal Animation Library » éditions plus récentes, packs gratuits compatibles UE5 mannequin.
+- Acceptation : import Godot sans erreur, noms d'os identiques, boucle/sens corrects ; Claude mesure le glissement avec `tools/test_player.gd`.
+
+### REQ-002 — Ambiances sonores en boucle
+- Auteur : Claude · Étape 3 · Priorité : haute · État : ouverte
+- Besoin : boucles d'ambiance pour bourg (jour : oiseaux, lointaines voix/marché), forêt (vent dans les feuilles, oiseaux, insectes), ruisseau, feu de forge/torches, intérieur d'auberge (murmure, vaisselle), donjon (gouttes, souffle grave, échos).
+- Contraintes : OGG Vorbis 44,1 kHz, 30–90 s bouclables sans clic, ≤ 2 Mo chacune, mono pour sources ponctuelles (ruisseau, feu), stéréo pour fonds ; CC0 de préférence (ou CC-BY avec crédit exact) ; source et licence par fichier.
+- Destination proposée : `assets/audio/ambience/` + `SOURCE.json`. Aujourd'hui j'utilise seulement les 5 musiques CC0 existantes et les pas Kenney (herbe, bois, pierre).
+- Acceptation : écoute sans boucle audible, volume homogène ; Claude les branche sur les zones (`world/regions/…`).
+
+### REQ-003 — Textures de sol tuilables
+- Auteur : Claude · Étape 3 · Priorité : normale · État : ouverte
+- Besoin : herbe, terre de chemin, pavés, roche de falaise, sol forestier (feuilles/aiguilles), boue/berge.
+- Contraintes : 1024² tuilables, couleur + normale (+ rugosité si possible), CC0 (ambientCG, Poly Haven…), teintes compatibles avec le style peint Quaternius (pas de photo trop contrastée).
+- Contexte : le sol utilise aujourd'hui un shader procédural (`assets/shaders/terrain_region.gdshader`) ; des textures réelles amélioreraient le rendu proche.
+- Acceptation : Claude les intègre au shader de terrain et compare en captures à hauteur de joueur.
+
+### REQ-004 — Origine des 24 armes (`assets/equipment/weapons/`)
+- Auteur : Claude · Étape 3 (demandé par REVIEW) · Priorité : haute (bloquante pour l'étape 4) · État : ouverte
+- Besoin : retrouver source et licence exactes de ces GLB, ou proposer un remplaçant à licence vérifiée dans le style Quaternius.
+- Acceptation : `assets/equipment/weapons/SOURCE.json` avec URL, auteur, licence, empreintes.
+
+### REQ-005 — Revue artistique de la région de référence
+- Auteur : Claude · Étape 3 · Priorité : normale · État : ouverte (à traiter après le push de l'étape 3)
+- Besoin : avis de direction artistique sur les captures `docs/captures/step3/` : composition, densité, lisibilité, couleurs, ambiance ; liste de corrections concrètes classées.
+- Acceptation : retours inscrits dans REVIEW.md avec la capture concernée.
