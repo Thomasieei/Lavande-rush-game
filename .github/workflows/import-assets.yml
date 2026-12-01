@@ -1,8 +1,5 @@
 name: Import ETERNAL assets
 on:
-  push:
-    paths:
-      - '.github/workflows/import-assets.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch pinned free Quaternius mirror
+      - name: Fetch free Quaternius mirror
         shell: bash
         run: |
           set -euo pipefail
@@ -25,7 +22,6 @@ jobs:
             'Medieval Village MegaKit[Standard]':'architecture',
             'Fantasy Props MegaKit[Standard]':'props',
             'Stylized Nature MegaKit[Standard]':'nature',
-            'Ultimate Animated Animals - July 2021':'animals',
             'Universal Animation Library 2[Standard]':'animations',
           }
           records=[]
