@@ -1,18 +1,7 @@
-[gd_scene load_steps=7 format=3]
+[gd_scene load_steps=3 format=3]
 
 [ext_resource type="Script" path="res://scenes/world/world_root.gd" id="1"]
 [ext_resource type="Environment" path="res://world/environment/default_environment.tres" id="2"]
-[ext_resource type="Shader" path="res://assets/shaders/terrain_mobile.gdshader" id="3"]
-
-[sub_resource type="ShaderMaterial" id="ground_mat"]
-shader = ExtResource("3")
-shader_parameter/patch_size = 0.35
-
-[sub_resource type="PlaneMesh" id="ground_mesh"]
-material = SubResource("ground_mat")
-size = Vector2(1200, 1200)
-
-[sub_resource type="WorldBoundaryShape3D" id="ground_shape"]
 
 [node name="WorldRoot" type="Node3D"]
 script = ExtResource("1")
@@ -27,16 +16,5 @@ light_energy = 1.15
 shadow_enabled = true
 shadow_bias = 0.15
 shadow_normal_bias = 2.5
-directional_shadow_mode = 1
-directional_shadow_max_distance = 80.0
-
-[node name="Ground" type="StaticBody3D" parent="."]
-
-[node name="Mesh" type="MeshInstance3D" parent="Ground"]
-mesh = SubResource("ground_mesh")
-
-[node name="Collision" type="CollisionShape3D" parent="Ground"]
-shape = SubResource("ground_shape")
-
-[node name="PlayerSpawn" type="Marker3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+directional_shadow_mode = 0
+directional_shadow_max_distance = 50.0

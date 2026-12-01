@@ -1,0 +1,112 @@
+[
+ {
+  "id": "bourg_reference:crypte:entrance",
+  "kind": "spawn",
+  "p": [
+   6.0,
+   0.05,
+   5.5
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:galerie_1",
+  "kind": "creature_spawn",
+  "p": [
+   34.0,
+   -1.95,
+   62.0
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:garde_1",
+  "kind": "creature_spawn",
+  "p": [
+   -22.0,
+   0.05,
+   22.0
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:garde_2",
+  "kind": "creature_spawn",
+  "p": [
+   -26.0,
+   0.05,
+   30.0
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:garde_3",
+  "kind": "creature_spawn",
+  "p": [
+   -19.0,
+   0.05,
+   33.0
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:gardien",
+  "kind": "boss_spawn",
+  "p": [
+   7.0,
+   -1.95,
+   58.0
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:ossuaire_1",
+  "kind": "creature_spawn",
+  "p": [
+   30.0,
+   0.05,
+   25.0
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:ossuaire_2",
+  "kind": "creature_spawn",
+  "p": [
+   36.0,
+   0.05,
+   30.0
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:ossuaire_3",
+  "kind": "creature_spawn",
+  "p": [
+   33.0,
+   0.05,
+   27.0
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:piliers_centre",
+  "kind": "rest",
+  "p": [
+   5.0,
+   0.05,
+   28.0
+  ],
+  "zone": "dungeon"
+ },
+ {
+  "id": "bourg_reference:crypte:recompense",
+  "kind": "reward",
+  "p": [
+   5.0,
+   -1.95,
+   83.0
+  ],
+  "zone": "dungeon"
+ }
+]

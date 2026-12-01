@@ -1,0 +1,30 @@
+[remap]
+
+importer="2d_array_texture"
+type="CompressedTexture2DArray"
+uid="uid://dpthc1fxmupmg"
+path.s3tc="res://.godot/imported/megakit_normal.png-80af36ab2a92eafbce9b1418f619a728.s3tc.ctexarray"
+path.etc2="res://.godot/imported/megakit_normal.png-80af36ab2a92eafbce9b1418f619a728.etc2.ctexarray"
+metadata={
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
+}
+
+[deps]
+
+source_file="res://assets/architecture/array/megakit_normal.png"
+dest_files=["res://.godot/imported/megakit_normal.png-80af36ab2a92eafbce9b1418f619a728.s3tc.ctexarray", "res://.godot/imported/megakit_normal.png-80af36ab2a92eafbce9b1418f619a728.etc2.ctexarray"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/channel_pack=1
+mipmaps/generate=true
+mipmaps/limit=-1
+slices/horizontal=1
+slices/vertical=13

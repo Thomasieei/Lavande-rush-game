@@ -1,0 +1,3149 @@
+[
+ {
+  "id": "tavern",
+  "role": "tavern",
+  "function": "auberge : repas, repos, rumeurs, embauche d'aventuriers",
+  "gable_width": 8,
+  "length": 12,
+  "floors": 2,
+  "styles": [
+   "brick",
+   "timber"
+  ],
+  "door": {
+   "side": "right",
+   "slot": 2
+  },
+  "enterable": true,
+  "floor_tile": "Floor_WoodDark",
+  "windows": {
+   "right": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "left": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "front": [
+    0,
+    3
+   ],
+   "back": [
+    0,
+    3
+   ]
+  },
+  "chimneys": [
+   [
+    -2.4,
+    -4.0,
+    0.62
+   ],
+   [
+    2.4,
+    4.6,
+    0.62
+   ]
+  ],
+  "interior": [
+   {
+    "m": "Table_Large",
+    "p": [
+     -2.7,
+     0,
+     -2.6
+    ],
+    "r": 90,
+    "col": [
+     1.1,
+     1.0,
+     2.8
+    ]
+   },
+   {
+    "m": "Table_Large",
+    "p": [
+     -2.7,
+     0,
+     0.3
+    ],
+    "r": 90,
+    "col": [
+     1.1,
+     1.0,
+     2.8
+    ]
+   },
+   {
+    "m": "Barrel_Holder",
+    "p": [
+     -3.45,
+     0,
+     -4.6
+    ],
+    "r": 90
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     -3.3,
+     0,
+     2.3
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     -3.3,
+     0,
+     3.0
+    ],
+    "r": 0
+   },
+   {
+    "m": "Shelf_Arch",
+    "p": [
+     -3.66,
+     1.55,
+     -1.1
+    ],
+    "r": 90
+   },
+   {
+    "m": "Shelf_Small_Bottles",
+    "p": [
+     -3.66,
+     1.3,
+     0.8
+    ],
+    "r": 90
+   },
+   {
+    "m": "SmallBottles_1",
+    "p": [
+     -2.7,
+     0.81,
+     -2.1
+    ],
+    "r": 0
+   },
+   {
+    "m": "Mug",
+    "p": [
+     -2.6,
+     0.81,
+     -0.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "Mug",
+    "p": [
+     -2.8,
+     0.81,
+     0.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bottle_1",
+    "p": [
+     -2.75,
+     0.81,
+     -3.3
+    ],
+    "r": 0
+   },
+   {
+    "m": "Stool",
+    "p": [
+     -1.75,
+     0,
+     -3.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "Stool",
+    "p": [
+     -1.75,
+     0,
+     -2.0
+    ],
+    "r": 0
+   },
+   {
+    "m": "Stool",
+    "p": [
+     -1.75,
+     0,
+     -0.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Stool",
+    "p": [
+     -1.75,
+     0,
+     0.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "Table_Large",
+    "p": [
+     1.3,
+     0,
+     -3.9
+    ],
+    "r": 0,
+    "col": [
+     2.8,
+     0.8,
+     1.1
+    ]
+   },
+   {
+    "m": "Bench",
+    "p": [
+     1.3,
+     0,
+     -4.7
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bench",
+    "p": [
+     1.3,
+     0,
+     -3.0999999999999996
+    ],
+    "r": 180
+   },
+   {
+    "m": "Table_Plate",
+    "p": [
+     0.7000000000000001,
+     0.81,
+     -3.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Mug",
+    "p": [
+     1.8,
+     0.81,
+     -3.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "CandleStick",
+    "p": [
+     1.3,
+     0.81,
+     -3.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Table_Large",
+    "p": [
+     1.3,
+     0,
+     3.9
+    ],
+    "r": 0,
+    "col": [
+     2.8,
+     0.8,
+     1.1
+    ]
+   },
+   {
+    "m": "Bench",
+    "p": [
+     1.3,
+     0,
+     3.0999999999999996
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bench",
+    "p": [
+     1.3,
+     0,
+     4.7
+    ],
+    "r": 180
+   },
+   {
+    "m": "Table_Plate",
+    "p": [
+     0.7000000000000001,
+     0.81,
+     3.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Mug",
+    "p": [
+     1.8,
+     0.81,
+     4.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "CandleStick",
+    "p": [
+     1.3,
+     0.81,
+     3.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Table_Large",
+    "p": [
+     -1.4,
+     0,
+     4.2
+    ],
+    "r": 0,
+    "col": [
+     2.8,
+     0.8,
+     1.1
+    ]
+   },
+   {
+    "m": "Bench",
+    "p": [
+     -1.4,
+     0,
+     3.4000000000000004
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bench",
+    "p": [
+     -1.4,
+     0,
+     5.0
+    ],
+    "r": 180
+   },
+   {
+    "m": "Table_Plate",
+    "p": [
+     -2.0,
+     0.81,
+     4.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "Mug",
+    "p": [
+     -0.8999999999999999,
+     0.81,
+     4.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "CandleStick",
+    "p": [
+     -1.4,
+     0.81,
+     4.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     3.25,
+     0,
+     -5.25
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     2.55,
+     0,
+     -5.3
+    ],
+    "r": 0
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     -3.25,
+     0,
+     5.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "Chandelier",
+    "p": [
+     0.0,
+     2.95,
+     -0.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Chandelier",
+    "p": [
+     0.0,
+     2.95,
+     3.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "CandleStick_Stand",
+    "p": [
+     3.3,
+     0,
+     -1.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Cauldron",
+    "p": [
+     -3.1,
+     0,
+     -5.1
+    ],
+    "r": 0
+   }
+  ],
+  "exterior": [
+   {
+    "m": "Table_Large",
+    "p": [
+     6.0,
+     0,
+     -3.6
+    ],
+    "r": 90,
+    "col": [
+     1.1,
+     0.8,
+     2.8
+    ]
+   },
+   {
+    "m": "Bench",
+    "p": [
+     5.2,
+     0,
+     -3.6
+    ],
+    "r": 90
+   },
+   {
+    "m": "Bench",
+    "p": [
+     6.8,
+     0,
+     -3.6
+    ],
+    "r": 270
+   },
+   {
+    "m": "Table_Plate",
+    "p": [
+     6.0,
+     0.81,
+     -4.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "Mug",
+    "p": [
+     6.0,
+     0.81,
+     -3.3000000000000003
+    ],
+    "r": 0
+   },
+   {
+    "m": "CandleStick",
+    "p": [
+     6.0,
+     0.81,
+     -3.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     4.75,
+     0,
+     4.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     5.35,
+     0,
+     5.3
+    ],
+    "r": 0
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     4.8,
+     0,
+     -5.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     4.1,
+     1.95,
+     -0.2
+    ],
+    "r": 90
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     4.1,
+     1.95,
+     2.2
+    ],
+    "r": 90
+   },
+   {
+    "m": "Banner_2",
+    "p": [
+     4.12,
+     2.9,
+     -2.0
+    ],
+    "r": 90
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     5.6,
+     0.0,
+     1.0
+    ],
+    "r": 90
+   },
+   {
+    "id": "work_innkeeper",
+    "kind": "work",
+    "p": [
+     -3.25,
+     0.0,
+     -1.2
+    ],
+    "r": 90
+   },
+   {
+    "id": "work_service",
+    "kind": "work",
+    "p": [
+     -0.8,
+     0.0,
+     0.0
+    ],
+    "r": -90
+   },
+   {
+    "id": "rest_table_1",
+    "kind": "rest",
+    "p": [
+     1.3,
+     0.0,
+     -3.1
+    ],
+    "r": 0
+   },
+   {
+    "id": "rest_table_2",
+    "kind": "rest",
+    "p": [
+     1.3,
+     0.0,
+     3.1
+    ],
+    "r": 0
+   },
+   {
+    "id": "rest_table_3",
+    "kind": "rest",
+    "p": [
+     -1.4,
+     0.0,
+     3.4
+    ],
+    "r": 0
+   },
+   {
+    "id": "talk_hall",
+    "kind": "talk",
+    "p": [
+     0.6,
+     0.0,
+     0.6
+    ],
+    "r": 0
+   },
+   {
+    "id": "rest_terrace",
+    "kind": "rest",
+    "p": [
+     6.0,
+     0.0,
+     -2.8
+    ],
+    "r": 0
+   },
+   {
+    "id": "shop_counter",
+    "kind": "shop",
+    "p": [
+     -1.9,
+     0.0,
+     -1.2
+    ],
+    "r": -90
+   }
+  ]
+ },
+ {
+  "id": "guild_hall",
+  "role": "guild_hall",
+  "function": "guilde : inscription, quêtes, classement, entraînement",
+  "gable_width": 8,
+  "length": 10,
+  "floors": 2,
+  "styles": [
+   "brick",
+   "plaster"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 1
+  },
+  "enterable": true,
+  "floor_tile": "Floor_Brick",
+  "windows": {
+   "front": [
+    0,
+    2,
+    3
+   ],
+   "back": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "right": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "left": [
+    1,
+    3
+   ]
+  },
+  "chimneys": [
+   [
+    2.6,
+    -3.5,
+    0.55
+   ]
+  ],
+  "interior": [
+   {
+    "m": "Table_Large",
+    "p": [
+     0.9,
+     0,
+     -0.9
+    ],
+    "r": 90,
+    "col": [
+     1.1,
+     1.0,
+     2.8
+    ]
+   },
+   {
+    "m": "Chair_1",
+    "p": [
+     0.1,
+     0,
+     -1.6
+    ],
+    "r": 90
+   },
+   {
+    "m": "Chair_1",
+    "p": [
+     0.1,
+     0,
+     -0.2
+    ],
+    "r": 90
+   },
+   {
+    "m": "Chair_1",
+    "p": [
+     1.7,
+     0,
+     -1.6
+    ],
+    "r": -90
+   },
+   {
+    "m": "Chair_1",
+    "p": [
+     1.7,
+     0,
+     -0.2
+    ],
+    "r": -90
+   },
+   {
+    "m": "Scroll_1",
+    "p": [
+     0.9,
+     0.81,
+     -1.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "Book_Stack_1",
+    "p": [
+     0.9,
+     0.81,
+     -0.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "CandleStick_Triple",
+    "p": [
+     0.9,
+     0.81,
+     -1.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bookcase_2",
+    "p": [
+     -2.4,
+     0,
+     -4.55
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bookcase_2",
+    "p": [
+     -0.85,
+     0,
+     -4.55
+    ],
+    "r": 0
+   },
+   {
+    "m": "BookStand",
+    "p": [
+     2.6,
+     0,
+     -3.8
+    ],
+    "r": -30
+   },
+   {
+    "m": "Peg_Rack",
+    "p": [
+     -3.66,
+     1.7,
+     0.6
+    ],
+    "r": 90
+   },
+   {
+    "m": "Scroll_2",
+    "p": [
+     -3.6,
+     1.45,
+     0.2
+    ],
+    "r": 90
+   },
+   {
+    "m": "Scroll_1",
+    "p": [
+     -3.6,
+     1.45,
+     1.0
+    ],
+    "r": 90
+   },
+   {
+    "m": "Chest_Wood",
+    "p": [
+     -3.05,
+     0,
+     -2.4
+    ],
+    "r": 90
+   },
+   {
+    "m": "WeaponStand",
+    "p": [
+     3.25,
+     0,
+     0.8
+    ],
+    "r": -90
+   },
+   {
+    "m": "WeaponStand",
+    "p": [
+     3.25,
+     0,
+     2.8
+    ],
+    "r": -90
+   },
+   {
+    "m": "Dummy",
+    "p": [
+     2.1,
+     0,
+     3.6
+    ],
+    "r": 200
+   },
+   {
+    "m": "Shield_Wooden",
+    "p": [
+     3.62,
+     1.6,
+     -1.5
+    ],
+    "r": -90
+   },
+   {
+    "m": "Chandelier",
+    "p": [
+     0.4,
+     2.95,
+     0.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "CandleStick_Stand",
+    "p": [
+     -2.9,
+     0,
+     3.7
+    ],
+    "r": 0
+   }
+  ],
+  "exterior": [
+   {
+    "m": "Banner_1",
+    "p": [
+     0.35,
+     2.95,
+     5.13
+    ],
+    "r": 0
+   },
+   {
+    "m": "Banner_1",
+    "p": [
+     -3.95,
+     2.95,
+     5.13
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     -2.0,
+     1.95,
+     5.08
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     0.0,
+     1.95,
+     5.08
+    ],
+    "r": 0
+   },
+   {
+    "m": "Dummy",
+    "p": [
+     3.4,
+     0,
+     7.0
+    ],
+    "r": 210
+   },
+   {
+    "m": "WeaponStand",
+    "p": [
+     -3.3,
+     0,
+     6.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     4.6,
+     0,
+     4.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     4.7,
+     0,
+     3.6
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     -1.0,
+     0.0,
+     6.5
+    ],
+    "r": 180
+   },
+   {
+    "id": "work_clerk",
+    "kind": "work",
+    "p": [
+     -2.9,
+     0.0,
+     0.6
+    ],
+    "r": 90
+   },
+   {
+    "id": "quest_board",
+    "kind": "interact",
+    "p": [
+     -3.0,
+     0.0,
+     0.6
+    ],
+    "r": -90
+   },
+   {
+    "id": "train_dummy",
+    "kind": "train",
+    "p": [
+     2.1,
+     0.0,
+     2.7
+    ],
+    "r": 0
+   },
+   {
+    "id": "train_yard",
+    "kind": "train",
+    "p": [
+     3.4,
+     0.0,
+     6.2
+    ],
+    "r": 0
+   },
+   {
+    "id": "talk_table",
+    "kind": "talk",
+    "p": [
+     0.9,
+     0.0,
+     0.6
+    ],
+    "r": 0
+   },
+   {
+    "id": "rest_archive",
+    "kind": "rest",
+    "p": [
+     -1.6,
+     0.0,
+     -3.6
+    ],
+    "r": 0
+   }
+  ]
+ },
+ {
+  "id": "smithy",
+  "role": "smithy",
+  "function": "forge : fabrication et réparation d'armes, outils",
+  "gable_width": 6,
+  "length": 8,
+  "floors": 1,
+  "styles": [
+   "brick"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 1
+  },
+  "enterable": true,
+  "floor_tile": "Floor_Brick",
+  "windows": {
+   "front": [
+    0,
+    2
+   ],
+   "right": [
+    1,
+    2
+   ],
+   "back": [
+    1
+   ],
+   "left": []
+  },
+  "chimneys": [
+   [
+    0.0,
+    -2.6,
+    0.45
+   ]
+  ],
+  "interior": [
+   {
+    "m": "Workbench",
+    "p": [
+     1.9,
+     0,
+     -3.2
+    ],
+    "r": 0,
+    "col": [
+     2.0,
+     0.9,
+     1.0
+    ]
+   },
+   {
+    "m": "Anvil_Log",
+    "p": [
+     0.2,
+     0,
+     -1.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Cauldron",
+    "p": [
+     -1.9,
+     0,
+     -3.1
+    ],
+    "r": 0
+   },
+   {
+    "m": "WeaponStand",
+    "p": [
+     2.45,
+     0,
+     1.2
+    ],
+    "r": -90
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     -2.4,
+     0,
+     2.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     -2.4,
+     0,
+     2.0
+    ],
+    "r": 0
+   },
+   {
+    "m": "Peg_Rack",
+    "p": [
+     -2.66,
+     1.6,
+     -0.6
+    ],
+    "r": 90
+   },
+   {
+    "m": "Axe_Bronze",
+    "p": [
+     -2.6,
+     1.35,
+     -0.9
+    ],
+    "r": 90
+   },
+   {
+    "m": "Pickaxe_Bronze",
+    "p": [
+     -2.6,
+     1.35,
+     -0.3
+    ],
+    "r": 90
+   },
+   {
+    "m": "Sword_Bronze",
+    "p": [
+     1.6,
+     0.9,
+     -3.2
+    ],
+    "r": 90
+   },
+   {
+    "m": "Whetstone",
+    "p": [
+     2.4,
+     0.9,
+     -3.3
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bucket_Metal",
+    "p": [
+     -1.2,
+     0,
+     -3.3
+    ],
+    "r": 0
+   },
+   {
+    "m": "Table_Large",
+    "p": [
+     0.8,
+     0,
+     2.6
+    ],
+    "r": 0,
+    "col": [
+     2.8,
+     0.9,
+     1.1
+    ]
+   },
+   {
+    "m": "Shield_Wooden",
+    "p": [
+     0.4,
+     0.81,
+     2.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Axe_Bronze",
+    "p": [
+     1.3,
+     0.81,
+     2.5
+    ],
+    "r": 0
+   }
+  ],
+  "exterior": [
+   {
+    "m": "Anvil_Log",
+    "p": [
+     -4.5,
+     0,
+     0.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "Workbench",
+    "p": [
+     -4.9,
+     0,
+     -1.6
+    ],
+    "r": 90,
+    "col": [
+     1.0,
+     0.9,
+     2.0
+    ]
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     -4.4,
+     0,
+     3.0
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bucket_Wooden_1",
+    "p": [
+     -3.8,
+     0,
+     2.3
+    ],
+    "r": 0
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     -4.5,
+     0,
+     -3.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "WeaponStand",
+    "p": [
+     -5.1,
+     0,
+     1.9
+    ],
+    "r": 90
+   },
+   {
+    "m": "arch:Roof_Wooden_2x1",
+    "p": [
+     -3.05,
+     2.55,
+     -3.0
+    ],
+    "r": -90
+   },
+   {
+    "m": "arch:Roof_Wooden_2x1",
+    "p": [
+     -3.05,
+     2.55,
+     -1.0
+    ],
+    "r": -90
+   },
+   {
+    "m": "arch:Roof_Wooden_2x1",
+    "p": [
+     -3.05,
+     2.55,
+     1.0
+    ],
+    "r": -90
+   },
+   {
+    "m": "arch:Roof_Wooden_2x1",
+    "p": [
+     -3.05,
+     2.55,
+     3.0
+    ],
+    "r": -90
+   },
+   {
+    "m": "arch:Prop_Support",
+    "p": [
+     -3.0,
+     0.0,
+     -3.8
+    ],
+    "r": -90
+   },
+   {
+    "m": "arch:Prop_Support",
+    "p": [
+     -3.0,
+     0.0,
+     3.8
+    ],
+    "r": -90
+   },
+   {
+    "m": "Torch_Metal",
+    "p": [
+     -3.1,
+     1.9,
+     0.0
+    ],
+    "r": -90
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     1.0,
+     1.95,
+     4.08
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     0.0,
+     0.0,
+     5.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "work_forge_yard",
+    "kind": "work",
+    "p": [
+     -4.0,
+     0.0,
+     0.8
+    ],
+    "r": 90
+   },
+   {
+    "id": "work_anvil",
+    "kind": "work",
+    "p": [
+     0.2,
+     0.0,
+     -0.9
+    ],
+    "r": 0
+   },
+   {
+    "id": "shop_counter",
+    "kind": "shop",
+    "p": [
+     0.8,
+     0.0,
+     1.8
+    ],
+    "r": 180
+   }
+  ]
+ },
+ {
+  "id": "warehouse",
+  "role": "warehouse",
+  "function": "entrepôt : stocks partagés de l'économie du bourg",
+  "gable_width": 8,
+  "length": 10,
+  "floors": 1,
+  "styles": [
+   "brick"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 1
+  },
+  "door_model": "Door_8_Round",
+  "windows": {
+   "front": [
+    3
+   ],
+   "right": [
+    1,
+    3
+   ],
+   "left": [
+    2
+   ],
+   "back": []
+  },
+  "exterior": [
+   {
+    "m": "arch:Prop_Crate",
+    "p": [
+     3.2,
+     0,
+     6.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_Crate",
+    "p": [
+     3.25,
+     1.06,
+     6.2
+    ],
+    "r": 15
+   },
+   {
+    "m": "arch:Prop_Crate",
+    "p": [
+     2.1,
+     0,
+     6.4
+    ],
+    "r": -10
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     -3.3,
+     0,
+     6.0
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     -2.6,
+     0,
+     6.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     -3.3,
+     0,
+     6.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_Wagon",
+    "p": [
+     5.6,
+     0,
+     3.6
+    ],
+    "r": 0,
+    "col": [
+     2.0,
+     1.5,
+     4.0
+    ]
+   },
+   {
+    "m": "Rope_1",
+    "p": [
+     4.6,
+     0,
+     5.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bag",
+    "p": [
+     1.6,
+     0,
+     5.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     -2.0,
+     1.95,
+     5.08
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     -1.0,
+     0.0,
+     6.5
+    ],
+    "r": 180
+   },
+   {
+    "id": "work_loading",
+    "kind": "work",
+    "p": [
+     2.6,
+     0.0,
+     6.8
+    ],
+    "r": 0
+   },
+   {
+    "id": "storage_main",
+    "kind": "storage",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r": 0
+   }
+  ]
+ },
+ {
+  "id": "housing_a",
+  "role": "housing_a",
+  "function": "maison familiale (domicile de 2-3 PNJ)",
+  "gable_width": 6,
+  "length": 6,
+  "floors": 2,
+  "styles": [
+   "plaster",
+   "timber"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 1
+  },
+  "windows": {
+   "front": [
+    0,
+    2
+   ],
+   "back": [
+    1
+   ],
+   "right": [
+    0,
+    2
+   ],
+   "left": [
+    1
+   ]
+  },
+  "chimneys": [
+   [
+    1.6,
+    -1.4,
+    0.55
+   ]
+  ],
+  "exterior": [
+   {
+    "m": "Bench",
+    "p": [
+     1.8,
+     0,
+     3.7
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bucket_Wooden_1",
+    "p": [
+     -2.3,
+     0,
+     3.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_Vine2",
+    "p": [
+     -3.08,
+     0,
+     1.0
+    ],
+    "r": -90
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     -3.0,
+     0,
+     -5.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     -0.94,
+     0,
+     -5.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     1.12,
+     0,
+     -5.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     -4.05,
+     0,
+     -4.2
+    ],
+    "r": 90
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     4.05,
+     0,
+     -4.2
+    ],
+    "r": 90
+   },
+   {
+    "m": "FarmCrate_Carrot",
+    "p": [
+     1.2,
+     0,
+     -4.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     3.6,
+     0,
+     2.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     -1.0,
+     1.95,
+     3.08
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     0.0,
+     0.0,
+     4.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "home",
+    "kind": "home",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r": 0
+   },
+   {
+    "id": "rest_bench",
+    "kind": "rest",
+    "p": [
+     1.8,
+     0.0,
+     4.2
+    ],
+    "r": 0
+   },
+   {
+    "id": "work_garden",
+    "kind": "work",
+    "p": [
+     0.0,
+     0.0,
+     -4.4
+    ],
+    "r": 0
+   }
+  ]
+ },
+ {
+  "id": "housing_b",
+  "role": "housing_b",
+  "function": "maison étroite (domicile d'un artisan)",
+  "gable_width": 4,
+  "length": 8,
+  "floors": 2,
+  "styles": [
+   "brick",
+   "timber"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 0
+  },
+  "windows": {
+   "front": [
+    1
+   ],
+   "back": [
+    0,
+    1
+   ],
+   "right": [
+    1,
+    2
+   ],
+   "left": [
+    0,
+    3
+   ]
+  },
+  "chimneys": [
+   [
+    0.0,
+    -3.0,
+    0.6
+   ]
+  ],
+  "exterior": [
+   {
+    "m": "Barrel",
+    "p": [
+     1.6,
+     0,
+     4.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     2.4,
+     0,
+     4.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_Vine5",
+    "p": [
+     2.08,
+     0,
+     -1.0
+    ],
+    "r": 90
+   },
+   {
+    "m": "Bench",
+    "p": [
+     3.3,
+     0,
+     1.0
+    ],
+    "r": 90
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     0.0,
+     1.95,
+     4.08
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     -1.0,
+     0.0,
+     5.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "home",
+    "kind": "home",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r": 0
+   },
+   {
+    "id": "rest_bench",
+    "kind": "rest",
+    "p": [
+     3.8,
+     0.0,
+     1.0
+    ],
+    "r": -90
+   }
+  ]
+ },
+ {
+  "id": "housing_c",
+  "role": "housing_c",
+  "function": "longère de plain-pied (domicile de fermiers)",
+  "gable_width": 6,
+  "length": 8,
+  "floors": 1,
+  "styles": [
+   "plaster"
+  ],
+  "door": {
+   "side": "right",
+   "slot": 1
+  },
+  "windows": {
+   "right": [
+    0,
+    2,
+    3
+   ],
+   "left": [
+    1,
+    2
+   ],
+   "front": [
+    0,
+    2
+   ],
+   "back": [
+    1
+   ]
+  },
+  "chimneys": [
+   [
+    -1.2,
+    2.8,
+    0.5
+   ]
+  ],
+  "exterior": [
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     6.2,
+     0,
+     -3.1
+    ],
+    "r": 90
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     6.2,
+     0,
+     -1.04
+    ],
+    "r": 90
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     6.2,
+     0,
+     1.02
+    ],
+    "r": 90
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     6.2,
+     0,
+     3.0799999999999996
+    ],
+    "r": 90
+   },
+   {
+    "m": "FarmCrate_Apple",
+    "p": [
+     4.6,
+     0,
+     -2.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "FarmCrate_Carrot",
+    "p": [
+     5.0,
+     0,
+     -1.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bucket_Wooden_1",
+    "p": [
+     4.4,
+     0,
+     3.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel_Apples",
+    "p": [
+     3.9,
+     0,
+     -3.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     3.08,
+     1.95,
+     -0.8
+    ],
+    "r": 90
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     4.4,
+     0.0,
+     1.0
+    ],
+    "r": 90
+   },
+   {
+    "id": "home",
+    "kind": "home",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r": 0
+   },
+   {
+    "id": "work_yard",
+    "kind": "work",
+    "p": [
+     5.2,
+     0.0,
+     -1.0
+    ],
+    "r": 0
+   }
+  ]
+ },
+ {
+  "id": "bakery",
+  "role": "bakery",
+  "function": "boulangerie : pain, provisions de voyage",
+  "gable_width": 6,
+  "length": 8,
+  "floors": 1,
+  "styles": [
+   "brick"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 2
+  },
+  "windows": {
+   "front": [
+    0
+   ],
+   "right": [
+    1,
+    2
+   ],
+   "left": [
+    1,
+    2
+   ],
+   "back": [
+    1
+   ]
+  },
+  "chimneys": [
+   [
+    -1.4,
+    -2.4,
+    0.42
+   ],
+   [
+    1.4,
+    2.6,
+    0.5
+   ]
+  ],
+  "exterior": [
+   {
+    "m": "Stall_Empty",
+    "p": [
+     -1.6,
+     0,
+     5.4
+    ],
+    "r": 0,
+    "col": [
+     1.8,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "m": "FarmCrate_Empty",
+    "p": [
+     -1.9,
+     0.95,
+     5.3
+    ],
+    "r": 0
+   },
+   {
+    "m": "Pot_1",
+    "p": [
+     -1.3,
+     0.95,
+     5.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     3.6,
+     0,
+     3.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     3.7,
+     0,
+     2.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     1.0,
+     1.95,
+     4.08
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     2.0,
+     0.0,
+     5.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "shop_stall",
+    "kind": "shop",
+    "p": [
+     -1.6,
+     0.0,
+     6.3
+    ],
+    "r": 180
+   },
+   {
+    "id": "work_oven",
+    "kind": "work",
+    "p": [
+     0.0,
+     0.0,
+     -2.0
+    ],
+    "r": 0
+   }
+  ]
+ },
+ {
+  "id": "clinic",
+  "role": "clinic",
+  "function": "dispensaire : soins, potions, guérisseuse",
+  "gable_width": 6,
+  "length": 6,
+  "floors": 2,
+  "styles": [
+   "plaster",
+   "plaster"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 1
+  },
+  "windows": {
+   "front": [
+    0,
+    2
+   ],
+   "back": [
+    0,
+    2
+   ],
+   "right": [
+    1
+   ],
+   "left": [
+    1
+   ]
+  },
+  "chimneys": [
+   [
+    -1.6,
+    -1.2,
+    0.55
+   ]
+  ],
+  "exterior": [
+   {
+    "m": "Bench",
+    "p": [
+     -1.9,
+     0,
+     3.75
+    ],
+    "r": 0
+   },
+   {
+    "m": "Cabinet",
+    "p": [
+     2.2,
+     0,
+     3.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Potion_1",
+    "p": [
+     2.0,
+     1.0,
+     3.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Potion_2",
+    "p": [
+     2.4,
+     1.0,
+     3.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_Vine1",
+    "p": [
+     3.08,
+     0,
+     0.0
+    ],
+    "r": 90
+   },
+   {
+    "m": "Banner_2",
+    "p": [
+     1.15,
+     2.85,
+     3.13
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     -1.0,
+     1.95,
+     3.08
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     0.0,
+     0.0,
+     4.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "work_healer",
+    "kind": "work",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r": 0
+   },
+   {
+    "id": "rest_bench",
+    "kind": "rest",
+    "p": [
+     -1.9,
+     0.0,
+     4.3
+    ],
+    "r": 0
+   }
+  ]
+ },
+ {
+  "id": "market_shop",
+  "role": "market_shop",
+  "function": "échoppe : achat et vente d'objets",
+  "gable_width": 6,
+  "length": 8,
+  "floors": 1,
+  "styles": [
+   "plaster"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 1
+  },
+  "enterable": true,
+  "floor_tile": "Floor_WoodLight",
+  "windows": {
+   "front": [
+    0,
+    2
+   ],
+   "right": [
+    1,
+    2
+   ],
+   "left": [
+    1
+   ],
+   "back": []
+  },
+  "chimneys": [],
+  "interior": [
+   {
+    "m": "Table_Large",
+    "p": [
+     0.0,
+     0,
+     0.6
+    ],
+    "r": 0,
+    "col": [
+     2.8,
+     0.9,
+     1.1
+    ]
+   },
+   {
+    "m": "Coin_Pile",
+    "p": [
+     0.6,
+     0.81,
+     0.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Pouch_Large",
+    "p": [
+     -0.7,
+     0.81,
+     0.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Shelf_Simple",
+    "p": [
+     -1.6,
+     1.2,
+     -3.66
+    ],
+    "r": 0
+   },
+   {
+    "m": "Shelf_Simple",
+    "p": [
+     0.0,
+     1.2,
+     -3.66
+    ],
+    "r": 0
+   },
+   {
+    "m": "Shelf_Simple",
+    "p": [
+     1.6,
+     1.2,
+     -3.66
+    ],
+    "r": 0
+   },
+   {
+    "m": "Shelf_Simple",
+    "p": [
+     -1.6,
+     1.8,
+     -3.66
+    ],
+    "r": 0
+   },
+   {
+    "m": "Shelf_Simple",
+    "p": [
+     1.6,
+     1.8,
+     -3.66
+    ],
+    "r": 0
+   },
+   {
+    "m": "Potion_1",
+    "p": [
+     -1.8,
+     1.32,
+     -3.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Potion_2",
+    "p": [
+     -1.4,
+     1.32,
+     -3.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Potion_4",
+    "p": [
+     0.0,
+     1.32,
+     -3.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "SmallBottle",
+    "p": [
+     1.5,
+     1.32,
+     -3.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Book_5",
+    "p": [
+     -1.6,
+     1.92,
+     -3.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Vase_2",
+    "p": [
+     1.6,
+     1.92,
+     -3.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Cabinet",
+    "p": [
+     -2.48,
+     0,
+     -1.6
+    ],
+    "r": 90
+   },
+   {
+    "m": "Chest_Wood",
+    "p": [
+     2.3,
+     0,
+     -2.6
+    ],
+    "r": -90
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     2.4,
+     0,
+     2.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     -2.3,
+     0,
+     2.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "CandleStick_Stand",
+    "p": [
+     2.4,
+     0,
+     -0.6
+    ],
+    "r": 0
+   }
+  ],
+  "exterior": [
+   {
+    "m": "Stall_Cart_Empty",
+    "p": [
+     3.3,
+     0,
+     5.6
+    ],
+    "r": 0,
+    "col": [
+     3.0,
+     1.2,
+     1.1
+    ]
+   },
+   {
+    "m": "FarmCrate_Apple",
+    "p": [
+     2.6,
+     0.9,
+     5.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Stall_Empty",
+    "p": [
+     -2.2,
+     0,
+     5.4
+    ],
+    "r": 0,
+    "col": [
+     1.8,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "m": "Vase_4",
+    "p": [
+     -2.4,
+     0.95,
+     5.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bag",
+    "p": [
+     -1.9,
+     0.95,
+     5.5
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     1.0,
+     1.95,
+     4.08
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     0.0,
+     0.0,
+     5.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "shop_counter",
+    "kind": "shop",
+    "p": [
+     0.0,
+     0.0,
+     -0.4
+    ],
+    "r": 0
+   },
+   {
+    "id": "shop_stall",
+    "kind": "shop",
+    "p": [
+     -2.2,
+     0.0,
+     6.3
+    ],
+    "r": 180
+   }
+  ]
+ },
+ {
+  "id": "scribe",
+  "role": "scribe",
+  "function": "écrivain public : cartes, contrats, archives",
+  "gable_width": 4,
+  "length": 6,
+  "floors": 2,
+  "styles": [
+   "plaster",
+   "timber"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 1
+  },
+  "windows": {
+   "front": [
+    0
+   ],
+   "back": [
+    0,
+    1
+   ],
+   "right": [
+    0,
+    2
+   ],
+   "left": [
+    1
+   ]
+  },
+  "chimneys": [
+   [
+    0.0,
+    -2.0,
+    0.6
+   ]
+  ],
+  "exterior": [
+   {
+    "m": "Bench",
+    "p": [
+     -1.0,
+     0,
+     3.7
+    ],
+    "r": 0
+   },
+   {
+    "m": "BookStand",
+    "p": [
+     2.6,
+     0,
+     3.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     0.0,
+     1.95,
+     3.08
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_Vine6",
+    "p": [
+     -2.08,
+     0,
+     -0.6
+    ],
+    "r": -90
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     1.0,
+     0.0,
+     4.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "work_desk",
+    "kind": "work",
+    "p": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "r": 0
+   },
+   {
+    "id": "rest_bench",
+    "kind": "rest",
+    "p": [
+     -1.0,
+     0.0,
+     4.2
+    ],
+    "r": 0
+   }
+  ]
+ },
+ {
+  "id": "stable",
+  "role": "stable",
+  "function": "écurie : montures (étape future), relais des voyageurs",
+  "gable_width": 6,
+  "length": 10,
+  "floors": 1,
+  "styles": [
+   "timber"
+  ],
+  "door": {
+   "side": "right",
+   "slot": 2
+  },
+  "door_model": "Door_8_Round",
+  "extra_doors": [
+   "right:0",
+   "right:4"
+  ],
+  "windows": {
+   "right": [],
+   "left": [
+    1,
+    3
+   ],
+   "front": [
+    1
+   ],
+   "back": []
+  },
+  "shutters": false,
+  "chimneys": [],
+  "exterior": [
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     3.6,
+     0,
+     -5.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     5.66,
+     0,
+     -5.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     7.720000000000001,
+     0,
+     -5.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     9.85,
+     0,
+     -4.6
+    ],
+    "r": 90
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     9.85,
+     0,
+     -2.5399999999999996
+    ],
+    "r": 90
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     9.85,
+     0,
+     -0.47999999999999954
+    ],
+    "r": 90
+   },
+   {
+    "m": "arch:Prop_WoodenFence_Single",
+    "p": [
+     9.85,
+     0,
+     1.58
+    ],
+    "r": 90
+   },
+   {
+    "m": "Bucket_Wooden_1",
+    "p": [
+     5.0,
+     0,
+     -4.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     4.0,
+     0,
+     4.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "Crate_Wooden",
+    "p": [
+     4.6,
+     0,
+     5.2
+    ],
+    "r": 0
+   },
+   {
+    "m": "arch:Prop_Wagon",
+    "p": [
+     7.6,
+     0,
+     4.2
+    ],
+    "r": 90,
+    "col": [
+     4.0,
+     1.5,
+     2.0
+    ]
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     3.08,
+     1.95,
+     -1.0
+    ],
+    "r": 90
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     4.4,
+     0.0,
+     1.0
+    ],
+    "r": 90
+   },
+   {
+    "id": "work_groom",
+    "kind": "work",
+    "p": [
+     6.0,
+     0.0,
+     -3.0
+    ],
+    "r": 0
+   },
+   {
+    "id": "mount_paddock",
+    "kind": "spawn",
+    "p": [
+     7.0,
+     0.0,
+     -2.5
+    ],
+    "r": 0
+   }
+  ]
+ },
+ {
+  "id": "farm_shop",
+  "role": "farm_shop",
+  "function": "comptoir agricole : semences, récoltes",
+  "gable_width": 6,
+  "length": 6,
+  "floors": 1,
+  "styles": [
+   "timber"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 1
+  },
+  "windows": {
+   "front": [
+    0,
+    2
+   ],
+   "right": [
+    1
+   ],
+   "left": [
+    1
+   ],
+   "back": []
+  },
+  "chimneys": [],
+  "exterior": [
+   {
+    "m": "Stall_Empty",
+    "p": [
+     -2.0,
+     0,
+     4.4
+    ],
+    "r": 0,
+    "col": [
+     1.8,
+     1.0,
+     0.9
+    ]
+   },
+   {
+    "m": "FarmCrate_Apple",
+    "p": [
+     -2.3,
+     0.95,
+     4.3
+    ],
+    "r": 0
+   },
+   {
+    "m": "FarmCrate_Carrot",
+    "p": [
+     -1.7,
+     0.95,
+     4.4
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel_Apples",
+    "p": [
+     2.3,
+     0,
+     3.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "FarmCrate_Apple",
+    "p": [
+     2.9,
+     0,
+     4.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "FarmCrate_Carrot",
+    "p": [
+     3.3,
+     0,
+     3.9
+    ],
+    "r": 0
+   },
+   {
+    "m": "Bag",
+    "p": [
+     3.4,
+     0,
+     2.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "Lantern_Wall",
+    "p": [
+     1.0,
+     1.95,
+     3.08
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     0.0,
+     0.0,
+     4.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "shop_stall",
+    "kind": "shop",
+    "p": [
+     -2.0,
+     0.0,
+     5.3
+    ],
+    "r": 180
+   },
+   {
+    "id": "work_sorting",
+    "kind": "work",
+    "p": [
+     2.6,
+     0.0,
+     4.4
+    ],
+    "r": 0
+   }
+  ]
+ },
+ {
+  "id": "guardhouse",
+  "role": "guardhouse",
+  "function": "poste de garde : sécurité du bourg, avis de recherche",
+  "gable_width": 6,
+  "length": 6,
+  "floors": 2,
+  "styles": [
+   "brick",
+   "brick"
+  ],
+  "door": {
+   "side": "front",
+   "slot": 1
+  },
+  "windows": {
+   "front": [
+    0,
+    2
+   ],
+   "back": [
+    1
+   ],
+   "right": [
+    0,
+    2
+   ],
+   "left": [
+    0,
+    2
+   ]
+  },
+  "chimneys": [
+   [
+    1.6,
+    -1.6,
+    0.55
+   ]
+  ],
+  "exterior": [
+   {
+    "m": "WeaponStand",
+    "p": [
+     2.4,
+     0,
+     3.8
+    ],
+    "r": 0
+   },
+   {
+    "m": "Barrel",
+    "p": [
+     -2.4,
+     0,
+     3.6
+    ],
+    "r": 0
+   },
+   {
+    "m": "Torch_Metal",
+    "p": [
+     -1.0,
+     1.9,
+     3.09
+    ],
+    "r": 0
+   },
+   {
+    "m": "Torch_Metal",
+    "p": [
+     1.0,
+     1.9,
+     3.09
+    ],
+    "r": 0
+   },
+   {
+    "m": "Banner_1",
+    "p": [
+     -0.8,
+     5.6,
+     3.15
+    ],
+    "r": 0
+   },
+   {
+    "m": "Shield_Wooden",
+    "p": [
+     2.9,
+     1.6,
+     3.08
+    ],
+    "r": 0
+   }
+  ],
+  "points": [
+   {
+    "id": "entrance",
+    "kind": "entrance",
+    "p": [
+     0.0,
+     0.0,
+     4.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "work_guard_post",
+    "kind": "work",
+    "p": [
+     1.6,
+     0.0,
+     4.4
+    ],
+    "r": 180
+   },
+   {
+    "id": "train_guard",
+    "kind": "train",
+    "p": [
+     -2.2,
+     0.0,
+     4.8
+    ],
+    "r": 0
+   }
+  ]
+ }
+]

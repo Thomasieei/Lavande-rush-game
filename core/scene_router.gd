@@ -83,6 +83,20 @@ func _finish(packed: PackedScene) -> void:
 	EventBus.scene_change_finished.emit(_target)
 	_fade_out()
 
+## Fondu au noir sans changer de scène (changement de zone dans un même monde).
+func fade_to_black() -> void:
+	_bar.value = 0.0
+	_veil.visible = true
+	var tw := create_tween()
+	tw.tween_property(_veil, "modulate:a", 1.0, FADE_TIME)
+	await tw.finished
+
+func fade_from_black() -> void:
+	var tw := create_tween()
+	tw.tween_property(_veil, "modulate:a", 0.0, FADE_TIME)
+	await tw.finished
+	_veil.visible = false
+
 func _fade_out() -> void:
 	var tw := create_tween()
 	tw.tween_property(_veil, "modulate:a", 0.0, FADE_TIME)

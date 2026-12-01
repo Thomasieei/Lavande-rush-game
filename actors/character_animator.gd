@@ -22,8 +22,12 @@ var _idle_timer := 0.0
 var _next_variant := 12.0
 var _variant_until := 0.0
 var _upper_bones: Array[String] = []
+var _visual: Node3D
+var _last_pos := Vector3.ZERO
+var _shown_speed := 0.0
 
 func setup(visual: CharacterVisual) -> void:
+	_visual = visual
 	anim_player = AnimationPlayer.new()
 	anim_player.name = "AnimationPlayer"
 	visual.add_child(anim_player)
@@ -81,6 +85,21 @@ func setup(visual: CharacterVisual) -> void:
 	state = &""
 	travel(&"idle", 0.0)
 	_next_variant = randf_range(IDLE_VARIANT_DELAY.x, IDLE_VARIANT_DELAY.y)
+
+## Cadence calée sur le déplacement réellement affiché (transformée interpolée) à chaque
+## image : la physique tourne à 30 Hz, l'animation à la fréquence d'affichage ; sans ce calage,
+## un écart d'une image se voit comme un glissement aux grandes vitesses.
+func _process(delta: float) -> void:
+	if _visual == null or delta <= 0.0:
+		return
+	var p := _visual.get_global_transform_interpolated().origin
+	var d := Vector2(p.x - _last_pos.x, p.z - _last_pos.z).length() / delta
+	_last_pos = p
+	if d > 20.0:
+		return  # téléportation
+	_shown_speed = lerpf(_shown_speed, d, 0.5)
+	if native_speed.has(state) and _shown_speed > 0.3:
+		set_play_rate(state, clampf(_shown_speed / float(native_speed[state]), 0.3, 1.6))
 
 func has_state(s: StringName) -> bool:
 	return s in _states

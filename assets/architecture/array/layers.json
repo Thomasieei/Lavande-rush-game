@@ -1,0 +1,159 @@
+{
+  "layers": 13,
+  "materials": {
+    "MI_Banner": {
+      "layer": 0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": true
+    },
+    "MI_Brick": {
+      "layer": 1,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_MetalOrnaments": {
+      "layer": 2,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_Page_Empty": {
+      "layer": 3,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_Plaster": {
+      "layer": 4,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_RedBrick": {
+      "layer": 5,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_RockTrim": {
+      "layer": 6,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_RoundTiles": {
+      "layer": 7,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_Trim_Cloth": {
+      "layer": 0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_Trim_Furniture": {
+      "layer": 8,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_Trim_Metal": {
+      "layer": 9,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_Trim_Metal_Vertex": {
+      "layer": 9,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_Trim_Props": {
+      "layer": 10,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_Trim_Props_Vertex": {
+      "layer": 10,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_UnevenBrick": {
+      "layer": 11,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_WoodTrim": {
+      "layer": 12,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    },
+    "MI_WoodTrim_Wear": {
+      "layer": 12,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "vertex_color": false
+    }
+  },
+  "note": "Bandes dérivées des textures MegaKit (CC0) ; reconstruire avec tools/build_material_array.gd"
+}

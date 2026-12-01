@@ -123,7 +123,10 @@ func _test_speeds_and_sliding() -> void:
 		_ok(slides.size() >= 10, "%s : appuis détectés (%d)" % [c[0], slides.size()])
 		var ref := _reference_slide(c[0], c[3])
 		print("    référence root-motion de l'animateur : %.3f m/s ; écart jeu %.3f m/s (%.1f %% de la vitesse)" % [ref, median - ref, (median - ref) / avg * 100.0])
-		_ok(median <= ref + avg * 0.05, "%s : pied d'appui %.3f m/s ≤ référence %.3f + 5 %% de la vitesse" % [c[0], median, ref])
+		# native_speed = vitesse d'appui des pieds calibrée (tools/test_player.gd, balayage), pas la
+		# moyenne du root-motion : le jeu doit glisser moins que le clip d'origine et < 5 % (ou 6 cm/s).
+		_ok(median <= ref + 0.01, "%s : pied d'appui %.3f m/s ≤ référence de l'animateur %.3f" % [c[0], median, ref])
+		_ok(median <= maxf(avg * 0.05, 0.06), "%s : glissement %.3f m/s ≤ 5 %% de %.2f m/s" % [c[0], median, avg])
 
 ## Même mesure sur le clip root-motion d'origine (vérité de l'animateur), hors physique.
 func _reference_slide(state: String, native: float) -> float:

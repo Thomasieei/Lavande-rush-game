@@ -28,6 +28,7 @@ var sprint_locked := false        # épuisement : sprint bloqué jusqu'à 30 % d
 var visual: CharacterVisual
 var animator: CharacterAnimator
 var stats: StatsComponent
+var foot_ik: FootIK
 var equipment: EquipmentComponent
 
 var _coyote := 0.0
@@ -40,6 +41,11 @@ var _dodge_dir := Vector3.ZERO
 var _step_smooth := 0.0
 var _step_ofs_y := 0.0
 var physics_cost_us := 0.0                  # mesure CPU du dernier tour (µs)
+var _lean := Vector2.ZERO                   # x : tangage (accélération), y : roulis (virage)
+var _prev_facing := 0.0
+var _prev_hvel := Vector3.ZERO
+const LEAN_MAX_ROLL := 0.14                 # ~8° dans les virages serrés
+const LEAN_MAX_PITCH := 0.09                # ~5° à l'accélération / au freinage
 
 func setup_actor(id: String, appearance_override := {}, equipment_override := {}) -> void:
 	actor_id = id
@@ -80,6 +86,10 @@ func setup_actor(id: String, appearance_override := {}, equipment_override := {}
 	add_child(animator)
 	animator.setup(visual)
 	_dodge_curve = _sample_root_curve("dodge_roll")
+	foot_ik = FootIK.new()
+	foot_ik.name = "FootIK"
+	add_child(foot_ik)
+	foot_ik.setup(self)
 
 func _on_equipped(slot: StringName, item_id: String) -> void:
 	if slot == &"outfit":
@@ -220,8 +230,25 @@ func _try_step(h_motion: Vector3) -> float:
 
 func _update_visual_offset(delta: float) -> void:
 	_step_ofs_y = move_toward(_step_ofs_y, 0.0, delta * 2.8) * exp(-12.0 * delta)
-	visual.position.y = _step_ofs_y
-	visual.rotation.y = facing
+	var pelvis := foot_ik.pelvis_offset if foot_ik else 0.0
+	visual.position.y = _step_ofs_y + pelvis
+	if foot_ik:
+		foot_ik.applied_pelvis = pelvis
+	# Inclinaison procédurale : dans les virages (roulis) et selon l'accélération (tangage),
+	# nulle à l'arrêt, en l'air et pendant les actions.
+	var hv := Vector3(velocity.x, 0.0, velocity.z)
+	var target_lean := Vector2.ZERO
+	if mode == Mode.GROUND and delta > 0.0:
+		var turn_rate := wrapf(facing - _prev_facing, -PI, PI) / delta
+		var speed := hv.length()
+		target_lean.y = clampf(-turn_rate * speed * 0.012, -LEAN_MAX_ROLL, LEAN_MAX_ROLL)
+		var fwd := Vector3(sin(facing), 0.0, cos(facing))
+		var accel := (hv - _prev_hvel).dot(fwd) / delta
+		target_lean.x = clampf(accel * 0.006, -LEAN_MAX_PITCH, LEAN_MAX_PITCH)
+	_lean = _lean.lerp(target_lean, 1.0 - exp(-8.0 * delta))
+	_prev_facing = facing
+	_prev_hvel = hv
+	visual.rotation = Vector3(_lean.x, facing, _lean.y)
 
 # --- Esquive -----------------------------------------------------------------
 

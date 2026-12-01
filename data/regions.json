@@ -3,7 +3,18 @@
     "id": "bourg_reference",
     "name": "Bourg de référence",
     "plan": "world/plans/reference_town.json",
-    "zones": ["bourg", "foret", "donjon", "boss"],
-    "status": "plan_2d_valide_scene_a_construire"
+    "zones": {
+      "overworld": {
+        "scene": "world/regions/bourg_reference/overworld.scn",
+        "music": "town"
+      },
+      "dungeon": {
+        "scene": "world/regions/bourg_reference/dungeon.scn",
+        "music": "night"
+      }
+    },
+    "status": "region_3d_construite_a_valider",
+    "default_zone": "overworld",
+    "default_spawn": "player_start"
   }
 ]

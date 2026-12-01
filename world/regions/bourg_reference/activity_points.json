@@ -1,0 +1,902 @@
+[
+ {
+  "id": "bourg_reference:dungeon_return",
+  "kind": "spawn",
+  "p": [
+   8.0,
+   9.08,
+   -226.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:gate_north_guard",
+  "kind": "work",
+  "p": [
+   4.0,
+   -0.1,
+   -62.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:gate_south_guard",
+  "kind": "work",
+  "p": [
+   -4.0,
+   0.19,
+   62.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_1:entrance",
+  "kind": "entrance",
+  "p": [
+   -40.0,
+   0.02,
+   -40.8
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_1:shop_counter",
+  "kind": "shop",
+  "p": [
+   -40.8,
+   0.02,
+   -37.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_1:work_anvil",
+  "kind": "work",
+  "p": [
+   -40.2,
+   0.02,
+   -34.5
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_1:work_forge_yard",
+  "kind": "work",
+  "p": [
+   -36.0,
+   0.02,
+   -36.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_2:entrance",
+  "kind": "entrance",
+  "p": [
+   -19.0,
+   0.09,
+   -40.9
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_2:storage_main",
+  "kind": "storage",
+  "p": [
+   -20.0,
+   0.09,
+   -34.4
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_2:work_loading",
+  "kind": "work",
+  "p": [
+   -22.6,
+   0.09,
+   -41.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_3:entrance",
+  "kind": "entrance",
+  "p": [
+   21.0,
+   0.02,
+   -40.9
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_3:quest_board",
+  "kind": "interact",
+  "p": [
+   23.0,
+   0.02,
+   -35.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_3:rest_archive",
+  "kind": "rest",
+  "p": [
+   21.6,
+   0.02,
+   -30.8
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_3:talk_table",
+  "kind": "talk",
+  "p": [
+   19.1,
+   0.02,
+   -35.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_3:train_dummy",
+  "kind": "train",
+  "p": [
+   17.9,
+   0.02,
+   -37.1
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_3:train_yard",
+  "kind": "train",
+  "p": [
+   16.6,
+   0.02,
+   -40.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_3:work_clerk",
+  "kind": "work",
+  "p": [
+   22.9,
+   0.02,
+   -35.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_4:entrance",
+  "kind": "entrance",
+  "p": [
+   41.0,
+   0.07,
+   -41.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_4:rest_table_1",
+  "kind": "rest",
+  "p": [
+   36.9,
+   0.07,
+   -36.7
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_4:rest_table_2",
+  "kind": "rest",
+  "p": [
+   43.1,
+   0.07,
+   -36.7
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_4:rest_table_3",
+  "kind": "rest",
+  "p": [
+   43.4,
+   0.07,
+   -34.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_4:rest_terrace",
+  "kind": "rest",
+  "p": [
+   37.2,
+   0.07,
+   -41.4
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_4:shop_counter",
+  "kind": "shop",
+  "p": [
+   38.8,
+   0.07,
+   -33.5
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_4:talk_hall",
+  "kind": "talk",
+  "p": [
+   40.6,
+   0.07,
+   -36.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_4:work_innkeeper",
+  "kind": "work",
+  "p": [
+   38.8,
+   0.07,
+   -32.15
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_1_4:work_service",
+  "kind": "work",
+  "p": [
+   40.0,
+   0.07,
+   -34.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_1:entrance",
+  "kind": "entrance",
+  "p": [
+   -40.0,
+   -0.11,
+   -11.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_1:home",
+  "kind": "home",
+  "p": [
+   -40.0,
+   -0.11,
+   -15.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_1:rest_bench",
+  "kind": "rest",
+  "p": [
+   -38.2,
+   -0.11,
+   -11.4
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_1:work_garden",
+  "kind": "work",
+  "p": [
+   -40.0,
+   -0.11,
+   -20.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_2:entrance",
+  "kind": "entrance",
+  "p": [
+   -18.0,
+   -0.06,
+   -11.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_2:shop_stall",
+  "kind": "shop",
+  "p": [
+   -21.6,
+   -0.06,
+   -10.3
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_2:work_oven",
+  "kind": "work",
+  "p": [
+   -20.0,
+   -0.06,
+   -18.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_3:entrance",
+  "kind": "entrance",
+  "p": [
+   20.0,
+   0.08,
+   -11.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_3:rest_bench",
+  "kind": "rest",
+  "p": [
+   18.1,
+   0.08,
+   -11.3
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_3:work_healer",
+  "kind": "work",
+  "p": [
+   20.0,
+   0.08,
+   -15.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_4:entrance",
+  "kind": "entrance",
+  "p": [
+   39.0,
+   0.05,
+   -11.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_4:home",
+  "kind": "home",
+  "p": [
+   40.0,
+   0.05,
+   -16.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_2_4:rest_bench",
+  "kind": "rest",
+  "p": [
+   43.8,
+   0.05,
+   -15.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_1:entrance",
+  "kind": "entrance",
+  "p": [
+   -39.0,
+   0.04,
+   11.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_1:home",
+  "kind": "home",
+  "p": [
+   -40.0,
+   0.04,
+   16.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_1:rest_bench",
+  "kind": "rest",
+  "p": [
+   -43.8,
+   0.04,
+   15.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_2:entrance",
+  "kind": "entrance",
+  "p": [
+   -20.0,
+   0.1,
+   11.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_2:shop_counter",
+  "kind": "shop",
+  "p": [
+   -20.0,
+   0.1,
+   17.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_2:shop_stall",
+  "kind": "shop",
+  "p": [
+   -17.8,
+   0.1,
+   10.3
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_3:entrance",
+  "kind": "entrance",
+  "p": [
+   19.0,
+   0.06,
+   11.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_3:rest_bench",
+  "kind": "rest",
+  "p": [
+   21.0,
+   0.06,
+   11.4
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_3:work_desk",
+  "kind": "work",
+  "p": [
+   20.0,
+   0.06,
+   15.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_4:entrance",
+  "kind": "entrance",
+  "p": [
+   40.0,
+   -0.1,
+   11.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_4:home",
+  "kind": "home",
+  "p": [
+   40.0,
+   -0.1,
+   15.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_4:rest_bench",
+  "kind": "rest",
+  "p": [
+   38.2,
+   -0.1,
+   11.4
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_3_4:work_garden",
+  "kind": "work",
+  "p": [
+   40.0,
+   -0.1,
+   20.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_1:entrance",
+  "kind": "entrance",
+  "p": [
+   -41.0,
+   -0.03,
+   40.8
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_1:mount_paddock",
+  "kind": "spawn",
+  "p": [
+   -37.5,
+   -0.03,
+   43.4
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_1:work_groom",
+  "kind": "work",
+  "p": [
+   -37.0,
+   -0.03,
+   42.4
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_2:entrance",
+  "kind": "entrance",
+  "p": [
+   -20.0,
+   0.02,
+   40.8
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_2:shop_stall",
+  "kind": "shop",
+  "p": [
+   -22.0,
+   0.02,
+   41.7
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_2:work_sorting",
+  "kind": "work",
+  "p": [
+   -17.4,
+   0.02,
+   40.8
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_3:entrance",
+  "kind": "entrance",
+  "p": [
+   20.0,
+   -0.07,
+   40.8
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_3:train_guard",
+  "kind": "train",
+  "p": [
+   17.8,
+   -0.07,
+   41.2
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_3:work_guard_post",
+  "kind": "work",
+  "p": [
+   21.6,
+   -0.07,
+   40.8
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_4:entrance",
+  "kind": "entrance",
+  "p": [
+   39.0,
+   -0.03,
+   40.8
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_4:home",
+  "kind": "home",
+  "p": [
+   40.0,
+   -0.03,
+   36.4
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:lot_4_4:work_yard",
+  "kind": "work",
+  "p": [
+   41.0,
+   -0.03,
+   41.6
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:market_stall_1",
+  "kind": "shop",
+  "p": [
+   -9.0,
+   -0.03,
+   -9.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:market_stall_2",
+  "kind": "shop",
+  "p": [
+   9.0,
+   -0.08,
+   -9.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:market_stall_3",
+  "kind": "shop",
+  "p": [
+   -9.0,
+   0.14,
+   9.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:market_stall_4",
+  "kind": "shop",
+  "p": [
+   9.0,
+   0.0,
+   9.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:player_start",
+  "kind": "spawn",
+  "p": [
+   0.0,
+   0.04,
+   18.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:plaza_center",
+  "kind": "talk",
+  "p": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:plaza_fountain_n",
+  "kind": "rest",
+  "p": [
+   0.0,
+   -0.08,
+   -6.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:plaza_fountain_s",
+  "kind": "rest",
+  "p": [
+   0.0,
+   0.09,
+   6.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:res_fish",
+  "kind": "resource",
+  "p": [
+   -95.0,
+   -2.17,
+   34.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:res_herbs_1",
+  "kind": "resource",
+  "p": [
+   -44.0,
+   3.0,
+   -144.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:res_herbs_2",
+  "kind": "resource",
+  "p": [
+   -100.0,
+   -1.01,
+   48.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:res_mushrooms",
+  "kind": "resource",
+  "p": [
+   45.0,
+   1.44,
+   -95.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:res_ore",
+  "kind": "resource",
+  "p": [
+   30.0,
+   12.87,
+   -246.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:res_wheat_e",
+  "kind": "resource",
+  "p": [
+   42.0,
+   0.46,
+   120.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:res_wheat_w",
+  "kind": "resource",
+  "p": [
+   -45.0,
+   0.29,
+   112.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:res_wood_1",
+  "kind": "resource",
+  "p": [
+   -30.0,
+   1.03,
+   -100.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:res_wood_2",
+  "kind": "resource",
+  "p": [
+   30.0,
+   -0.37,
+   -140.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:rest_pond",
+  "kind": "rest",
+  "p": [
+   -92.0,
+   -1.9,
+   30.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:rest_stone_circle",
+  "kind": "rest",
+  "p": [
+   -34.0,
+   2.91,
+   -150.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:spawn_boars",
+  "kind": "creature_spawn",
+  "p": [
+   70.0,
+   4.91,
+   -140.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:spawn_deer",
+  "kind": "creature_spawn",
+  "p": [
+   -120.0,
+   4.75,
+   -30.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:spawn_rabbits",
+  "kind": "creature_spawn",
+  "p": [
+   60.0,
+   0.49,
+   80.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:spawn_spiders",
+  "kind": "creature_spawn",
+  "p": [
+   40.0,
+   3.69,
+   -205.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:spawn_wolves",
+  "kind": "creature_spawn",
+  "p": [
+   -60.0,
+   6.29,
+   -190.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:talk_south_road",
+  "kind": "talk",
+  "p": [
+   4.0,
+   0.25,
+   84.0
+  ],
+  "zone": "overworld"
+ },
+ {
+  "id": "bourg_reference:training_ground",
+  "kind": "train",
+  "p": [
+   30.0,
+   0.06,
+   -56.0
+  ],
+  "zone": "overworld"
+ }
+]

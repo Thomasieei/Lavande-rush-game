@@ -112,20 +112,40 @@ func write_slot(slot: int, payload: Dictionary) -> bool:
 	if write_err != OK or _read_envelope(tmp).is_empty():
 		DirAccess.remove_absolute(tmp)
 		return _write_failed(slot, "vérification après écriture échouée")
-	# Rotation : l'ancienne sauvegarde valide devient .bak. Si la rotation échoue,
-	# on abandonne en laissant le fichier principal intact (jamais de perte).
-	var had_main := FileAccess.file_exists(path)
-	if had_main:
-		if FileAccess.file_exists(path + ".bak") or DirAccess.dir_exists_absolute(path + ".bak"):
-			DirAccess.remove_absolute(path + ".bak")
-		if DirAccess.rename_absolute(path, path + ".bak") != OK:
-			DirAccess.remove_absolute(tmp)
-			return _write_failed(slot, "rotation vers .bak impossible ; sauvegarde précédente conservée")
-	if DirAccess.rename_absolute(tmp, path) != OK:
-		if had_main:
-			DirAccess.rename_absolute(path + ".bak", path)  # restaure la sauvegarde précédente
-		DirAccess.remove_absolute(tmp)
-		return _write_failed(slot, "renommage final impossible ; sauvegarde précédente restaurée")
+	# Rotation sans jamais perdre le dernier exemplaire valide :
+	# - principal valide : .bak -> .bak.old, principal -> .bak, puis .tmp -> principal ;
+	# - principal corrompu : .bak (dernier valide) n'est pas touché, le principal est isolé ;
+	# chaque renommage est vérifié, toute panne restaure l'état précédent et le signale.
+	var bak := path + ".bak"
+	var old := bak + ".old"
+	var main_valid := not _read_envelope(path).is_empty()
+	_remove_any(old)
+	var rotated := false
+	if main_valid:
+		if _exists_any(bak) and _rename(bak, old) != OK:
+			_remove_any(tmp)
+			return _write_failed(slot, "rotation .bak impossible ; sauvegardes précédentes intactes")
+		if _rename(path, bak) != OK:
+			var back_ok := not _exists_any(old) or _rename(old, bak) == OK
+			_remove_any(tmp)
+			return _write_failed(slot, "rotation du principal impossible ; principal intact%s" % ("" if back_ok else ", .bak.old à récupérer"))
+		rotated = true
+	elif FileAccess.file_exists(path):
+		if _rename(path, path + ".corrupt_%d" % Time.get_unix_time_from_system()) != OK:
+			_remove_any(tmp)
+			return _write_failed(slot, "principal corrompu non déplaçable ; .bak intact")
+	if _rename(tmp, path) != OK:
+		var detail := "dernier exemplaire valide conservé dans .bak"
+		if rotated:
+			if _rename(bak, path) == OK:
+				detail = "sauvegarde précédente restaurée"
+				if _exists_any(old):
+					_rename(old, bak)
+			else:
+				detail = "restauration impossible ; sauvegarde précédente dans .bak (relue automatiquement)"
+		_remove_any(tmp)
+		return _write_failed(slot, "renommage final impossible ; " + detail)
+	_remove_any(old)
 	last_save_ms = (Time.get_ticks_usec() - t0) / 1000.0
 	EventBus.save_completed.emit(slot, true)
 	return true
@@ -178,7 +198,7 @@ func _default_payload() -> Dictionary:
 	return {
 		"player": {"display_name": "", "region_id": region, "position": [0.0, 0.0, 0.0],
 			"yaw": 0.0, "level": 1, "xp": 0, "coins": 0, "inventory": {},
-			"has_spawned": false, "equipment": {}, "appearance": {}, "stats": {}},
+			"has_spawned": false, "equipment": {}, "appearance": {}, "stats": {}, "zone_id": ""},
 		"world": {"minute": 0, "seed": randi()},
 		"flags": {},
 		"stats": {"play_time_s": 0.0},
@@ -254,6 +274,27 @@ func _read_envelope(path: String) -> Dictionary:
 	if _canonical(parsed.payload).sha256_text() != str(parsed.get("checksum", "")):
 		return {}
 	return parsed
+
+## Opérations fichier centralisées : un point unique d'injection de pannes pour les tests.
+var fault_injection: Dictionary = {}   # "a->b" (suffixes) : true pour faire échouer ce renommage
+
+func _rename(from: String, to: String) -> Error:
+	var key := "%s->%s" % [_suffix(from), _suffix(to)]
+	if fault_injection.get(key, false):
+		return ERR_FILE_CANT_WRITE
+	return DirAccess.rename_absolute(from, to)
+
+func _suffix(p: String) -> String:
+	var f := p.get_file()
+	var i := f.find(".json")
+	return f.substr(i + 5) if i >= 0 else f
+
+func _exists_any(p: String) -> bool:
+	return FileAccess.file_exists(p) or DirAccess.dir_exists_absolute(p)
+
+func _remove_any(p: String) -> void:
+	if _exists_any(p):
+		DirAccess.remove_absolute(p)
 
 func _write_failed(slot: int, reason: String) -> bool:
 	last_result = Result.WRITE_FAILED

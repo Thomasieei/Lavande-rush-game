@@ -46,6 +46,8 @@ common/physics_interpolation=true
 
 [rendering]
 
+mesh_lod/lod_change/threshold_pixels=2.0
+
 renderer/rendering_method="mobile"
 renderer/rendering_method.mobile="mobile"
 rendering_device/fallback_to_opengl3=true

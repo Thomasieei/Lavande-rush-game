@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/megakit_array.gdshader" id="1"]
+[ext_resource type="CompressedTexture2DArray" path="res://assets/architecture/array/megakit_albedo.png" id="2"]
+[ext_resource type="CompressedTexture2DArray" path="res://assets/architecture/array/megakit_normal.png" id="3"]
+[ext_resource type="CompressedTexture2DArray" path="res://assets/architecture/array/megakit_orm.png" id="4"]
+
+[resource]
+resource_name = "MegaKitArray"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/orm_tex = ExtResource("4")
+shader_parameter/normal_strength = 1.0

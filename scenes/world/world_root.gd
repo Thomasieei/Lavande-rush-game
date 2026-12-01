@@ -1,32 +1,120 @@
 extends Node3D
-## Racine du monde : charge la région de la sauvegarde active, applique la qualité,
-## place le joueur (position sauvegardée ou point d'apparition) et le HUD minimal.
-## La région elle-même est construite à l'étape 3 : ici, terrain de base, ciel et lumière.
+## Racine du monde : charge la zone de la région (extérieur, donjon...) indiquée par la
+## sauvegarde, place le joueur (position sauvegardée ou point d'apparition), gère les
+## changements de zone en fondu sans recharger le joueur ni le HUD, la réapparition en cas
+## de chute hors du monde, et le HUD minimal (sauvegarder, menu).
 
 const TITLE_SCENE := "res://scenes/menu/title_screen.tscn"
+const FALL_LIMIT := -40.0
 
 @onready var sun: DirectionalLight3D = $Sun
 var region: Dictionary = {}
+var zone_id := ""
+var zone: Node3D
 var player: Player
 var _status: Label
+var _zone_label: Label
+var _switching := false
+var _last_safe := Vector3.ZERO
+var _safe_timer := 0.0
 
 func _ready() -> void:
 	if not SaveService.has_active_game():
 		SaveService.new_game(0)  # lancement direct de la scène depuis l'éditeur
-	region = GameData.get_entry(&"regions", str(SaveService.data.player.region_id))
+	var p: Dictionary = SaveService.data.player
+	region = GameData.get_entry(&"regions", str(p.region_id))
 	_apply_quality(Settings.quality)
 	player = Player.new()
 	player.name = "Player"
 	add_child(player)
-	if not SaveService.data.player.get("has_spawned", false):
-		player.global_position = $PlayerSpawn.global_position + Vector3.UP * 0.05
+	var wanted := str(p.get("zone_id", ""))
+	if not region.get("zones", {}).has(wanted):
+		wanted = str(region.get("default_zone", "overworld"))
+	_load_zone(wanted)
+	if p.get("has_spawned", false) and str(p.get("zone_id", "")) == wanted:
+		pass  # Player._ready a déjà restauré position et orientation
+	else:
+		_spawn_at(str(region.get("default_spawn", "player_start")))
+	_last_safe = player.global_position
 	EventBus.quality_changed.connect(_apply_quality)
 	EventBus.save_completed.connect(_on_saved)
 	EventBus.save_failed.connect(func(_s, reason): _status.text = "Échec : " + reason)
+	EventBus.save_preparing.connect(func(): SaveService.data.player.zone_id = zone_id)
 	_build_hud()
 
 func _apply_quality(_tier: StringName) -> void:
 	sun.shadow_enabled = bool(Settings.tier_values().shadows)
+	if zone and zone.has_method("apply_quality"):
+		zone.apply_quality(Settings.tier_values())
+
+# --- Zones -------------------------------------------------------------------------
+
+func _load_zone(id: String) -> void:
+	if zone:
+		zone.queue_free()
+		zone = null
+	zone_id = id
+	var info: Dictionary = region.zones[id]
+	zone = (load("res://" + str(info.scene)) as PackedScene).instantiate() as Node3D
+	add_child(zone)
+	move_child(zone, 0)
+	# Lumière et ciel : les zones intérieures (donjon) fournissent leur propre éclairage.
+	var interior := zone.has_meta("interior") and bool(zone.get_meta("interior"))
+	sun.visible = not interior
+	$WorldEnvironment.environment = load("res://world/environment/dungeon_environment.tres") if interior and ResourceLoader.exists("res://world/environment/dungeon_environment.tres") else load("res://world/environment/default_environment.tres")
+	for portal in zone.find_children("*", "Area3D", true, false):
+		if portal.has_signal("travel_requested"):
+			portal.travel_requested.connect(request_zone)
+	if _zone_label:
+		_zone_label.text = _zone_title()
+
+func spawn_point(spawn_id: String) -> Marker3D:
+	for m in zone.find_children("*", "Marker3D", true, false):
+		if m.name == spawn_id or str(m.get_meta("activity_id", "")).ends_with(":" + spawn_id):
+			return m
+	return null
+
+func _spawn_at(spawn_id: String) -> void:
+	var m := spawn_point(spawn_id)
+	var pos := m.global_position if m else Vector3(0, 2, 0)
+	player.global_position = pos + Vector3.UP * 0.1
+	player.facing = m.global_rotation.y if m else 0.0
+	player.velocity = Vector3.ZERO
+	player.reset_physics_interpolation()
+	player.camera_rig.yaw = player.facing + PI
+	player.camera_rig.attach(player, [player.get_rid()])
+
+## Changement de zone en fondu (pas de changement de scène : joueur, HUD et état conservés).
+func request_zone(target_zone: String, spawn_id: String) -> void:
+	if _switching or not region.zones.has(target_zone):
+		return
+	_switching = true
+	await SceneRouter.fade_to_black()
+	_load_zone(target_zone)
+	await get_tree().physics_frame
+	_spawn_at(spawn_id)
+	_last_safe = player.global_position
+	SaveService.save_current()
+	await SceneRouter.fade_from_black()
+	_switching = false
+
+func _physics_process(delta: float) -> void:
+	if player == null or _switching:
+		return
+	# Réapparition sûre : mémorise une position au sol toutes les 2 s ; chute hors du monde -> retour.
+	_safe_timer += delta
+	if player.is_on_floor() and _safe_timer > 2.0:
+		_safe_timer = 0.0
+		_last_safe = player.global_position
+	if player.global_position.y < FALL_LIMIT:
+		player.global_position = _last_safe + Vector3.UP * 0.5
+		player.velocity = Vector3.ZERO
+		player.reset_physics_interpolation()
+
+func _zone_title() -> String:
+	return "%s · %s" % [region.get("name", ""), {"overworld": "le bourg et ses environs", "dungeon": "la crypte"}.get(zone_id, zone_id)]
+
+# --- HUD -----------------------------------------------------------------------------
 
 func _build_hud() -> void:
 	var hud := CanvasLayer.new()
@@ -39,17 +127,16 @@ func _build_hud() -> void:
 	var info := VBoxContainer.new()
 	info.position = Vector2(28, 22)
 	root.add_child(info)
-	var name_label := Label.new()
-	name_label.text = str(region.get("name", "Région inconnue"))
-	name_label.add_theme_font_override("font", EternalTheme.title_font(600))
-	name_label.add_theme_font_size_override("font_size", 28)
-	name_label.add_theme_color_override("font_color", EternalTheme.GOLD)
-	name_label.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.6))
-	info.add_child(name_label)
+	_zone_label = Label.new()
+	_zone_label.text = _zone_title()
+	_zone_label.add_theme_font_override("font", EternalTheme.title_font(600))
+	_zone_label.add_theme_font_size_override("font_size", 24)
+	_zone_label.add_theme_color_override("font_color", EternalTheme.GOLD)
+	_zone_label.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.7))
+	info.add_child(_zone_label)
 	_status = Label.new()
-	_status.text = "Terrain de base · bourg à construire (étape 3)"
-	_status.add_theme_font_size_override("font_size", 16)
-	_status.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.6))
+	_status.add_theme_font_size_override("font_size", 15)
+	_status.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.7))
 	info.add_child(_status)
 	var buttons := HBoxContainer.new()
 	buttons.add_theme_constant_override("separation", 12)

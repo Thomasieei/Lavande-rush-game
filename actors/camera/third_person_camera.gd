@@ -26,12 +26,16 @@ var _shape := SphereShape3D.new()
 
 func _ready() -> void:
 	top_level = true
+	# Caméra placée à chaque image depuis la position interpolée de la cible : on désactive
+	# l'interpolation physique de Godot sur ce nœud (sinon double lissage et avertissement).
+	physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	camera = Camera3D.new()
 	camera.name = "Camera3D"
 	camera.fov = 62.0
 	camera.near = 0.08
 	camera.far = 500.0
 	add_child(camera)
+	camera.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	camera.make_current()
 	_shape.radius = PROBE_RADIUS
 	process_priority = 100  # après le personnage
@@ -65,24 +69,47 @@ func _process(delta: float) -> void:
 	_update_camera(delta, false)
 
 func _update_camera(delta: float, snap: bool) -> void:
-	var goal := _target_point()
+	var goal := _safe_pivot(_target_point())
 	_pivot = goal if snap else _pivot.lerp(goal, 1.0 - exp(-FOLLOW_SHARPNESS * delta))
+	_pivot = _safe_pivot(_pivot)
 	var rot := Basis(Vector3.UP, yaw) * Basis(Vector3.RIGHT, pitch)
 	var back := rot * Vector3(0, 0, 1)
-	var wanted := zoom
-	var space := get_world_3d().direct_space_state
-	var q := PhysicsShapeQueryParameters3D.new()
-	q.shape = _shape
-	q.transform = Transform3D(Basis.IDENTITY, _pivot)
-	q.motion = back * zoom
-	q.exclude = exclude
-	q.collision_mask = 1
-	var frac := space.cast_motion(q)
-	var free_dist := zoom * frac[0] if frac.size() > 0 else zoom
+	var free_dist := _free_distance(_pivot, back, zoom)
 	if free_dist < current_distance or snap:
 		current_distance = free_dist      # rentre immédiatement : jamais dans un mur
 	else:
 		current_distance = minf(free_dist, current_distance + RETURN_SPEED * delta)
-	current_distance = minf(current_distance, wanted)
+	current_distance = minf(current_distance, zoom)
 	global_position = _pivot
 	camera.global_transform = Transform3D(rot, _pivot + back * maxf(current_distance, 0.3))
+
+## Le pivot (épaules) peut se retrouver dans un mur ou un plafond bas : on le ramène
+## sur la ligne libre qui part du centre du corps (toujours dégagé, dans la capsule).
+func _safe_pivot(p: Vector3) -> Vector3:
+	if target == null:
+		return p
+	var space := get_world_3d().direct_space_state
+	var center := target.get_global_transform_interpolated().origin + Vector3.UP * 0.9
+	var ray := PhysicsRayQueryParameters3D.create(center, p, 1, exclude)
+	var hit := space.intersect_ray(ray)
+	if hit.is_empty():
+		return p
+	var dir := (p - center).normalized()
+	return center + dir * maxf(0.0, center.distance_to(hit.position) - PROBE_RADIUS)
+
+## Distance libre derrière le pivot. Lancer de sphère ; si la sphère chevauche déjà
+## un décor au départ (coin étroit), repli sur un rayon avec marge.
+func _free_distance(from: Vector3, dir: Vector3, length: float) -> float:
+	var space := get_world_3d().direct_space_state
+	var q := PhysicsShapeQueryParameters3D.new()
+	q.shape = _shape
+	q.transform = Transform3D(Basis.IDENTITY, from)
+	q.exclude = exclude
+	q.collision_mask = 1
+	if space.intersect_shape(q, 1).is_empty():
+		q.motion = dir * length
+		var frac := space.cast_motion(q)
+		return length * frac[0] if frac.size() > 0 else length
+	var ray := PhysicsRayQueryParameters3D.create(from, from + dir * length, 1, exclude)
+	var hit := space.intersect_ray(ray)
+	return length if hit.is_empty() else maxf(0.0, from.distance_to(hit.position) - 0.12)

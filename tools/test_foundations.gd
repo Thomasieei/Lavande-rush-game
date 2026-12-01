@@ -84,21 +84,39 @@ func _test_save() -> void:
 	var rec: Dictionary = s.read_slot(1)
 	_ok(s.last_result == s.Result.RECOVERED_FROM_BACKUP, "corruption détectée, repli sur .bak")
 	_ok(int(rec.player.coins) == 42, "données de secours = sauvegarde précédente")
-	# Rotation .bak impossible (un dossier non vide occupe le nom) : échec propre, sauvegarde intacte.
+	# Pannes simulées (REVIEW étape 2) : le dernier exemplaire valide n'est jamais perdu.
+	s.delete_slot(1)
+	data.player.coins = 43
 	s.write_slot(1, data)
-	var blocker: String = s.slot_path(1) + ".bak"
-	DirAccess.remove_absolute(blocker)
-	DirAccess.make_dir_recursive_absolute(blocker)
-	var pin := FileAccess.open(blocker.path_join("verrou"), FileAccess.WRITE)
-	pin.store_string("x")
-	pin.close()
+	data.player.coins = 50
+	s.write_slot(1, data)                     # principal = 50, .bak = 43
 	data.player.coins = 99
-	_ok(not s.write_slot(1, data), "rotation .bak impossible -> écriture refusée")
-	var kept: Dictionary = s.read_slot(1)
-	_ok(s.last_result == s.Result.OK and int(kept.player.coins) == 43, "sauvegarde précédente intacte après échec")
-	DirAccess.remove_absolute(blocker.path_join("verrou"))
-	DirAccess.remove_absolute(blocker)
-	_ok(not FileAccess.file_exists(s.slot_path(1) + ".tmp"), "aucun fichier temporaire abandonné")
+	s.fault_injection = {"->.bak": true}      # A : rotation du principal impossible
+	_ok(not s.write_slot(1, data), "panne A : rotation refusée")
+	_ok(int(s.read_slot(1).player.coins) == 50 and s.last_result == s.Result.OK, "panne A : principal intact")
+	s.fault_injection = {".tmp->": true}      # B : renommage final impossible, restauration OK
+	_ok(not s.write_slot(1, data), "panne B : écriture refusée")
+	_ok(int(s.read_slot(1).player.coins) == 50 and s.last_result == s.Result.OK, "panne B : sauvegarde précédente restaurée")
+	s.fault_injection = {".tmp->": true, ".bak->": true}   # C : final ET restauration impossibles
+	_ok(not s.write_slot(1, data), "panne C : écriture refusée")
+	var c_read: Dictionary = s.read_slot(1)
+	_ok(int(c_read.get("player", {}).get("coins", -1)) == 50 and s.last_result == s.Result.RECOVERED_FROM_BACKUP, "panne C : dernier valide relu depuis .bak")
+	s.fault_injection = {}
+	s.delete_slot(1)
+	data.player.coins = 42
+	s.write_slot(1, data)
+	data.player.coins = 44
+	s.write_slot(1, data)                     # principal = 44, .bak = 42
+	var fc := FileAccess.open(s.slot_path(1), FileAccess.WRITE)
+	fc.store_string("{corrompu")
+	fc.close()
+	s.fault_injection = {".tmp->": true}      # D : principal corrompu + panne finale
+	_ok(not s.write_slot(1, data), "panne D : écriture refusée")
+	var d_read: Dictionary = s.read_slot(1)
+	_ok(int(d_read.get("player", {}).get("coins", -1)) == 42 and s.last_result == s.Result.RECOVERED_FROM_BACKUP, "panne D : .bak valide conservé malgré principal corrompu")
+	s.fault_injection = {}
+	_ok(s.write_slot(1, data) and int(s.read_slot(1).player.coins) == 44, "écriture normale après pannes")
+	_ok(not FileAccess.file_exists(s.slot_path(1) + ".tmp") and not FileAccess.file_exists(s.slot_path(1) + ".bak.old"), "aucun fichier temporaire abandonné")
 	# Tout corrompu -> erreur propre, aucune donnée inventée
 	for p in [s.slot_path(1), s.slot_path(1) + ".bak"]:
 		var w := FileAccess.open(p, FileAccess.WRITE)

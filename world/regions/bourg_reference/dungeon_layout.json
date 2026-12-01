@@ -1,0 +1,1016 @@
+{
+ "id": "bourg_reference_dungeon",
+ "name": "La crypte du bourg",
+ "cell": 2.0,
+ "note": "Plan posé à la main, en cases de 2 m (x vers l'est, z vers le sud). Niveaux en mètres. h = hauteur sous plafond en modules de mur (3,12 m). Les escaliers descendent dans le sens 'dir'.",
+ "areas": [
+  {
+   "id": "entree",
+   "kind": "entry",
+   "rect": [
+    0,
+    0,
+    5,
+    4
+   ],
+   "level": 0,
+   "h": 1,
+   "floor": "Floor_UnevenBrick"
+  },
+  {
+   "id": "couloir_nord",
+   "kind": "corridor",
+   "rect": [
+    2,
+    5,
+    3,
+    10
+   ],
+   "level": 0,
+   "h": 1,
+   "floor": "Floor_Brick"
+  },
+  {
+   "id": "salle_des_piliers",
+   "kind": "hall",
+   "rect": [
+    -2,
+    11,
+    7,
+    16
+   ],
+   "level": 0,
+   "h": 2,
+   "floor": "Floor_UnevenBrick"
+  },
+  {
+   "id": "couloir_ouest",
+   "kind": "corridor",
+   "rect": [
+    -7,
+    13,
+    -3,
+    14
+   ],
+   "level": 0,
+   "h": 1,
+   "floor": "Floor_Brick"
+  },
+  {
+   "id": "corps_de_garde",
+   "kind": "enemy_room",
+   "rect": [
+    -15,
+    9,
+    -8,
+    18
+   ],
+   "level": 0,
+   "h": 2,
+   "floor": "Floor_Brick"
+  },
+  {
+   "id": "couloir_est",
+   "kind": "corridor",
+   "rect": [
+    8,
+    13,
+    12,
+    14
+   ],
+   "level": 0,
+   "h": 1,
+   "floor": "Floor_Brick"
+  },
+  {
+   "id": "ossuaire",
+   "kind": "enemy_room",
+   "rect": [
+    13,
+    10,
+    20,
+    17
+   ],
+   "level": 0,
+   "h": 1,
+   "floor": "Floor_UnevenBrick"
+  },
+  {
+   "id": "couloir_sud",
+   "kind": "corridor",
+   "rect": [
+    2,
+    17,
+    3,
+    20
+   ],
+   "level": 0,
+   "h": 1,
+   "floor": "Floor_Brick"
+  },
+  {
+   "id": "escalier_boss",
+   "kind": "stairs",
+   "rect": [
+    2,
+    21,
+    3,
+    22
+   ],
+   "top": 0,
+   "bottom": -2,
+   "dir": [
+    0,
+    1
+   ],
+   "h": 1
+  },
+  {
+   "id": "salle_du_gardien",
+   "kind": "boss_room",
+   "rect": [
+    -4,
+    23,
+    9,
+    35
+   ],
+   "level": -2,
+   "h": 2,
+   "floor": "Floor_UnevenBrick"
+  },
+  {
+   "id": "couloir_tresor",
+   "kind": "corridor",
+   "rect": [
+    2,
+    36,
+    3,
+    37
+   ],
+   "level": -2,
+   "h": 1,
+   "floor": "Floor_Brick"
+  },
+  {
+   "id": "salle_du_tresor",
+   "kind": "reward_room",
+   "rect": [
+    0,
+    38,
+    5,
+    42
+   ],
+   "level": -2,
+   "h": 1,
+   "floor": "Floor_RedBrick"
+  },
+  {
+   "id": "galerie_retour",
+   "kind": "corridor",
+   "rect": [
+    6,
+    40,
+    17,
+    41
+   ],
+   "level": -2,
+   "h": 1,
+   "floor": "Floor_Brick"
+  },
+  {
+   "id": "montee_retour",
+   "kind": "corridor",
+   "rect": [
+    16,
+    20,
+    17,
+    39
+   ],
+   "level": -2,
+   "h": 1,
+   "floor": "Floor_Brick"
+  },
+  {
+   "id": "escalier_retour",
+   "kind": "stairs",
+   "rect": [
+    16,
+    18,
+    17,
+    19
+   ],
+   "top": 0,
+   "bottom": -2,
+   "dir": [
+    0,
+    1
+   ],
+   "h": 1
+  }
+ ],
+ "pillars": [
+  [
+   0,
+   13
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   0,
+   15
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   -12,
+   12
+  ],
+  [
+   -12,
+   15
+  ],
+  [
+   15,
+   12
+  ],
+  [
+   18,
+   12
+  ],
+  [
+   15,
+   15
+  ],
+  [
+   18,
+   15
+  ],
+  [
+   -1,
+   26
+  ],
+  [
+   8,
+   26
+  ],
+  [
+   -1,
+   32
+  ],
+  [
+   8,
+   32
+  ]
+ ],
+ "exit_stairs": {
+  "cells": [
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "spawn": "dungeon_return"
+ },
+ "dais": {
+  "rect": [
+   2,
+   29,
+   5,
+   31
+  ],
+  "height": 0.6
+ },
+ "props": [
+  [
+   "Barrel",
+   0.6,
+   3.4,
+   20,
+   "entree"
+  ],
+  [
+   "Barrel",
+   1.4,
+   3.8,
+   70,
+   "entree"
+  ],
+  [
+   "Crate_Wooden",
+   10.8,
+   7.6,
+   15,
+   "entree"
+  ],
+  [
+   "Crate_Wooden",
+   11.0,
+   8.6,
+   50,
+   "entree"
+  ],
+  [
+   "Bucket_Wooden_1",
+   10.4,
+   1.6,
+   0,
+   "entree"
+  ],
+  [
+   "CandleStick_Stand",
+   -2.6,
+   22.6,
+   0,
+   "salle_des_piliers"
+  ],
+  [
+   "CandleStick_Stand",
+   14.6,
+   22.6,
+   0,
+   "salle_des_piliers"
+  ],
+  [
+   "CandleStick_Stand",
+   -2.6,
+   33.4,
+   0,
+   "salle_des_piliers"
+  ],
+  [
+   "CandleStick_Stand",
+   14.6,
+   33.4,
+   0,
+   "salle_des_piliers"
+  ],
+  [
+   "Vase_Rubble_Medium",
+   6.2,
+   31.4,
+   30,
+   "salle_des_piliers"
+  ],
+  [
+   "Chain_Coil",
+   -2.0,
+   28.0,
+   80,
+   "salle_des_piliers"
+  ],
+  [
+   "WeaponStand",
+   -29.0,
+   19.4,
+   0,
+   "corps_de_garde"
+  ],
+  [
+   "WeaponStand",
+   -26.0,
+   19.4,
+   0,
+   "corps_de_garde"
+  ],
+  [
+   "Table_Large",
+   -21.0,
+   27.0,
+   90,
+   "corps_de_garde"
+  ],
+  [
+   "Stool",
+   -22.4,
+   26.2,
+   0,
+   "corps_de_garde"
+  ],
+  [
+   "Stool",
+   -19.6,
+   27.8,
+   40,
+   "corps_de_garde"
+  ],
+  [
+   "Mug",
+   -21.2,
+   27.4,
+   0,
+   "corps_de_garde"
+  ],
+  [
+   "Cage_Small",
+   -29.0,
+   36.2,
+   0,
+   "corps_de_garde"
+  ],
+  [
+   "Cage_Small",
+   -27.6,
+   36.4,
+   25,
+   "corps_de_garde"
+  ],
+  [
+   "Crate_Metal",
+   -17.2,
+   36.4,
+   10,
+   "corps_de_garde"
+  ],
+  [
+   "Dummy",
+   -18.0,
+   20.5,
+   180,
+   "corps_de_garde"
+  ],
+  [
+   "Shield_Wooden",
+   -24.0,
+   36.6,
+   0,
+   "corps_de_garde"
+  ],
+  [
+   "Barrel",
+   -29.2,
+   30.0,
+   0,
+   "corps_de_garde"
+  ],
+  [
+   "Chain_Coil",
+   -25.0,
+   33.0,
+   0,
+   "corps_de_garde"
+  ],
+  [
+   "CandleStick_Triple",
+   27.0,
+   21.0,
+   0,
+   "ossuaire"
+  ],
+  [
+   "CandleStick_Triple",
+   41.0,
+   21.0,
+   0,
+   "ossuaire"
+  ],
+  [
+   "Vase_Rubble_Medium",
+   33.0,
+   34.4,
+   70,
+   "ossuaire"
+  ],
+  [
+   "Vase_2",
+   40.6,
+   34.4,
+   0,
+   "ossuaire"
+  ],
+  [
+   "Vase_4",
+   39.6,
+   34.8,
+   0,
+   "ossuaire"
+  ],
+  [
+   "BookStand",
+   33.0,
+   21.2,
+   180,
+   "ossuaire"
+  ],
+  [
+   "Book_Stack_1",
+   27.6,
+   34.6,
+   0,
+   "ossuaire"
+  ],
+  [
+   "Pot_1",
+   41.0,
+   28.0,
+   0,
+   "ossuaire"
+  ],
+  [
+   "Chain_Coil",
+   6.5,
+   55.0,
+   0,
+   "salle_du_gardien"
+  ],
+  [
+   "Chain_Coil",
+   12.0,
+   63.0,
+   40,
+   "salle_du_gardien"
+  ],
+  [
+   "Cage_Small",
+   -6.6,
+   47.6,
+   0,
+   "salle_du_gardien"
+  ],
+  [
+   "Cage_Small",
+   18.6,
+   70.4,
+   0,
+   "salle_du_gardien"
+  ],
+  [
+   "CandleStick_Stand",
+   3.0,
+   58.0,
+   0,
+   "salle_du_gardien"
+  ],
+  [
+   "CandleStick_Stand",
+   11.0,
+   58.0,
+   0,
+   "salle_du_gardien"
+  ],
+  [
+   "CandleStick_Stand",
+   3.0,
+   64.0,
+   0,
+   "salle_du_gardien"
+  ],
+  [
+   "CandleStick_Stand",
+   11.0,
+   64.0,
+   0,
+   "salle_du_gardien"
+  ],
+  [
+   "Vase_Rubble_Medium",
+   -5.8,
+   69.6,
+   0,
+   "salle_du_gardien"
+  ],
+  [
+   "Crate_Metal",
+   18.8,
+   47.4,
+   0,
+   "salle_du_gardien"
+  ],
+  [
+   "Chest_Wood",
+   5.0,
+   84.6,
+   180,
+   "salle_du_tresor",
+   "reward"
+  ],
+  [
+   "Coin_Pile_2",
+   3.6,
+   84.2,
+   0,
+   "salle_du_tresor"
+  ],
+  [
+   "Coin_Pile",
+   6.6,
+   84.0,
+   0,
+   "salle_du_tresor"
+  ],
+  [
+   "Coin_Pile",
+   7.2,
+   83.4,
+   40,
+   "salle_du_tresor"
+  ],
+  [
+   "Chalice",
+   2.4,
+   84.8,
+   0,
+   "salle_du_tresor"
+  ],
+  [
+   "Pouch_Large",
+   8.0,
+   84.4,
+   0,
+   "salle_du_tresor"
+  ],
+  [
+   "Shelf_Arch",
+   0.6,
+   80.0,
+   90,
+   "salle_du_tresor"
+  ],
+  [
+   "CandleStick_Triple",
+   10.8,
+   77.0,
+   0,
+   "salle_du_tresor"
+  ],
+  [
+   "CandleStick_Triple",
+   0.8,
+   77.0,
+   0,
+   "salle_du_tresor"
+  ],
+  [
+   "Crate_Metal",
+   10.6,
+   81.0,
+   20,
+   "salle_du_tresor"
+  ],
+  [
+   "Barrel",
+   34.6,
+   60.0,
+   0,
+   "montee_retour"
+  ],
+  [
+   "Crate_Wooden",
+   32.6,
+   70.0,
+   0,
+   "montee_retour"
+  ],
+  [
+   "Banner_1",
+   -4.0,
+   46.2,
+   0,
+   "salle_du_gardien",
+   4.0
+  ],
+  [
+   "Banner_1",
+   0.6,
+   46.2,
+   0,
+   "salle_du_gardien",
+   4.0
+  ],
+  [
+   "Banner_1",
+   9.6,
+   46.2,
+   0,
+   "salle_du_gardien",
+   4.0
+  ],
+  [
+   "Banner_1",
+   14.6,
+   46.2,
+   0,
+   "salle_du_gardien",
+   4.0
+  ],
+  [
+   "Banner_2",
+   2.0,
+   71.8,
+   180,
+   "salle_du_gardien",
+   3.8
+  ],
+  [
+   "Banner_2",
+   13.6,
+   71.8,
+   180,
+   "salle_du_gardien",
+   3.8
+  ],
+  [
+   "Banner_2",
+   -29.8,
+   23.0,
+   90,
+   "corps_de_garde",
+   4.2
+  ],
+  [
+   "Banner_2",
+   -29.8,
+   31.0,
+   90,
+   "corps_de_garde",
+   4.2
+  ],
+  [
+   "Banner_1",
+   -3.8,
+   26.6,
+   90,
+   "salle_des_piliers",
+   4.6
+  ],
+  [
+   "Banner_1",
+   15.8,
+   29.4,
+   270,
+   "salle_des_piliers",
+   4.6
+  ]
+ ],
+ "rocks": [
+  [
+   "Rock_Medium_1",
+   40.0,
+   33.6,
+   30,
+   0.55,
+   "ossuaire"
+  ],
+  [
+   "Rock_Medium_3",
+   38.8,
+   34.8,
+   120,
+   0.45,
+   "ossuaire"
+  ],
+  [
+   "Rock_Medium_2",
+   -29.0,
+   22.0,
+   0,
+   0.5,
+   "corps_de_garde"
+  ],
+  [
+   "Rock_Medium_3",
+   34.6,
+   46.0,
+   200,
+   0.4,
+   "montee_retour"
+  ],
+  [
+   "Rock_Medium_1",
+   -7.0,
+   70.0,
+   80,
+   0.6,
+   "salle_du_gardien"
+  ],
+  [
+   "Rock_Medium_2",
+   18.6,
+   46.6,
+   160,
+   0.5,
+   "salle_du_gardien"
+  ]
+ ],
+ "mushrooms": [
+  [
+   41.0,
+   30.0
+  ],
+  [
+   40.2,
+   31.2
+  ],
+  [
+   -7.0,
+   66.0
+  ],
+  [
+   33.2,
+   52.0
+  ],
+  [
+   34.8,
+   74.0
+  ],
+  [
+   27.6,
+   33.6
+  ]
+ ],
+ "points": [
+  [
+   "entrance",
+   "spawn",
+   6.0,
+   5.5,
+   0
+  ],
+  [
+   "garde_1",
+   "creature_spawn",
+   -22.0,
+   22.0,
+   0
+  ],
+  [
+   "garde_2",
+   "creature_spawn",
+   -26.0,
+   30.0,
+   0
+  ],
+  [
+   "garde_3",
+   "creature_spawn",
+   -19.0,
+   33.0,
+   0
+  ],
+  [
+   "ossuaire_1",
+   "creature_spawn",
+   30.0,
+   25.0,
+   0
+  ],
+  [
+   "ossuaire_2",
+   "creature_spawn",
+   36.0,
+   30.0,
+   0
+  ],
+  [
+   "ossuaire_3",
+   "creature_spawn",
+   33.0,
+   27.0,
+   0
+  ],
+  [
+   "galerie_1",
+   "creature_spawn",
+   34.0,
+   62.0,
+   0
+  ],
+  [
+   "gardien",
+   "boss_spawn",
+   7.0,
+   58.0,
+   0
+  ],
+  [
+   "recompense",
+   "reward",
+   5.0,
+   83.0,
+   0
+  ],
+  [
+   "piliers_centre",
+   "rest",
+   5.0,
+   28.0,
+   0
+  ]
+ ],
+ "routes": [
+  [
+   "ronde_garde",
+   [
+    [
+     -22,
+     22
+    ],
+    [
+     -26,
+     34
+    ],
+    [
+     -18,
+     34
+    ],
+    [
+     -18,
+     22
+    ]
+   ]
+  ],
+  [
+   "ronde_ossuaire",
+   [
+    [
+     28,
+     22
+    ],
+    [
+     40,
+     22
+    ],
+    [
+     40,
+     33
+    ],
+    [
+     28,
+     33
+    ]
+   ]
+  ],
+  [
+   "traversee",
+   [
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     20
+    ],
+    [
+     5,
+     40
+    ],
+    [
+     5,
+     52
+    ],
+    [
+     5,
+     72
+    ],
+    [
+     5,
+     82
+    ],
+    [
+     20,
+     82
+    ],
+    [
+     34,
+     82
+    ],
+    [
+     34,
+     50
+    ],
+    [
+     34,
+     36
+    ],
+    [
+     34,
+     30
+    ],
+    [
+     22,
+     27
+    ],
+    [
+     10,
+     27
+    ],
+    [
+     5,
+     20
+    ],
+    [
+     5,
+     6
+    ]
+   ]
+  ]
+ ]
+}
