@@ -1,0 +1,40 @@
+name: Godot asset lab smoke test
+on:
+  push:
+    paths:
+      - 'world/prefabs_draft/**'
+      - 'tools/smoke_prefabs.gd'
+      - 'project.godot'
+      - 'assets/shaders/**'
+      - '.github/workflows/test-godot-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned Godot 4.5.1
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 2 --max-time 180 'https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_linux.x86_64.zip' -o /tmp/godot.zip
+          echo '02ec53d1cc7dbb9cc6355393c61b9ab43d1244751a124f10248a4802830788cd  /tmp/godot.zip' | sha256sum -c
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          chmod +x /tmp/godot/Godot_v4.5.1-stable_linux.x86_64
+      - name: Import assets and validate scene loading
+        run: |
+          set -euo pipefail
+          godot=/tmp/godot/Godot_v4.5.1-stable_linux.x86_64
+          "$godot" --headless --editor --import --path . > /tmp/import.log 2>&1 || { tail -100 /tmp/import.log; exit 1; }
+          "$godot" --headless --path . --script tools/smoke_prefabs.gd 2>&1 | tee /tmp/smoke.log
+          if grep -Eq 'SCRIPT ERROR:|Parse Error:|Failed loading resource' /tmp/smoke.log; then exit 1; fi
+      - name: Upload diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: godot-asset-lab-diagnostics
+          path: |
+            /tmp/import.log
+            /tmp/smoke.log

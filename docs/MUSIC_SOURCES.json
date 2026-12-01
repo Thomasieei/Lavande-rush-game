@@ -1,0 +1,42 @@
+[
+  {
+    "id": "town",
+    "filename": "TownTheme.mp3",
+    "author": "cynicmusic",
+    "title": "Town Theme RPG",
+    "page": "https://opengameart.org/content/town-theme-rpg",
+    "license": "CC0"
+  },
+  {
+    "id": "forest",
+    "filename": "Forest_Ambience.mp3",
+    "author": "TinyWorlds",
+    "title": "Forest Ambience",
+    "page": "https://opengameart.org/content/forest-ambience",
+    "license": "CC0"
+  },
+  {
+    "id": "tavern",
+    "filename": "The_Bards_Tale.mp3",
+    "author": "RandomMind",
+    "title": "Medieval: The Bard's Tale",
+    "page": "https://opengameart.org/content/medieval-the-bards-tale",
+    "license": "CC0"
+  },
+  {
+    "id": "exploration",
+    "filename": "Exploration.mp3",
+    "author": "RandomMind",
+    "title": "Medieval: Exploration",
+    "page": "https://opengameart.org/content/medieval-exploration",
+    "license": "CC0"
+  },
+  {
+    "id": "night",
+    "filename": "Rising_Moon.mp3",
+    "author": "RandomMind",
+    "title": "Fantasy: Rising Moon",
+    "page": "https://opengameart.org/content/fantasy-rising-moon",
+    "license": "CC0"
+  }
+]
