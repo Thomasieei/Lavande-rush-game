@@ -17,7 +17,7 @@ jobs:
           git clone --depth=1 --filter=blob:none --sparse https://github.com/Thomasieei/Asset-pour-jeu-en-tous-genre-.git /tmp/eternal-existing
           git -C /tmp/eternal-existing sparse-checkout set packs/kenney-particle-pack packs/kenney-rpg-audio packs/kenney-impact-sounds packs/kenney-interface-sounds packs/kenney-ui-pack-adventure packs/kenney-ui-pack-rpg-expansion packs/kenney-game-icons packs/inventory-icons-3d packs/godot-vfx-presets packs/quaternius-dragons packs/dragon-eggs-original packs/mini-dungeon packs/castle-kit packs/food-kit
           git clone --depth=1 --filter=blob:none --sparse https://github.com/agentkaerf/FreeModels.git /tmp/eternal-quaternius
-          git -C /tmp/eternal-quaternius sparse-checkout set 'Modular Character Outfits - Fantasy[Standard]'
+          git -C /tmp/eternal-quaternius sparse-checkout set --skip-checks 'Modular Character Outfits - Fantasy[Standard]'
       - name: Copy and verify actual files
         run: |
           python3 - <<'PY'
@@ -68,6 +68,8 @@ jobs:
           records.append({'source':root.name,'destination':str(dst),'files':sum(p.is_file() for p in dst.rglob('*'))})
           f=pathlib.Path('assets/vfx/presets/effect.gd')
           f.write_text(f.read_text().replace('res://packs/kenney-particle-pack/','res://assets/vfx/particles/'))
+          for scene in f.parent.glob('*.tscn'):
+            scene.write_text(scene.read_text().replace('res://packs/godot-vfx-presets/','res://assets/vfx/presets/'))
           assert pathlib.Path('assets/vfx/particles/PNG (Transparent)/spark_01.png').is_file(), 'missing particle dependency'
           pathlib.Path('docs/PRODUCTION_IMPORT.json').write_text(json.dumps(records,indent=2))
           inv=[]
