@@ -1,0 +1,77 @@
+[
+  {
+    "source": "kenney-particle-pack",
+    "destination": "assets/vfx/particles",
+    "files": 195
+  },
+  {
+    "source": "kenney-rpg-audio",
+    "destination": "assets/audio/rpg",
+    "files": 54
+  },
+  {
+    "source": "kenney-impact-sounds",
+    "destination": "assets/audio/impacts",
+    "files": 132
+  },
+  {
+    "source": "kenney-interface-sounds",
+    "destination": "assets/audio/interface",
+    "files": 102
+  },
+  {
+    "source": "kenney-ui-pack-adventure",
+    "destination": "assets/ui/adventure",
+    "files": 390
+  },
+  {
+    "source": "kenney-ui-pack-rpg-expansion",
+    "destination": "assets/ui/rpg",
+    "files": 93
+  },
+  {
+    "source": "kenney-game-icons",
+    "destination": "assets/ui/icons",
+    "files": 429
+  },
+  {
+    "source": "inventory-icons-3d",
+    "destination": "assets/ui/inventory",
+    "files": 66
+  },
+  {
+    "source": "godot-vfx-presets",
+    "destination": "assets/vfx/presets",
+    "files": 10
+  },
+  {
+    "source": "quaternius-dragons",
+    "destination": "quarantine/creatures/dragon",
+    "files": 5
+  },
+  {
+    "source": "dragon-eggs-original",
+    "destination": "quarantine/creatures/eggs",
+    "files": 6
+  },
+  {
+    "source": "mini-dungeon",
+    "destination": "quarantine/environment/dungeon",
+    "files": 69
+  },
+  {
+    "source": "castle-kit",
+    "destination": "quarantine/environment/castle",
+    "files": 166
+  },
+  {
+    "source": "food-kit",
+    "destination": "quarantine/props/food",
+    "files": 406
+  },
+  {
+    "source": "Modular Character Outfits - Fantasy[Standard]",
+    "destination": "quarantine/equipment/outfits",
+    "files": 74
+  }
+]
