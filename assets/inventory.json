@@ -5300,6 +5300,26 @@
     "sha256": "edad12240087a33e08fc031e4e66c2b2b4b2a6d4f086339bde04f741b385fbda"
   },
   {
+    "path": "assets/shaders/foliage_wind.gdshader",
+    "bytes": 856,
+    "sha256": "e2f236f10fdcdad3cac58a8c30f6ab7d1f1015e62d8a7020f451acc1715d7553"
+  },
+  {
+    "path": "assets/shaders/portal_mobile.gdshader",
+    "bytes": 631,
+    "sha256": "2c5b17fd27f2dbbca83f17fd6a68d09225858e964c0721f12579cb0b17bd4122"
+  },
+  {
+    "path": "assets/shaders/terrain_mobile.gdshader",
+    "bytes": 881,
+    "sha256": "d307dfd13e43272eb5633a1799d1273240db845bb314c2275e10aa523b1ef1a3"
+  },
+  {
+    "path": "assets/shaders/water_mobile.gdshader",
+    "bytes": 1091,
+    "sha256": "ceaa0da8622d7ca52b72d6eabb3e5b2414a214e0c0dd82ea1eedd4946db45477"
+  },
+  {
     "path": "assets/ui/adventure/License.txt",
     "bytes": 713,
     "sha256": "593b79956190ca70b37ce5d0d1c71dd4b5fb4027d4d1d29a91814e950a36e6bd"
