@@ -1,0 +1,282 @@
+[
+  {
+    "id": "weapon_arrow",
+    "model": "assets/equipment/weapons/Arrow.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_axe",
+    "model": "assets/equipment/weapons/Axe.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_axe_double",
+    "model": "assets/equipment/weapons/Axe_Double.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_axe_small",
+    "model": "assets/equipment/weapons/Axe_Small.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_bow_evil",
+    "model": "assets/equipment/weapons/Bow_Evil.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_bow_golden",
+    "model": "assets/equipment/weapons/Bow_Golden.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_bow_wooden",
+    "model": "assets/equipment/weapons/Bow_Wooden.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_bow_wooden2",
+    "model": "assets/equipment/weapons/Bow_Wooden2.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_claymore",
+    "model": "assets/equipment/weapons/Claymore.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_dagger",
+    "model": "assets/equipment/weapons/Dagger.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_dagger_2",
+    "model": "assets/equipment/weapons/Dagger_2.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_hammer_double",
+    "model": "assets/equipment/weapons/Hammer_Double.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_hammer_small",
+    "model": "assets/equipment/weapons/Hammer_Small.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_scythe",
+    "model": "assets/equipment/weapons/Scythe.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_shield_celtic_golden",
+    "model": "assets/equipment/weapons/Shield_Celtic_Golden.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_shield_heater",
+    "model": "assets/equipment/weapons/Shield_Heater.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_shield_heater_2",
+    "model": "assets/equipment/weapons/Shield_Heater_2.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_shield_round",
+    "model": "assets/equipment/weapons/Shield_Round.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_shield_round_2",
+    "model": "assets/equipment/weapons/Shield_Round_2.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_spear",
+    "model": "assets/equipment/weapons/Spear.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_sword",
+    "model": "assets/equipment/weapons/Sword.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_sword_2",
+    "model": "assets/equipment/weapons/Sword_2.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_sword_big",
+    "model": "assets/equipment/weapons/Sword_Big.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "weapon_sword_golden",
+    "model": "assets/equipment/weapons/Sword_Golden.glb",
+    "category": "equipment"
+  },
+  {
+    "id": "prop_anvil",
+    "model": "assets/props/Exports/glTF/Anvil.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_axe_bronze",
+    "model": "assets/props/Exports/glTF/Axe_Bronze.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_bag",
+    "model": "assets/props/Exports/glTF/Bag.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_barrel",
+    "model": "assets/props/Exports/glTF/Barrel.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_barrel_apples",
+    "model": "assets/props/Exports/glTF/Barrel_Apples.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_book_5",
+    "model": "assets/props/Exports/glTF/Book_5.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_book_7",
+    "model": "assets/props/Exports/glTF/Book_7.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_book_simplified_single",
+    "model": "assets/props/Exports/glTF/Book_Simplified_Single.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_bottle_1",
+    "model": "assets/props/Exports/glTF/Bottle_1.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_bucket_metal",
+    "model": "assets/props/Exports/glTF/Bucket_Metal.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_bucket_wooden_1",
+    "model": "assets/props/Exports/glTF/Bucket_Wooden_1.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_carrot",
+    "model": "assets/props/Exports/glTF/Carrot.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_chalice",
+    "model": "assets/props/Exports/glTF/Chalice.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_chest_wood",
+    "model": "assets/props/Exports/glTF/Chest_Wood.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_coin",
+    "model": "assets/props/Exports/glTF/Coin.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_coin_pile",
+    "model": "assets/props/Exports/glTF/Coin_Pile.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_crate_wooden",
+    "model": "assets/props/Exports/glTF/Crate_Wooden.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_key_gold",
+    "model": "assets/props/Exports/glTF/Key_Gold.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_key_metal",
+    "model": "assets/props/Exports/glTF/Key_Metal.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_mug",
+    "model": "assets/props/Exports/glTF/Mug.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_pickaxe_bronze",
+    "model": "assets/props/Exports/glTF/Pickaxe_Bronze.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_potion_1",
+    "model": "assets/props/Exports/glTF/Potion_1.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_potion_2",
+    "model": "assets/props/Exports/glTF/Potion_2.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_potion_4",
+    "model": "assets/props/Exports/glTF/Potion_4.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_pouch_large",
+    "model": "assets/props/Exports/glTF/Pouch_Large.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_rope_1",
+    "model": "assets/props/Exports/glTF/Rope_1.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_scroll_1",
+    "model": "assets/props/Exports/glTF/Scroll_1.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_scroll_2",
+    "model": "assets/props/Exports/glTF/Scroll_2.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_shield_wooden",
+    "model": "assets/props/Exports/glTF/Shield_Wooden.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_sword_bronze",
+    "model": "assets/props/Exports/glTF/Sword_Bronze.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_torch_metal",
+    "model": "assets/props/Exports/glTF/Torch_Metal.gltf",
+    "category": "items"
+  },
+  {
+    "id": "prop_whetstone",
+    "model": "assets/props/Exports/glTF/Whetstone.gltf",
+    "category": "items"
+  }
+]

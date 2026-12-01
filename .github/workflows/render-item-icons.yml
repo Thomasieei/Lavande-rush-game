@@ -1,0 +1,71 @@
+name: Render original inventory thumbnails
+on:
+  push:
+    paths:
+      - 'ui/item_sources.json'
+      - 'tools/render_item_icons.gd'
+      - '.github/workflows/render-item-icons.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install software graphics environment
+        run: |
+          set -euo pipefail
+          if ! command -v xvfb-run >/dev/null || ! command -v xauth >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq xvfb xauth libgl1-mesa-dri
+          fi
+          curl -fL --retry 2 --max-time 180 'https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_linux.x86_64.zip' -o /tmp/godot.zip
+          echo '02ec53d1cc7dbb9cc6355393c61b9ab43d1244751a124f10248a4802830788cd  /tmp/godot.zip' | sha256sum -c
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          chmod +x /tmp/godot/Godot_v4.5.1-stable_linux.x86_64
+      - name: Import and render real 3D models
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          set -euo pipefail
+          G=/tmp/godot/Godot_v4.5.1-stable_linux.x86_64
+          "$G" --headless --editor --import --path . > /tmp/icon_import.log 2>&1 || { tail -100 /tmp/icon_import.log; exit 1; }
+          timeout 300 xvfb-run -a -s '-screen 0 1280x720x24' "$G" --path . --rendering-method gl_compatibility --script tools/render_item_icons.gd 2>&1 | tee /tmp/icon_render.log
+          if grep -Eq 'SCRIPT ERROR:|Parse Error:' /tmp/icon_render.log; then exit 1; fi
+      - name: Record verified outputs
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, hashlib, struct
+          report=json.loads(pathlib.Path('ui/icon_render_report.json').read_text())
+          expected=json.loads(pathlib.Path('ui/item_sources.json').read_text())
+          assert len(report['rendered'])==len(expected) and not report['failures']
+          for record in report['rendered']:
+            p=pathlib.Path(record['image'])
+            data=p.read_bytes()
+            assert data[:8]==b'\x89PNG\r\n\x1a\n'
+            assert struct.unpack('>II',data[16:24])==(512,512)
+            record['sha256']=hashlib.sha256(data).hexdigest()
+          pathlib.Path('ui/icon_render_report.json').write_text(json.dumps(report,indent=2))
+          inv=[]
+          for p in sorted(pathlib.Path('assets').rglob('*')):
+            if p.is_file() and p.name!='inventory.json' and not p.name.endswith('.import'):
+              inv.append({'path':str(p),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+          pathlib.Path('assets/inventory.json').write_text(json.dumps(inv,indent=2))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ui/eternal_items assets/inventory.json ui/icon_render_report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Render actual ETERNAL items into 512px inventory thumbnails"
+            git push
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: item-render-diagnostics
+          path: |
+            /tmp/icon_import.log
+            /tmp/icon_render.log
+            ui/icon_render_report.json
