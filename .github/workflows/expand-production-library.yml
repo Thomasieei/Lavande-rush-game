@@ -1,0 +1,88 @@
+name: Expand ETERNAL production library
+on:
+  push:
+    paths:
+      - '.github/workflows/expand-production-library.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire existing libraries
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --sparse https://github.com/Thomasieei/Asset-pour-jeu-en-tous-genre-.git /tmp/eternal-existing
+          git -C /tmp/eternal-existing sparse-checkout set packs/kenney-particle-pack packs/kenney-rpg-audio packs/kenney-impact-sounds packs/kenney-interface-sounds packs/kenney-ui-pack-adventure packs/kenney-ui-pack-rpg-expansion packs/kenney-game-icons packs/inventory-icons-3d packs/godot-vfx-presets packs/quaternius-dragons packs/dragon-eggs-original packs/mini-dungeon packs/castle-kit packs/food-kit
+          git clone --depth=1 --filter=blob:none --sparse https://github.com/agentkaerf/FreeModels.git /tmp/eternal-quaternius
+          git -C /tmp/eternal-quaternius sparse-checkout set 'Modular Character Outfits - Fantasy[Standard]'
+      - name: Copy and verify actual files
+        run: |
+          python3 - <<'PY'
+          import pathlib, shutil, hashlib, json
+          src=pathlib.Path('/tmp/eternal-existing/packs')
+          q=pathlib.Path('/tmp/eternal-quaternius')
+          selected={
+            'kenney-particle-pack':'assets/vfx/particles',
+            'kenney-rpg-audio':'assets/audio/rpg',
+            'kenney-impact-sounds':'assets/audio/impacts',
+            'kenney-interface-sounds':'assets/audio/interface',
+            'kenney-ui-pack-adventure':'assets/ui/adventure',
+            'kenney-ui-pack-rpg-expansion':'assets/ui/rpg',
+            'kenney-game-icons':'assets/ui/icons',
+            'inventory-icons-3d':'assets/ui/inventory',
+            'godot-vfx-presets':'assets/vfx/presets',
+            'quaternius-dragons':'quarantine/creatures/dragon',
+            'dragon-eggs-original':'quarantine/creatures/eggs',
+            'mini-dungeon':'quarantine/environment/dungeon',
+            'castle-kit':'quarantine/environment/castle',
+            'food-kit':'quarantine/props/food',
+          }
+          records=[]
+          for name,dest in selected.items():
+            root=src/name
+            assert root.is_dir(), name
+            count=0
+            for p in root.rglob('*'):
+              if not p.is_file(): continue
+              rel=p.relative_to(root)
+              ext=p.suffix.lower()
+              if ext not in ('.glb','.gltf','.bin','.png','.jpg','.ogg','.wav','.mp3','.gd','.tscn','.txt','.md','.json','.svg','.ttf','.otf'): continue
+              if 'previews' in rel.parts: continue
+              target=pathlib.Path(dest)/rel
+              target.parent.mkdir(parents=True,exist_ok=True)
+              shutil.copy2(p,target)
+              count+=1
+            assert count, name
+            records.append({'source':name,'destination':dest,'files':count})
+          root=q/'Modular Character Outfits - Fantasy[Standard]'
+          dst=pathlib.Path('quarantine/equipment/outfits')
+          for p in root.rglob('*'):
+            if not p.is_file(): continue
+            if p.suffix.lower() not in ('.gltf','.bin','.glb','.png','.txt'): continue
+            target=dst/p.relative_to(root)
+            target.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copy2(p,target)
+          records.append({'source':root.name,'destination':str(dst),'files':sum(p.is_file() for p in dst.rglob('*'))})
+          f=pathlib.Path('assets/vfx/presets/effect.gd')
+          f.write_text(f.read_text().replace('res://packs/kenney-particle-pack/','res://assets/vfx/particles/'))
+          assert pathlib.Path('assets/vfx/particles/PNG (Transparent)/spark_01.png').is_file(), 'missing particle dependency'
+          pathlib.Path('docs/PRODUCTION_IMPORT.json').write_text(json.dumps(records,indent=2))
+          inv=[]
+          for p in sorted(pathlib.Path('assets').rglob('*')):
+            if p.is_file() and p.name!='inventory.json':
+              inv.append({'path':str(p),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+          pathlib.Path('assets/inventory.json').write_text(json.dumps(inv,indent=2))
+          print(json.dumps(records,indent=2))
+          PY
+      - name: Commit imported resources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets quarantine docs/PRODUCTION_IMPORT.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Import VFX, audio, interface and selected asset candidates"
+            git push
+          fi
