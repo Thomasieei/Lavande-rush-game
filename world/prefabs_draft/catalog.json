@@ -1,0 +1,384 @@
+[
+  {
+    "role": "housing_a",
+    "path": "world/prefabs_draft/housing_a.tscn",
+    "size_m": [
+      6,
+      6
+    ],
+    "module_instances": 26,
+    "collision_shapes": 12,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_sleep"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_6x6.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick6.gltf",
+      "assets/props/Exports/glTF/Bed_Twin1.gltf",
+      "assets/props/Exports/glTF/Chair_1.gltf",
+      "assets/props/Exports/glTF/Table_Large.gltf"
+    ]
+  },
+  {
+    "role": "housing_b",
+    "path": "world/prefabs_draft/housing_b.tscn",
+    "size_m": [
+      6,
+      6
+    ],
+    "module_instances": 26,
+    "collision_shapes": 12,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_sleep"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_6x6.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick6.gltf",
+      "assets/props/Exports/glTF/Bed_Twin2.gltf",
+      "assets/props/Exports/glTF/Chest_Wood.gltf",
+      "assets/props/Exports/glTF/Stool.gltf"
+    ]
+  },
+  {
+    "role": "housing_c",
+    "path": "world/prefabs_draft/housing_c.tscn",
+    "size_m": [
+      6,
+      6
+    ],
+    "module_instances": 25,
+    "collision_shapes": 12,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_sleep"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_6x6.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick6.gltf",
+      "assets/props/Exports/glTF/Bed_Twin1.gltf",
+      "assets/props/Exports/glTF/Cabinet.gltf"
+    ]
+  },
+  {
+    "role": "smithy",
+    "path": "world/prefabs_draft/smithy.tscn",
+    "size_m": [
+      8,
+      8
+    ],
+    "module_instances": 37,
+    "collision_shapes": 16,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_forge",
+      "Activity_workbench"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_8x8.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick8.gltf",
+      "assets/props/Exports/glTF/Anvil_Log.gltf",
+      "assets/props/Exports/glTF/Workbench.gltf",
+      "assets/props/Exports/glTF/WeaponStand.gltf"
+    ]
+  },
+  {
+    "role": "warehouse",
+    "path": "world/prefabs_draft/warehouse.tscn",
+    "size_m": [
+      8,
+      8
+    ],
+    "module_instances": 38,
+    "collision_shapes": 16,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_stock"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_8x8.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick8.gltf",
+      "assets/props/Exports/glTF/Crate_Wooden.gltf",
+      "assets/props/Exports/glTF/Barrel.gltf",
+      "assets/props/Exports/glTF/Crate_Metal.gltf",
+      "assets/props/Exports/glTF/Shelf_Simple.gltf"
+    ]
+  },
+  {
+    "role": "guild_hall",
+    "path": "world/prefabs_draft/guild_hall.tscn",
+    "size_m": [
+      8,
+      8
+    ],
+    "module_instances": 38,
+    "collision_shapes": 16,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_guild_desk"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_8x8.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick8.gltf",
+      "assets/props/Exports/glTF/Table_Large.gltf",
+      "assets/props/Exports/glTF/Bench.gltf",
+      "assets/props/Exports/glTF/Bookcase_2.gltf",
+      "assets/props/Exports/glTF/Chest_Wood.gltf"
+    ]
+  },
+  {
+    "role": "tavern",
+    "path": "world/prefabs_draft/tavern.tscn",
+    "size_m": [
+      8,
+      8
+    ],
+    "module_instances": 39,
+    "collision_shapes": 16,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_serve",
+      "Activity_seat_a",
+      "Activity_seat_b"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_8x8.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick8.gltf",
+      "assets/props/Exports/glTF/Table_Large.gltf",
+      "assets/props/Exports/glTF/Bench.gltf",
+      "assets/props/Exports/glTF/Barrel.gltf"
+    ]
+  },
+  {
+    "role": "bakery",
+    "path": "world/prefabs_draft/bakery.tscn",
+    "size_m": [
+      6,
+      6
+    ],
+    "module_instances": 26,
+    "collision_shapes": 12,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_work"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_6x6.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick6.gltf",
+      "assets/props/Exports/glTF/Workbench.gltf",
+      "assets/props/Exports/glTF/Barrel_Apples.gltf",
+      "assets/props/Exports/glTF/Shelf_Simple.gltf"
+    ]
+  },
+  {
+    "role": "clinic",
+    "path": "world/prefabs_draft/clinic.tscn",
+    "size_m": [
+      6,
+      6
+    ],
+    "module_instances": 26,
+    "collision_shapes": 12,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_heal"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_6x6.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick6.gltf",
+      "assets/props/Exports/glTF/Bed_Twin1.gltf",
+      "assets/props/Exports/glTF/Table_Large.gltf",
+      "assets/props/Exports/glTF/Shelf_Small_Bottles.gltf"
+    ]
+  },
+  {
+    "role": "market_shop",
+    "path": "world/prefabs_draft/market_shop.tscn",
+    "size_m": [
+      6,
+      6
+    ],
+    "module_instances": 26,
+    "collision_shapes": 12,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_trade"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_6x6.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick6.gltf",
+      "assets/props/Exports/glTF/Stall_Empty.gltf",
+      "assets/props/Exports/glTF/FarmCrate_Apple.gltf",
+      "assets/props/Exports/glTF/FarmCrate_Carrot.gltf"
+    ]
+  },
+  {
+    "role": "scribe",
+    "path": "world/prefabs_draft/scribe.tscn",
+    "size_m": [
+      6,
+      6
+    ],
+    "module_instances": 26,
+    "collision_shapes": 12,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_write"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_6x6.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick6.gltf",
+      "assets/props/Exports/glTF/BookStand.gltf",
+      "assets/props/Exports/glTF/Bookcase_2.gltf",
+      "assets/props/Exports/glTF/Stool.gltf"
+    ]
+  },
+  {
+    "role": "stable",
+    "path": "world/prefabs_draft/stable.tscn",
+    "size_m": [
+      8,
+      8
+    ],
+    "module_instances": 36,
+    "collision_shapes": 16,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_mount_care",
+      "Activity_mount_care_b"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_8x8.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick8.gltf",
+      "assets/props/Exports/glTF/Bucket_Wooden_1.gltf",
+      "assets/props/Exports/glTF/Barrel.gltf"
+    ]
+  },
+  {
+    "role": "farm_shop",
+    "path": "world/prefabs_draft/farm_shop.tscn",
+    "size_m": [
+      6,
+      6
+    ],
+    "module_instances": 26,
+    "collision_shapes": 12,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_trade"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_6x6.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick6.gltf",
+      "assets/props/Exports/glTF/FarmCrate_Apple.gltf",
+      "assets/props/Exports/glTF/FarmCrate_Carrot.gltf",
+      "assets/props/Exports/glTF/Stall_Empty.gltf"
+    ]
+  },
+  {
+    "role": "guardhouse",
+    "path": "world/prefabs_draft/guardhouse.tscn",
+    "size_m": [
+      6,
+      6
+    ],
+    "module_instances": 26,
+    "collision_shapes": 12,
+    "activity_points": [
+      "Entrance",
+      "OutsideActivity",
+      "InteriorCenter",
+      "Activity_guard"
+    ],
+    "status": "draft_needs_visual_collision_navmesh_review",
+    "source_models": [
+      "assets/architecture/glTF/Floor_WoodDark.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf",
+      "assets/architecture/glTF/Wall_Plaster_Straight.gltf",
+      "assets/architecture/glTF/Roof_RoundTiles_6x6.gltf",
+      "assets/architecture/glTF/Roof_Front_Brick6.gltf",
+      "assets/props/Exports/glTF/WeaponStand.gltf",
+      "assets/props/Exports/glTF/Bench.gltf",
+      "assets/props/Exports/glTF/Chest_Wood.gltf"
+    ]
+  }
+]

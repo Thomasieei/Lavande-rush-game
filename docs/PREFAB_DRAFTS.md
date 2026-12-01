@@ -1,0 +1,5 @@
+# Reusable building drafts
+
+14 role-specific scene drafts using existing Medieval Village MegaKit walls, floor tiles, roofs and Fantasy Props. Dimensions of wall and floor modules were checked in their glTF POSITION accessor bounds (2 m). Drafts have simple static perimeter/floor collision and activity/entry markers. Doorway is deliberately an open 2 m bay pending door-frame fit; roof gables, furniture scale, visual seams, collisions and activity locations require Godot visual review. Furniture collision, door logic, lighting, navmesh and NPC behavior not implemented. Do not copy drafts to approved world/prefabs before review. No placeholder boxes are used for their visible architecture. The original town plan remains unchanged.
+
+Use the catalog to load one scene at a time; visually verify from player height and overhead, then run navigation, collision and rendering tests. Buildings with different roles share the same architectural family. Drafts are not final maps and have not yet been rendered.

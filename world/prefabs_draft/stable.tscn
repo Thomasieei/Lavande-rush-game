@@ -1,0 +1,250 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/architecture/glTF/Floor_WoodDark.gltf" id="1"]
+[ext_resource type="PackedScene" path="res://assets/architecture/glTF/Wall_Plaster_Window_Wide_Flat.gltf" id="2"]
+[ext_resource type="PackedScene" path="res://assets/architecture/glTF/Wall_Plaster_Straight.gltf" id="3"]
+[ext_resource type="PackedScene" path="res://assets/architecture/glTF/Roof_RoundTiles_8x8.gltf" id="4"]
+[ext_resource type="PackedScene" path="res://assets/architecture/glTF/Roof_Front_Brick8.gltf" id="5"]
+[ext_resource type="PackedScene" path="res://assets/props/Exports/glTF/Bucket_Wooden_1.gltf" id="6"]
+[ext_resource type="PackedScene" path="res://assets/props/Exports/glTF/Barrel.gltf" id="7"]
+
+[sub_resource type="BoxShape3D" id="Box_0"]
+size = Vector3(2,3,0.2)
+
+[sub_resource type="BoxShape3D" id="Box_1"]
+size = Vector3(0.2,3,2)
+
+[sub_resource type="BoxShape3D" id="Box_2"]
+size = Vector3(8,0.24,8)
+
+[node name="stable" type="Node3D"]
+metadata/eternal_status = "draft_geometry_not_visually_approved"
+
+[node name="Geometry" type="Node3D" parent="."]
+
+[node name="Floor_1" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(-3, 0, -3)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_2" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(-3, 0, -1)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_3" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(-3, 0, 1)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_4" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(-3, 0, 3)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_5" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(-1, 0, -3)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_6" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(-1, 0, -1)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_7" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(-1, 0, 1)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_8" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(-1, 0, 3)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_9" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(1, 0, -3)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_10" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(1, 0, -1)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_11" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(1, 0, 1)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_12" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(1, 0, 3)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_13" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(3, 0, -3)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_14" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(3, 0, -1)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_15" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(3, 0, 1)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Floor_16" parent="Geometry" instance=ExtResource("1")]
+position = Vector3(3, 0, 3)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Front_1" parent="Geometry" instance=ExtResource("2")]
+position = Vector3(-3, 0, 4)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Back_1" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(-3, 0, -4)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="Back_3" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(-1, 0, -4)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="Front_5" parent="Geometry" instance=ExtResource("2")]
+position = Vector3(1, 0, 4)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Back_5" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(1, 0, -4)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="Front_7" parent="Geometry" instance=ExtResource("2")]
+position = Vector3(3, 0, 4)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Back_7" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(3, 0, -4)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="West_1" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(-4, 0, -3)
+rotation_degrees = Vector3(0, -90, 0)
+
+[node name="East_1" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(4, 0, -3)
+rotation_degrees = Vector3(0, 90, 0)
+
+[node name="West_3" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(-4, 0, -1)
+rotation_degrees = Vector3(0, -90, 0)
+
+[node name="East_3" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(4, 0, -1)
+rotation_degrees = Vector3(0, 90, 0)
+
+[node name="West_5" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(-4, 0, 1)
+rotation_degrees = Vector3(0, -90, 0)
+
+[node name="East_5" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(4, 0, 1)
+rotation_degrees = Vector3(0, 90, 0)
+
+[node name="West_7" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(-4, 0, 3)
+rotation_degrees = Vector3(0, -90, 0)
+
+[node name="East_7" parent="Geometry" instance=ExtResource("3")]
+position = Vector3(4, 0, 3)
+rotation_degrees = Vector3(0, 90, 0)
+
+[node name="Roof" parent="Geometry" instance=ExtResource("4")]
+position = Vector3(0, 3, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="GableFront" parent="Geometry" instance=ExtResource("5")]
+position = Vector3(0, 3, 4)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="GableBack" parent="Geometry" instance=ExtResource("5")]
+position = Vector3(0, 3, -4)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="Prop_34" parent="Geometry" instance=ExtResource("6")]
+position = Vector3(-2.7, 0.02, -2.4)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Prop_35" parent="Geometry" instance=ExtResource("7")]
+position = Vector3(2.7, 0.02, -2.4)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="FrontCollision_1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3, 1.5, 4)
+shape = SubResource("Box_0")
+
+[node name="BackCollision_1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3, 1.5, -4)
+shape = SubResource("Box_0")
+
+[node name="BackCollision_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-1, 1.5, -4)
+shape = SubResource("Box_0")
+
+[node name="FrontCollision_5" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1, 1.5, 4)
+shape = SubResource("Box_0")
+
+[node name="BackCollision_5" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1, 1.5, -4)
+shape = SubResource("Box_0")
+
+[node name="FrontCollision_7" type="CollisionShape3D" parent="Collision"]
+position = Vector3(3, 1.5, 4)
+shape = SubResource("Box_0")
+
+[node name="BackCollision_7" type="CollisionShape3D" parent="Collision"]
+position = Vector3(3, 1.5, -4)
+shape = SubResource("Box_0")
+
+[node name="WestCollision_1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-4, 1.5, -3)
+shape = SubResource("Box_1")
+
+[node name="EastCollision_1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4, 1.5, -3)
+shape = SubResource("Box_1")
+
+[node name="WestCollision_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-4, 1.5, -1)
+shape = SubResource("Box_1")
+
+[node name="EastCollision_3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4, 1.5, -1)
+shape = SubResource("Box_1")
+
+[node name="WestCollision_5" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-4, 1.5, 1)
+shape = SubResource("Box_1")
+
+[node name="EastCollision_5" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4, 1.5, 1)
+shape = SubResource("Box_1")
+
+[node name="WestCollision_7" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-4, 1.5, 3)
+shape = SubResource("Box_1")
+
+[node name="EastCollision_7" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4, 1.5, 3)
+shape = SubResource("Box_1")
+
+[node name="FloorCollision" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, -0.12, 0)
+shape = SubResource("Box_2")
+
+[node name="ActivityPoints" type="Node3D" parent="."]
+
+[node name="Entrance" type="Marker3D" parent="ActivityPoints"]
+position = Vector3(-1, 0.05, 4.6)
+
+[node name="OutsideActivity" type="Marker3D" parent="ActivityPoints"]
+position = Vector3(-1, 0.05, 5.6)
+
+[node name="InteriorCenter" type="Marker3D" parent="ActivityPoints"]
+position = Vector3(0, 0.05, 0)
+
+[node name="Activity_mount_care" type="Marker3D" parent="ActivityPoints"]
+position = Vector3(-2, 0.05, -0.4)
+
+[node name="Activity_mount_care_b" type="Marker3D" parent="ActivityPoints"]
+position = Vector3(2, 0.05, -0.4)
