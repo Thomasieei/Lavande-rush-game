@@ -3,787 +3,787 @@
   "rendered": [
     {
       "alpha_bounds": [
-        122,
-        172,
-        284,
-        156
+        49,
+        126,
+        440,
+        242
       ],
       "height": 512,
       "id": "weapon_arrow",
       "image": "assets/ui/eternal_items/weapon_arrow.png",
       "model": "assets/equipment/weapons/Arrow.glb",
       "width": 512,
-      "sha256": "8db12ecbc457b4b56103c7b08b710c1558c21b87e564d8f3f6d6dc6aef33ac1b"
+      "sha256": "83474a619503b05d079bf30d5aa74480ea5f5c8d95de40bd66549cdfed70a068"
     },
     {
       "alpha_bounds": [
-        215,
-        50,
-        80,
-        401
+        97,
+        52,
+        280,
+        427
       ],
       "height": 512,
       "id": "weapon_axe",
       "image": "assets/ui/eternal_items/weapon_axe.png",
       "model": "assets/equipment/weapons/Axe.glb",
       "width": 512,
-      "sha256": "a25935f740e249c7b4d8aeb1609eb82a20ba4eae48cf5e72fc04bdad3e070d81"
+      "sha256": "9883ba7c5663809a2c7d36cde48a37a1e5fb449f0c2ca60448287fe654af550e"
     },
     {
       "alpha_bounds": [
-        201,
-        56,
-        110,
-        398
+        86,
+        47,
+        320,
+        414
       ],
       "height": 512,
       "id": "weapon_axe_double",
       "image": "assets/ui/eternal_items/weapon_axe_double.png",
       "model": "assets/equipment/weapons/Axe_Double.glb",
       "width": 512,
-      "sha256": "713e9b6437ffb0b2394bfea5a99917b4eb58f9eeec59328a64b12b3ad3017e69"
+      "sha256": "4ffb0913f5cbfe9e85df316dba0f272bf1437f35e102a9aed6142dda52ade141"
     },
     {
       "alpha_bounds": [
-        187,
-        45,
-        135,
-        392
+        47,
+        43,
+        306,
+        430
       ],
       "height": 512,
       "id": "weapon_axe_small",
       "image": "assets/ui/eternal_items/weapon_axe_small.png",
       "model": "assets/equipment/weapons/Axe_Small.glb",
       "width": 512,
-      "sha256": "9a1420e1f7d3c416295cc24d8c8cfcda86a2d057171b9a757bc70fa32244b95a"
+      "sha256": "ba52ed1ed9a07b6476648784d059a53a1cea14cc9b343ecbc39f31951477e69f"
     },
     {
       "alpha_bounds": [
-        209,
-        64,
-        95,
-        399
+        147,
+        38,
+        294,
+        415
       ],
       "height": 512,
       "id": "weapon_bow_evil",
       "image": "assets/ui/eternal_items/weapon_bow_evil.png",
       "model": "assets/equipment/weapons/Bow_Evil.glb",
       "width": 512,
-      "sha256": "eec7ac4b7b6d72cedc2cc1be64a7c5682d1c8d3fba3a6e0cf94bc0e09b19dd4c"
+      "sha256": "21c020bc56f49b5298b27c41a1e586a78ccb1caedda7f389d3bc128fbc5bf409"
     },
     {
       "alpha_bounds": [
-        206,
-        61,
-        100,
-        407
+        127,
+        31,
+        325,
+        426
       ],
       "height": 512,
       "id": "weapon_bow_golden",
       "image": "assets/ui/eternal_items/weapon_bow_golden.png",
       "model": "assets/equipment/weapons/Bow_Golden.glb",
       "width": 512,
-      "sha256": "4eca4202584b2bdca138ff90d6248c71b58a87754bed49df8c4bf85894f8feaa"
+      "sha256": "23fb4ace6350cb0a6b29888acedbed7ec3d000a82b69a3624f6bd5fedfe923a7"
     },
     {
       "alpha_bounds": [
-        208,
-        68,
-        95,
-        400
+        133,
+        31,
+        316,
+        415
       ],
       "height": 512,
       "id": "weapon_bow_wooden",
       "image": "assets/ui/eternal_items/weapon_bow_wooden.png",
       "model": "assets/equipment/weapons/Bow_Wooden.glb",
       "width": 512,
-      "sha256": "ef24d6151a21450010212cc7b9efab84e85364377b4e23ae0c5f37018805d877"
+      "sha256": "6b43cfd6cc8e7366290336a946e668f34fe0f4f269c7bfa228991e571526b52d"
     },
     {
       "alpha_bounds": [
-        208,
-        68,
-        95,
-        400
+        120,
+        31,
+        329,
+        415
       ],
       "height": 512,
       "id": "weapon_bow_wooden2",
       "image": "assets/ui/eternal_items/weapon_bow_wooden2.png",
       "model": "assets/equipment/weapons/Bow_Wooden2.glb",
       "width": 512,
-      "sha256": "075fc1b4e8845f3e83301fe7c97c350b2eb8330cb53d64534a43c473917a3248"
+      "sha256": "a77addc721e88d5d190f89cac83eef63a4c1762e7b6f97b95807e6217fef34c2"
     },
     {
       "alpha_bounds": [
-        227,
-        52,
-        58,
-        409
+        111,
+        41,
+        292,
+        432
       ],
       "height": 512,
       "id": "weapon_claymore",
       "image": "assets/ui/eternal_items/weapon_claymore.png",
       "model": "assets/equipment/weapons/Claymore.glb",
       "width": 512,
-      "sha256": "78dd19ebdf00c054bde66213a65723890ecd70ce39f22c05fe07ad8f791f381f"
+      "sha256": "013053b57544370e81a8c81413b7205ab5d3f5de12ab65070f4191412d2266b2"
     },
     {
       "alpha_bounds": [
-        214,
-        50,
-        84,
-        413
+        98,
+        57,
+        315,
+        405
       ],
       "height": 512,
       "id": "weapon_dagger",
       "image": "assets/ui/eternal_items/weapon_dagger.png",
       "model": "assets/equipment/weapons/Dagger.glb",
       "width": 512,
-      "sha256": "b500d6fc697d437b1c9a3d42ec89f0e3eb23b4fdf5afa82236d1d2a0b70528e7"
+      "sha256": "10af710a92d877ad63b52bf60a20e36a3f14f040ce69d9c444026b09414a447b"
     },
     {
       "alpha_bounds": [
-        214,
-        54,
-        84,
-        406
+        117,
+        51,
+        286,
+        415
       ],
       "height": 512,
       "id": "weapon_dagger_2",
       "image": "assets/ui/eternal_items/weapon_dagger_2.png",
       "model": "assets/equipment/weapons/Dagger_2.glb",
       "width": 512,
-      "sha256": "6e64dcd0120f93446a07b77e3761644da02c439e21bdef78b10861e00239b8c9"
+      "sha256": "4cd80f07a530794be34c1a3a59e2764c01bd4b53b0040d8fd9fb827b2311e6e6"
     },
     {
       "alpha_bounds": [
-        166,
-        46,
-        180,
-        399
+        44,
+        35,
+        343,
+        407
       ],
       "height": 512,
       "id": "weapon_hammer_double",
       "image": "assets/ui/eternal_items/weapon_hammer_double.png",
       "model": "assets/equipment/weapons/Hammer_Double.glb",
       "width": 512,
-      "sha256": "c8971dd99c738176190a73f896039bd726ff53ed6c70eecbda0d8d0782113d7e"
+      "sha256": "63c6f6509abda954a3f666e1d35e4f1fdd3f1497023e2a75120d3f9311bfe5da"
     },
     {
       "alpha_bounds": [
-        193,
-        56,
-        141,
-        387
+        79,
+        36,
+        279,
+        420
       ],
       "height": 512,
       "id": "weapon_hammer_small",
       "image": "assets/ui/eternal_items/weapon_hammer_small.png",
       "model": "assets/equipment/weapons/Hammer_Small.glb",
       "width": 512,
-      "sha256": "9b5677fe1ad1f4a277113b80fbe13977ef06b2964ebc7ed9c2a5ad8658bdbd60"
+      "sha256": "bd73933ec16d2551a817eef83657bb8029bf3395a84c80f9e823a195b6cf2a25"
     },
     {
       "alpha_bounds": [
-        171,
-        62,
-        170,
-        358
+        42,
+        85,
+        277,
+        384
       ],
       "height": 512,
       "id": "weapon_scythe",
       "image": "assets/ui/eternal_items/weapon_scythe.png",
       "model": "assets/equipment/weapons/Scythe.glb",
       "width": 512,
-      "sha256": "11e92fbae91da6de93f9eae892d67634d86fc88674e7d2fabc0502c38749cdd9"
+      "sha256": "f70bdfebf21e0fb6da65bd24e82bd9c7741b4b2c7dce0bcec484a76d477583f6"
     },
     {
       "alpha_bounds": [
-        180,
-        63,
-        160,
-        361
+        119,
+        59,
+        277,
+        340
       ],
       "height": 512,
       "id": "weapon_shield_celtic_golden",
       "image": "assets/ui/eternal_items/weapon_shield_celtic_golden.png",
       "model": "assets/equipment/weapons/Shield_Celtic_Golden.glb",
       "width": 512,
-      "sha256": "7591fbb9246982cf0204e5275c945523aac9beef1cc4e087e04d1e91a032d3c3"
+      "sha256": "4afad7061c434b40c05f8d466de001e0559723ed7d8aef9ff53429634c72281b"
     },
     {
       "alpha_bounds": [
-        127,
-        87,
-        239,
-        339
+        108,
+        62,
+        275,
+        390
       ],
       "height": 512,
       "id": "weapon_shield_heater",
       "image": "assets/ui/eternal_items/weapon_shield_heater.png",
       "model": "assets/equipment/weapons/Shield_Heater.glb",
       "width": 512,
-      "sha256": "17604f5065bca08d19cce4647a93f975c8f5aa3aac4ba30368dc5f4c4c464ef6"
+      "sha256": "b9719596976e3465cfed15455948dd7f1ba9820a11323b2407273febbb1cd06b"
     },
     {
       "alpha_bounds": [
-        131,
-        87,
-        236,
-        338
+        112,
+        61,
+        271,
+        389
       ],
       "height": 512,
       "id": "weapon_shield_heater_2",
       "image": "assets/ui/eternal_items/weapon_shield_heater_2.png",
       "model": "assets/equipment/weapons/Shield_Heater_2.glb",
       "width": 512,
-      "sha256": "3ffa6f15195e2448b00c54cb4d23c22126a2838ea84e04436a05ebae8513b732"
+      "sha256": "d08fba6e7e078e5b78ea0d7ffc0b26e4274c2ddf5b3e207a4e6fc657c902f1c1"
     },
     {
       "alpha_bounds": [
-        114,
-        108,
-        270,
-        303
+        83,
+        76,
+        329,
+        368
       ],
       "height": 512,
       "id": "weapon_shield_round",
       "image": "assets/ui/eternal_items/weapon_shield_round.png",
       "model": "assets/equipment/weapons/Shield_Round.glb",
       "width": 512,
-      "sha256": "457895f2b205181763cd397b94ddc44bee4d3390ecdad9c8c1db3db36a4b6193"
+      "sha256": "33b129f09fdd1b65cad292c45fe1217a04f4fdbc03788997e4725e0ec45114f5"
     },
     {
       "alpha_bounds": [
-        114,
-        108,
-        270,
-        303
+        83,
+        76,
+        329,
+        368
       ],
       "height": 512,
       "id": "weapon_shield_round_2",
       "image": "assets/ui/eternal_items/weapon_shield_round_2.png",
       "model": "assets/equipment/weapons/Shield_Round_2.glb",
       "width": 512,
-      "sha256": "e79fa2f0508e692ab5810958271db4ed2c84e6732fce84f18bffdef50dca0cee"
+      "sha256": "36463a06cea587488d9736cb6623266689df9d5d219db260b6be24ca9a2c55b8"
     },
     {
       "alpha_bounds": [
-        246,
-        50,
-        21,
-        413
+        104,
+        33,
+        311,
+        447
       ],
       "height": 512,
       "id": "weapon_spear",
       "image": "assets/ui/eternal_items/weapon_spear.png",
       "model": "assets/equipment/weapons/Spear.glb",
       "width": 512,
-      "sha256": "9a5a674a6eb66bf8339724ee89ca0904fed263b236ce2f3855d175b93cbdfa05"
+      "sha256": "32da8d85d7254dfa417fda98cf82db931e5863db0d3829ee49997f858b5b5c71"
     },
     {
       "alpha_bounds": [
-        216,
-        54,
-        80,
-        406
+        113,
+        46,
+        296,
+        425
       ],
       "height": 512,
       "id": "weapon_sword",
       "image": "assets/ui/eternal_items/weapon_sword.png",
       "model": "assets/equipment/weapons/Sword.glb",
       "width": 512,
-      "sha256": "10ba5b77bc52dc3a917bf25f04e2ff7a7ce873a35d81d52267cddc6e07b4bd3a"
+      "sha256": "7ee19b1f23948bf3c073fc4b66a3986d744ed0ba801ed645536d5f2fc0f7374f"
     },
     {
       "alpha_bounds": [
-        213,
-        52,
-        86,
-        409
+        101,
+        53,
+        307,
+        411
       ],
       "height": 512,
       "id": "weapon_sword_2",
       "image": "assets/ui/eternal_items/weapon_sword_2.png",
       "model": "assets/equipment/weapons/Sword_2.glb",
       "width": 512,
-      "sha256": "9853d15dcb748132ab0b1038b14a6d12dadbdcd2a68837f21fa72c3c9c314472"
+      "sha256": "0184df042ab3aa20ecc5fb602e1c34873eea6ff267a88a8de853231c190d1f9e"
     },
     {
       "alpha_bounds": [
-        224,
-        52,
-        64,
-        412
+        111,
+        41,
+        302,
+        438
       ],
       "height": 512,
       "id": "weapon_sword_big",
       "image": "assets/ui/eternal_items/weapon_sword_big.png",
       "model": "assets/equipment/weapons/Sword_Big.glb",
       "width": 512,
-      "sha256": "e062365d9e3a24c6d66df07edbe13ca3473c5d8b32a543ae41eff8582c81b187"
+      "sha256": "843c7841c07b0a74420c25321dcf03a297c731ae676a5d5512db4a7b39afd071"
     },
     {
       "alpha_bounds": [
-        217,
-        54,
-        78,
-        409
+        113,
+        44,
+        298,
+        432
       ],
       "height": 512,
       "id": "weapon_sword_golden",
       "image": "assets/ui/eternal_items/weapon_sword_golden.png",
       "model": "assets/equipment/weapons/Sword_Golden.glb",
       "width": 512,
-      "sha256": "a155b0947c6f00318c79c6a32686b0849c7f531c033bb64972b61c4ba8aec927"
+      "sha256": "1d4a0d3f6d498271eb01e627664a67712aabbc68190faaff7ef81c7850c3479a"
     },
     {
       "alpha_bounds": [
+        47,
         83,
-        113,
-        325,
-        268
+        393,
+        324
       ],
       "height": 512,
       "id": "prop_anvil",
       "image": "assets/ui/eternal_items/prop_anvil.png",
       "model": "assets/props/Exports/glTF/Anvil.gltf",
       "width": 512,
-      "sha256": "13ba0420e88fad0de646bcc8c84e999091b51cc8397966c2520222a15e4719db"
+      "sha256": "adcac2000285d62979e439e9502f3d89260d5aef8071ee227d61612cceca199b"
     },
     {
       "alpha_bounds": [
-        196,
-        46,
-        120,
-        414
+        56,
+        48,
+        370,
+        406
       ],
       "height": 512,
       "id": "prop_axe_bronze",
       "image": "assets/ui/eternal_items/prop_axe_bronze.png",
       "model": "assets/props/Exports/glTF/Axe_Bronze.gltf",
       "width": 512,
-      "sha256": "94e1e75079a72a4a899be62c90ca41da3ae5dddd6858a6e507aee04dd9eea44a"
+      "sha256": "ad89f7bce9d6713ebe90be93745f7021cabe86ed47f8daca5cc6c7165b08ae5c"
     },
     {
       "alpha_bounds": [
-        143,
-        101,
-        238,
-        318
+        125,
+        76,
+        277,
+        370
       ],
       "height": 512,
       "id": "prop_bag",
       "image": "assets/ui/eternal_items/prop_bag.png",
       "model": "assets/props/Exports/glTF/Bag.gltf",
       "width": 512,
-      "sha256": "571d95904313dbe744eb4115ba88908c213692f1e5a9b217a2e5d604fcf14eee"
+      "sha256": "8a8ed50afd042aac60de7669a6185014556e2f93b6a1a06a989ac314cdfaf9e1"
     },
     {
       "alpha_bounds": [
-        140,
-        88,
-        232,
-        339
+        121,
+        60,
+        270,
+        396
       ],
       "height": 512,
       "id": "prop_barrel",
       "image": "assets/ui/eternal_items/prop_barrel.png",
       "model": "assets/props/Exports/glTF/Barrel.gltf",
       "width": 512,
-      "sha256": "0784bda348ff94e795a58a01183ff7bdf10174972d4e07001d41a033b9b7681d"
+      "sha256": "fad3d99d30171098a617c88cefa6744037d69711f147973dbe4fb6db43561351"
     },
     {
       "alpha_bounds": [
-        140,
-        88,
-        232,
-        339
+        121,
+        60,
+        270,
+        396
       ],
       "height": 512,
       "id": "prop_barrel_apples",
       "image": "assets/ui/eternal_items/prop_barrel_apples.png",
       "model": "assets/props/Exports/glTF/Barrel_Apples.gltf",
       "width": 512,
-      "sha256": "35fb67ea8e51c7889b4077124c2d011144285b9af33beffcca05b03cc779140c"
+      "sha256": "966ea32a0b23918f10f760d7ff301304a0ea6981cd8039a2dcbbb5c87153319c"
     },
     {
       "alpha_bounds": [
-        46,
-        142,
-        420,
-        232
+        23,
+        130,
+        466,
+        257
       ],
       "height": 512,
       "id": "prop_book_5",
       "image": "assets/ui/eternal_items/prop_book_5.png",
       "model": "assets/props/Exports/glTF/Book_5.gltf",
       "width": 512,
-      "sha256": "f1e890fb587af7c76af2d4a97aac7cab046e7621bf58b8c63b78ba5d24a29cbb"
+      "sha256": "9521b6a3f00178cd42e7cb92cd728f3ed095ed9927ebb2d53fdc2da5b04eabe5"
     },
     {
       "alpha_bounds": [
-        46,
-        147,
-        421,
-        224
+        24,
+        136,
+        465,
+        247
       ],
       "height": 512,
       "id": "prop_book_7",
       "image": "assets/ui/eternal_items/prop_book_7.png",
       "model": "assets/props/Exports/glTF/Book_7.gltf",
       "width": 512,
-      "sha256": "6bdb13a0d582fd9f1355a1f7031544630cbf39e173398d83c51f0f030b609e4c"
+      "sha256": "583b5969d14f58776ec86f516abee7f243a2080cf993b760fd97e4c28ea23e10"
     },
     {
       "alpha_bounds": [
-        151,
-        47,
-        218,
-        414
+        139,
+        24,
+        243,
+        460
       ],
       "height": 512,
       "id": "prop_book_simplified_single",
       "image": "assets/ui/eternal_items/prop_book_simplified_single.png",
       "model": "assets/props/Exports/glTF/Book_Simplified_Single.gltf",
       "width": 512,
-      "sha256": "f566b78d40684147f0b19df45c5375da7c4aab95bf1adbc92e70d86a848631e7"
+      "sha256": "70ec9fa4d39396c3579d6baea785ec6576b620f2beb129f401dbb42a22f60668"
     },
     {
       "alpha_bounds": [
-        193,
-        57,
-        126,
-        399
+        115,
+        65,
+        298,
+        387
       ],
       "height": 512,
       "id": "prop_bottle_1",
       "image": "assets/ui/eternal_items/prop_bottle_1.png",
       "model": "assets/props/Exports/glTF/Bottle_1.gltf",
       "width": 512,
-      "sha256": "4e75153de73b39ff3a6726955dc12cd70931ece364cc1ce4fe236158f9a22053"
+      "sha256": "f15b9d3024c5c391fe59b0b9fa8cf4ec1c22b46289e4ebfb755ca87978f58eca"
     },
     {
       "alpha_bounds": [
-        113,
-        108,
-        272,
-        276
+        85,
+        79,
+        326,
+        331
       ],
       "height": 512,
       "id": "prop_bucket_metal",
       "image": "assets/ui/eternal_items/prop_bucket_metal.png",
       "model": "assets/props/Exports/glTF/Bucket_Metal.gltf",
       "width": 512,
-      "sha256": "da7e08cdc95909ff999e67b9a423d40ef416ce55db149a4bb3e17cd918c7ec69"
+      "sha256": "b08f35e0a7d2029ba5072cd74c123246f511b253b6a8657f27bbca0091e6ef84"
     },
     {
       "alpha_bounds": [
-        126,
-        126,
-        254,
-        262
+        103,
+        104,
+        299,
+        307
       ],
       "height": 512,
       "id": "prop_bucket_wooden_1",
       "image": "assets/ui/eternal_items/prop_bucket_wooden_1.png",
       "model": "assets/props/Exports/glTF/Bucket_Wooden_1.gltf",
       "width": 512,
-      "sha256": "c440ba15427a28acd6a68c7c0ccb477b0754300f8776524e560e3c995f44224e"
+      "sha256": "7066f84d20dac98009c6fb0bd5d621c18d9f71eec69cebddc91ed156e5c87010"
     },
     {
       "alpha_bounds": [
-        191,
-        63,
-        125,
-        382
+        96,
+        49,
+        289,
+        368
       ],
       "height": 512,
       "id": "prop_carrot",
       "image": "assets/ui/eternal_items/prop_carrot.png",
       "model": "assets/props/Exports/glTF/Carrot.gltf",
       "width": 512,
-      "sha256": "f70b2fcedac26f1d55345be8f17458389e89dbcbf3e1452e9301f31e752ad3a5"
+      "sha256": "7be61e7e675c237f67ee81fa9d233cef2307d1acc3ab6d8da47947a8922960d4"
     },
     {
       "alpha_bounds": [
-        170,
-        51,
-        172,
-        405
+        71,
+        43,
+        358,
+        417
       ],
       "height": 512,
       "id": "prop_chalice",
       "image": "assets/ui/eternal_items/prop_chalice.png",
       "model": "assets/props/Exports/glTF/Chalice.gltf",
       "width": 512,
-      "sha256": "122a59bde25ffaeaac335d33165943130b910e4f48218122765e26a502449fb6"
+      "sha256": "c385246a15ddc7fe9829852f68232faf4396687c620864d62ab78e783aee9b28"
     },
     {
       "alpha_bounds": [
-        64,
-        126,
-        384,
-        285
+        32,
+        104,
+        448,
+        333
       ],
       "height": 512,
       "id": "prop_chest_wood",
       "image": "assets/ui/eternal_items/prop_chest_wood.png",
       "model": "assets/props/Exports/glTF/Chest_Wood.gltf",
       "width": 512,
-      "sha256": "181983193143e70bd6a7b2595294636f2fc918167280968d9dd0a5491df23ab8"
+      "sha256": "d771c40af948f77a625310dd0d263b84fd7b340efda32e85c5bd3df216c3a879"
     },
     {
       "alpha_bounds": [
-        122,
-        102,
-        268,
-        308
+        91,
+        67,
+        330,
+        378
       ],
       "height": 512,
       "id": "prop_coin",
       "image": "assets/ui/eternal_items/prop_coin.png",
       "model": "assets/props/Exports/glTF/Coin.gltf",
       "width": 512,
-      "sha256": "b57d72740dd6234af5826f46ce8f1535d62b04da9001e2591bde9db37e96fffb"
+      "sha256": "fc5359ca72103b1412d721c3f53166208fe06c1081ed50d7e5a37f0c4336f8e2"
     },
     {
       "alpha_bounds": [
-        114,
-        188,
-        278,
-        169
+        101,
+        182,
+        303,
+        184
       ],
       "height": 512,
       "id": "prop_coin_pile",
       "image": "assets/ui/eternal_items/prop_coin_pile.png",
       "model": "assets/props/Exports/glTF/Coin_Pile.gltf",
       "width": 512,
-      "sha256": "a28ba315ba829f79668ff19a00fca95eae10ade78142b43264d0dc1dc28eaf61"
+      "sha256": "cb1a3ba78d6db7996f0fae1fe9fe400b14dee4d452ffe311137548271c933760"
     },
     {
       "alpha_bounds": [
-        91,
-        79,
-        332,
-        355
+        54,
+        39,
+        406,
+        434
       ],
       "height": 512,
       "id": "prop_crate_wooden",
       "image": "assets/ui/eternal_items/prop_crate_wooden.png",
       "model": "assets/props/Exports/glTF/Crate_Wooden.gltf",
       "width": 512,
-      "sha256": "9d9426ce27b1e808f2240b21bdd3157e2b66bed9d85679a609d159db7ba7b1f0"
+      "sha256": "e4c9e8f8595fb930ed3ca6e92c0127e96ff6e4b10a9b1acda4addfb360faf349"
     },
     {
       "alpha_bounds": [
-        93,
-        184,
-        314,
-        144
+        63,
+        171,
+        372,
+        171
       ],
       "height": 512,
       "id": "prop_key_gold",
       "image": "assets/ui/eternal_items/prop_key_gold.png",
       "model": "assets/props/Exports/glTF/Key_Gold.gltf",
       "width": 512,
-      "sha256": "a90cee56a86d4cd046cce8b1a0b05f4d14ee4412f299c9c1d2551f1bacbd6a04"
+      "sha256": "3df84dc73ef607c529a435ba9d787224d7b55ea6711c8a21976394b75c5c4d28"
     },
     {
       "alpha_bounds": [
-        131,
-        181,
-        286,
-        143
+        104,
+        166,
+        347,
+        173
       ],
       "height": 512,
       "id": "prop_key_metal",
       "image": "assets/ui/eternal_items/prop_key_metal.png",
       "model": "assets/props/Exports/glTF/Key_Metal.gltf",
       "width": 512,
-      "sha256": "14dd6039159c8d8ef4fbcaa4f16254f12c39515939f18d0882c6138be142e801"
+      "sha256": "cc5edd2220b59a4941516c3541d07c711bf4d854f90c824441cacc07ef1dce29"
     },
     {
       "alpha_bounds": [
-        120,
-        95,
-        260,
-        318
+        88,
+        57,
+        321,
+        393
       ],
       "height": 512,
       "id": "prop_mug",
       "image": "assets/ui/eternal_items/prop_mug.png",
       "model": "assets/props/Exports/glTF/Mug.gltf",
       "width": 512,
-      "sha256": "a20286158870492fe8c3295518bf6c1f0346feedbbfa4b69ba1049c7e015e561"
+      "sha256": "4a1cd83a293dc77f192f0101c95460bfb8df216a2b5a6c8a21d770f4159e480a"
     },
     {
       "alpha_bounds": [
-        146,
-        79,
-        215,
-        352
+        131,
+        54,
+        244,
+        401
       ],
       "height": 512,
       "id": "prop_pickaxe_bronze",
       "image": "assets/ui/eternal_items/prop_pickaxe_bronze.png",
       "model": "assets/props/Exports/glTF/Pickaxe_Bronze.gltf",
       "width": 512,
-      "sha256": "744905d8ec29a004243a8711f223afff7d76c0a187478e1738af7e48e6c74b65"
+      "sha256": "b2a7ffdd0cbfdcd0050b9b67ad2a545af3f3fc34d2470771c560fe8032152385"
     },
     {
       "alpha_bounds": [
-        138,
-        104,
-        236,
-        305
+        117,
+        77,
+        278,
+        360
       ],
       "height": 512,
       "id": "prop_potion_1",
       "image": "assets/ui/eternal_items/prop_potion_1.png",
       "model": "assets/props/Exports/glTF/Potion_1.gltf",
       "width": 512,
-      "sha256": "f41ac7287351b2d286ffdb2fb06e1c98a7ccb4451596770dc02ccdb5dcd9413b"
+      "sha256": "12bd37d1d26d6d6b34d6e0bc80f7efadf9e7649b69fdec07dc7dc80700b7da3a"
     },
     {
       "alpha_bounds": [
-        167,
-        76,
-        178,
-        364
+        129,
+        86,
+        281,
+        350
       ],
       "height": 512,
       "id": "prop_potion_2",
       "image": "assets/ui/eternal_items/prop_potion_2.png",
       "model": "assets/props/Exports/glTF/Potion_2.gltf",
       "width": 512,
-      "sha256": "d0065fb08154b0f7c85153a9a03a33205d33e51de9ede9c7e8db549549f5716e"
+      "sha256": "2c877b1c867fc9de2bb8907280c468b804372a966f2476d031e5ffc8981f6e07"
     },
     {
       "alpha_bounds": [
-        143,
-        102,
-        226,
-        312
+        126,
+        79,
+        260,
+        359
       ],
       "height": 512,
       "id": "prop_potion_4",
       "image": "assets/ui/eternal_items/prop_potion_4.png",
       "model": "assets/props/Exports/glTF/Potion_4.gltf",
       "width": 512,
-      "sha256": "4cb4e9e67bb54c73b23f77af5d950f17d4f32ff9f1bc1e0eaf4bfe3a1bdbdbf1"
+      "sha256": "29b48e0786dd9827098f0a29b6cf7efba1f5b39bb1a486b8047734a5e188d5d2"
     },
     {
       "alpha_bounds": [
-        110,
-        106,
-        314,
-        292
+        74,
+        69,
+        391,
+        364
       ],
       "height": 512,
       "id": "prop_pouch_large",
       "image": "assets/ui/eternal_items/prop_pouch_large.png",
       "model": "assets/props/Exports/glTF/Pouch_Large.gltf",
       "width": 512,
-      "sha256": "732c5386e942137a236307418007be48767873e6fd79ff3751ac3f94b6f994b3"
+      "sha256": "07a3d63fb38db04ac486f2e787647efb4344fe584b37c5fb30a74576b9540a60"
     },
     {
       "alpha_bounds": [
-        85,
-        203,
-        346,
-        130
+        73,
+        199,
+        371,
+        139
       ],
       "height": 512,
       "id": "prop_rope_1",
       "image": "assets/ui/eternal_items/prop_rope_1.png",
       "model": "assets/props/Exports/glTF/Rope_1.gltf",
       "width": 512,
-      "sha256": "259535ad6fb4882e8c47e01ea6cec47b9de83311587eb2c9d510b0143693cd09"
+      "sha256": "64e4564cd3561359129d8423fe32e77c82a1b089691c1500ade848f5e01ac67b"
     },
     {
       "alpha_bounds": [
-        56,
-        160,
-        379,
-        184
+        24,
+        145,
+        440,
+        213
       ],
       "height": 512,
       "id": "prop_scroll_1",
       "image": "assets/ui/eternal_items/prop_scroll_1.png",
       "model": "assets/props/Exports/glTF/Scroll_1.gltf",
       "width": 512,
-      "sha256": "0ba0eb48f33b61fc7814daf9aab6f2282b9c83c04fa2b39680a0b236951e7395"
+      "sha256": "47d22a6726861bd22138da79f5114fcf2dece366f03669fff3f63e7dc6fa9f71"
     },
     {
       "alpha_bounds": [
-        76,
-        160,
-        363,
-        186
+        47,
+        145,
+        421,
+        215
       ],
       "height": 512,
       "id": "prop_scroll_2",
       "image": "assets/ui/eternal_items/prop_scroll_2.png",
       "model": "assets/props/Exports/glTF/Scroll_2.gltf",
       "width": 512,
-      "sha256": "eda179efa8e1ee26da8a7e3441e68da4f5dd80392985d406cbc2c53c5f398e86"
+      "sha256": "d07309ac3458f6a0796d9667bbdffc49dea07c4d0cda14461a078d3033da16c8"
     },
     {
       "alpha_bounds": [
-        149,
-        97,
-        251,
-        299
+        126,
+        63,
+        305,
+        363
       ],
       "height": 512,
       "id": "prop_shield_wooden",
       "image": "assets/ui/eternal_items/prop_shield_wooden.png",
       "model": "assets/props/Exports/glTF/Shield_Wooden.gltf",
       "width": 512,
-      "sha256": "22ece3105cf2ad83683ec9dce5c2bffa391b2c441863b16914df71676fc3f390"
+      "sha256": "3606e4f7c46ba67c7b4275f3c9c327b4f0760346a0fa4eea75a65be9d840f6d9"
     },
     {
       "alpha_bounds": [
-        213,
-        55,
-        86,
-        403
+        116,
+        49,
+        288,
+        420
       ],
       "height": 512,
       "id": "prop_sword_bronze",
       "image": "assets/ui/eternal_items/prop_sword_bronze.png",
       "model": "assets/props/Exports/glTF/Sword_Bronze.gltf",
       "width": 512,
-      "sha256": "1c107480a3d143ae26c523f61061199e695edd080753e79c53d6e76e442d4146"
+      "sha256": "9ea7458b0ba13eaa884f392a3c3c744ecb468d5cc137a7b001e633066b9b2aa3"
     },
     {
       "alpha_bounds": [
-        171,
-        79,
-        180,
-        351
+        87,
+        95,
+        324,
+        320
       ],
       "height": 512,
       "id": "prop_torch_metal",
       "image": "assets/ui/eternal_items/prop_torch_metal.png",
       "model": "assets/props/Exports/glTF/Torch_Metal.gltf",
       "width": 512,
-      "sha256": "404ee7d2ec49e7b8555e18fd491f603ea2b67d98b4c09eb02d8582ef1d1feea8"
+      "sha256": "284ae855a3df441f6a324a25ba96a4c1026445b1f8023f82a8fddf793d6a623e"
     },
     {
       "alpha_bounds": [
-        109,
-        112,
-        313,
-        323
+        77,
+        82,
+        380,
+        391
       ],
       "height": 512,
       "id": "prop_whetstone",
       "image": "assets/ui/eternal_items/prop_whetstone.png",
       "model": "assets/props/Exports/glTF/Whetstone.gltf",
       "width": 512,
-      "sha256": "34c5083f11cf7571e662357a0ffa87b41d658c6e4e8fb3ff310a27bef738ab87"
+      "sha256": "0d658952a8167306c2e20dfb40fc6fe9016d60b7f713695ecdcc42c736b8d64e"
     }
   ],
   "resolution": 512

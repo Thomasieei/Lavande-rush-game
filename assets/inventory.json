@@ -5366,283 +5366,383 @@
   },
   {
     "path": "assets/ui/eternal_items/prop_anvil.png",
-    "bytes": 65096,
-    "sha256": "13ba0420e88fad0de646bcc8c84e999091b51cc8397966c2520222a15e4719db"
+    "bytes": 90238,
+    "sha256": "adcac2000285d62979e439e9502f3d89260d5aef8071ee227d61612cceca199b"
   },
   {
     "path": "assets/ui/eternal_items/prop_axe_bronze.png",
-    "bytes": 28518,
-    "sha256": "94e1e75079a72a4a899be62c90ca41da3ae5dddd6858a6e507aee04dd9eea44a"
+    "bytes": 47858,
+    "sha256": "ad89f7bce9d6713ebe90be93745f7021cabe86ed47f8daca5cc6c7165b08ae5c"
   },
   {
     "path": "assets/ui/eternal_items/prop_bag.png",
-    "bytes": 88466,
-    "sha256": "571d95904313dbe744eb4115ba88908c213692f1e5a9b217a2e5d604fcf14eee"
+    "bytes": 111437,
+    "sha256": "8a8ed50afd042aac60de7669a6185014556e2f93b6a1a06a989ac314cdfaf9e1"
   },
   {
     "path": "assets/ui/eternal_items/prop_barrel.png",
-    "bytes": 127225,
-    "sha256": "0784bda348ff94e795a58a01183ff7bdf10174972d4e07001d41a033b9b7681d"
+    "bytes": 168315,
+    "sha256": "fad3d99d30171098a617c88cefa6744037d69711f147973dbe4fb6db43561351"
   },
   {
     "path": "assets/ui/eternal_items/prop_barrel_apples.png",
-    "bytes": 130430,
-    "sha256": "35fb67ea8e51c7889b4077124c2d011144285b9af33beffcca05b03cc779140c"
+    "bytes": 173014,
+    "sha256": "966ea32a0b23918f10f760d7ff301304a0ea6981cd8039a2dcbbb5c87153319c"
   },
   {
     "path": "assets/ui/eternal_items/prop_book_5.png",
-    "bytes": 109401,
-    "sha256": "f1e890fb587af7c76af2d4a97aac7cab046e7621bf58b8c63b78ba5d24a29cbb"
+    "bytes": 131933,
+    "sha256": "9521b6a3f00178cd42e7cb92cd728f3ed095ed9927ebb2d53fdc2da5b04eabe5"
   },
   {
     "path": "assets/ui/eternal_items/prop_book_7.png",
-    "bytes": 97136,
-    "sha256": "6bdb13a0d582fd9f1355a1f7031544630cbf39e173398d83c51f0f030b609e4c"
+    "bytes": 117400,
+    "sha256": "583b5969d14f58776ec86f516abee7f243a2080cf993b760fd97e4c28ea23e10"
   },
   {
     "path": "assets/ui/eternal_items/prop_book_simplified_single.png",
-    "bytes": 108625,
-    "sha256": "f566b78d40684147f0b19df45c5375da7c4aab95bf1adbc92e70d86a848631e7"
+    "bytes": 133055,
+    "sha256": "70ec9fa4d39396c3579d6baea785ec6576b620f2beb129f401dbb42a22f60668"
   },
   {
     "path": "assets/ui/eternal_items/prop_bottle_1.png",
-    "bytes": 35213,
-    "sha256": "4e75153de73b39ff3a6726955dc12cd70931ece364cc1ce4fe236158f9a22053"
+    "bytes": 49258,
+    "sha256": "f15b9d3024c5c391fe59b0b9fa8cf4ec1c22b46289e4ebfb755ca87978f58eca"
   },
   {
     "path": "assets/ui/eternal_items/prop_bucket_metal.png",
-    "bytes": 90032,
-    "sha256": "da7e08cdc95909ff999e67b9a423d40ef416ce55db149a4bb3e17cd918c7ec69"
+    "bytes": 123633,
+    "sha256": "b08f35e0a7d2029ba5072cd74c123246f511b253b6a8657f27bbca0091e6ef84"
   },
   {
     "path": "assets/ui/eternal_items/prop_bucket_wooden_1.png",
-    "bytes": 117518,
-    "sha256": "c440ba15427a28acd6a68c7c0ccb477b0754300f8776524e560e3c995f44224e"
+    "bytes": 157703,
+    "sha256": "7066f84d20dac98009c6fb0bd5d621c18d9f71eec69cebddc91ed156e5c87010"
   },
   {
     "path": "assets/ui/eternal_items/prop_carrot.png",
-    "bytes": 37812,
-    "sha256": "f70b2fcedac26f1d55345be8f17458389e89dbcbf3e1452e9301f31e752ad3a5"
+    "bytes": 44546,
+    "sha256": "7be61e7e675c237f67ee81fa9d233cef2307d1acc3ab6d8da47947a8922960d4"
   },
   {
     "path": "assets/ui/eternal_items/prop_chalice.png",
-    "bytes": 48910,
-    "sha256": "122a59bde25ffaeaac335d33165943130b910e4f48218122765e26a502449fb6"
+    "bytes": 65588,
+    "sha256": "c385246a15ddc7fe9829852f68232faf4396687c620864d62ab78e783aee9b28"
   },
   {
     "path": "assets/ui/eternal_items/prop_chest_wood.png",
-    "bytes": 157518,
-    "sha256": "181983193143e70bd6a7b2595294636f2fc918167280968d9dd0a5491df23ab8"
+    "bytes": 209812,
+    "sha256": "d771c40af948f77a625310dd0d263b84fd7b340efda32e85c5bd3df216c3a879"
   },
   {
     "path": "assets/ui/eternal_items/prop_coin.png",
-    "bytes": 50777,
-    "sha256": "b57d72740dd6234af5826f46ce8f1535d62b04da9001e2591bde9db37e96fffb"
+    "bytes": 74271,
+    "sha256": "fc5359ca72103b1412d721c3f53166208fe06c1081ed50d7e5a37f0c4336f8e2"
   },
   {
     "path": "assets/ui/eternal_items/prop_coin_pile.png",
-    "bytes": 43800,
-    "sha256": "a28ba315ba829f79668ff19a00fca95eae10ade78142b43264d0dc1dc28eaf61"
+    "bytes": 51658,
+    "sha256": "cb1a3ba78d6db7996f0fae1fe9fe400b14dee4d452ffe311137548271c933760"
   },
   {
     "path": "assets/ui/eternal_items/prop_crate_wooden.png",
-    "bytes": 180928,
-    "sha256": "9d9426ce27b1e808f2240b21bdd3157e2b66bed9d85679a609d159db7ba7b1f0"
+    "bytes": 260384,
+    "sha256": "e4c9e8f8595fb930ed3ca6e92c0127e96ff6e4b10a9b1acda4addfb360faf349"
   },
   {
     "path": "assets/ui/eternal_items/prop_key_gold.png",
-    "bytes": 36036,
-    "sha256": "a90cee56a86d4cd046cce8b1a0b05f4d14ee4412f299c9c1d2551f1bacbd6a04"
+    "bytes": 47776,
+    "sha256": "3df84dc73ef607c529a435ba9d787224d7b55ea6711c8a21976394b75c5c4d28"
   },
   {
     "path": "assets/ui/eternal_items/prop_key_metal.png",
-    "bytes": 39875,
-    "sha256": "14dd6039159c8d8ef4fbcaa4f16254f12c39515939f18d0882c6138be142e801"
+    "bytes": 54530,
+    "sha256": "cc5edd2220b59a4941516c3541d07c711bf4d854f90c824441cacc07ef1dce29"
   },
   {
     "path": "assets/ui/eternal_items/prop_mug.png",
-    "bytes": 118990,
-    "sha256": "a20286158870492fe8c3295518bf6c1f0346feedbbfa4b69ba1049c7e015e561"
+    "bytes": 171848,
+    "sha256": "4a1cd83a293dc77f192f0101c95460bfb8df216a2b5a6c8a21d770f4159e480a"
   },
   {
     "path": "assets/ui/eternal_items/prop_pickaxe_bronze.png",
-    "bytes": 28027,
-    "sha256": "744905d8ec29a004243a8711f223afff7d76c0a187478e1738af7e48e6c74b65"
+    "bytes": 34887,
+    "sha256": "b2a7ffdd0cbfdcd0050b9b67ad2a545af3f3fc34d2470771c560fe8032152385"
   },
   {
     "path": "assets/ui/eternal_items/prop_potion_1.png",
-    "bytes": 61863,
-    "sha256": "f41ac7287351b2d286ffdb2fb06e1c98a7ccb4451596770dc02ccdb5dcd9413b"
+    "bytes": 81181,
+    "sha256": "12bd37d1d26d6d6b34d6e0bc80f7efadf9e7649b69fdec07dc7dc80700b7da3a"
   },
   {
     "path": "assets/ui/eternal_items/prop_potion_2.png",
-    "bytes": 48208,
-    "sha256": "d0065fb08154b0f7c85153a9a03a33205d33e51de9ede9c7e8db549549f5716e"
+    "bytes": 59930,
+    "sha256": "2c877b1c867fc9de2bb8907280c468b804372a966f2476d031e5ffc8981f6e07"
   },
   {
     "path": "assets/ui/eternal_items/prop_potion_4.png",
-    "bytes": 42217,
-    "sha256": "4cb4e9e67bb54c73b23f77af5d950f17d4f32ff9f1bc1e0eaf4bfe3a1bdbdbf1"
+    "bytes": 53715,
+    "sha256": "29b48e0786dd9827098f0a29b6cf7efba1f5b39bb1a486b8047734a5e188d5d2"
   },
   {
     "path": "assets/ui/eternal_items/prop_pouch_large.png",
-    "bytes": 117667,
-    "sha256": "732c5386e942137a236307418007be48767873e6fd79ff3751ac3f94b6f994b3"
+    "bytes": 171746,
+    "sha256": "07a3d63fb38db04ac486f2e787647efb4344fe584b37c5fb30a74576b9540a60"
   },
   {
     "path": "assets/ui/eternal_items/prop_rope_1.png",
-    "bytes": 58036,
-    "sha256": "259535ad6fb4882e8c47e01ea6cec47b9de83311587eb2c9d510b0143693cd09"
+    "bytes": 66618,
+    "sha256": "64e4564cd3561359129d8423fe32e77c82a1b089691c1500ade848f5e01ac67b"
   },
   {
     "path": "assets/ui/eternal_items/prop_scroll_1.png",
-    "bytes": 57936,
-    "sha256": "0ba0eb48f33b61fc7814daf9aab6f2282b9c83c04fa2b39680a0b236951e7395"
+    "bytes": 75785,
+    "sha256": "47d22a6726861bd22138da79f5114fcf2dece366f03669fff3f63e7dc6fa9f71"
   },
   {
     "path": "assets/ui/eternal_items/prop_scroll_2.png",
-    "bytes": 60903,
-    "sha256": "eda179efa8e1ee26da8a7e3441e68da4f5dd80392985d406cbc2c53c5f398e86"
+    "bytes": 78871,
+    "sha256": "d07309ac3458f6a0796d9667bbdffc49dea07c4d0cda14461a078d3033da16c8"
   },
   {
     "path": "assets/ui/eternal_items/prop_shield_wooden.png",
-    "bytes": 96356,
-    "sha256": "22ece3105cf2ad83683ec9dce5c2bffa391b2c441863b16914df71676fc3f390"
+    "bytes": 136361,
+    "sha256": "3606e4f7c46ba67c7b4275f3c9c327b4f0760346a0fa4eea75a65be9d840f6d9"
   },
   {
     "path": "assets/ui/eternal_items/prop_sword_bronze.png",
-    "bytes": 18147,
-    "sha256": "1c107480a3d143ae26c523f61061199e695edd080753e79c53d6e76e442d4146"
+    "bytes": 29862,
+    "sha256": "9ea7458b0ba13eaa884f392a3c3c744ecb468d5cc137a7b001e633066b9b2aa3"
   },
   {
     "path": "assets/ui/eternal_items/prop_torch_metal.png",
-    "bytes": 66181,
-    "sha256": "404ee7d2ec49e7b8555e18fd491f603ea2b67d98b4c09eb02d8582ef1d1feea8"
+    "bytes": 82728,
+    "sha256": "284ae855a3df441f6a324a25ba96a4c1026445b1f8023f82a8fddf793d6a623e"
   },
   {
     "path": "assets/ui/eternal_items/prop_whetstone.png",
-    "bytes": 117329,
-    "sha256": "34c5083f11cf7571e662357a0ffa87b41d658c6e4e8fb3ff310a27bef738ab87"
+    "bytes": 162984,
+    "sha256": "0d658952a8167306c2e20dfb40fc6fe9016d60b7f713695ecdcc42c736b8d64e"
   },
   {
     "path": "assets/ui/eternal_items/weapon_arrow.png",
-    "bytes": 4853,
-    "sha256": "8db12ecbc457b4b56103c7b08b710c1558c21b87e564d8f3f6d6dc6aef33ac1b"
+    "bytes": 6592,
+    "sha256": "83474a619503b05d079bf30d5aa74480ea5f5c8d95de40bd66549cdfed70a068"
   },
   {
     "path": "assets/ui/eternal_items/weapon_axe.png",
-    "bytes": 11770,
-    "sha256": "a25935f740e249c7b4d8aeb1609eb82a20ba4eae48cf5e72fc04bdad3e070d81"
+    "bytes": 20116,
+    "sha256": "9883ba7c5663809a2c7d36cde48a37a1e5fb449f0c2ca60448287fe654af550e"
   },
   {
     "path": "assets/ui/eternal_items/weapon_axe_double.png",
-    "bytes": 15231,
-    "sha256": "713e9b6437ffb0b2394bfea5a99917b4eb58f9eeec59328a64b12b3ad3017e69"
+    "bytes": 24394,
+    "sha256": "4ffb0913f5cbfe9e85df316dba0f272bf1437f35e102a9aed6142dda52ade141"
   },
   {
     "path": "assets/ui/eternal_items/weapon_axe_small.png",
-    "bytes": 14208,
-    "sha256": "9a1420e1f7d3c416295cc24d8c8cfcda86a2d057171b9a757bc70fa32244b95a"
+    "bytes": 23807,
+    "sha256": "ba52ed1ed9a07b6476648784d059a53a1cea14cc9b343ecbc39f31951477e69f"
   },
   {
     "path": "assets/ui/eternal_items/weapon_bow_evil.png",
-    "bytes": 13726,
-    "sha256": "eec7ac4b7b6d72cedc2cc1be64a7c5682d1c8d3fba3a6e0cf94bc0e09b19dd4c"
+    "bytes": 21240,
+    "sha256": "21c020bc56f49b5298b27c41a1e586a78ccb1caedda7f389d3bc128fbc5bf409"
   },
   {
     "path": "assets/ui/eternal_items/weapon_bow_golden.png",
-    "bytes": 14868,
-    "sha256": "4eca4202584b2bdca138ff90d6248c71b58a87754bed49df8c4bf85894f8feaa"
+    "bytes": 24183,
+    "sha256": "23fb4ace6350cb0a6b29888acedbed7ec3d000a82b69a3624f6bd5fedfe923a7"
   },
   {
     "path": "assets/ui/eternal_items/weapon_bow_wooden.png",
-    "bytes": 12513,
-    "sha256": "ef24d6151a21450010212cc7b9efab84e85364377b4e23ae0c5f37018805d877"
+    "bytes": 21461,
+    "sha256": "6b43cfd6cc8e7366290336a946e668f34fe0f4f269c7bfa228991e571526b52d"
   },
   {
     "path": "assets/ui/eternal_items/weapon_bow_wooden2.png",
-    "bytes": 11201,
-    "sha256": "075fc1b4e8845f3e83301fe7c97c350b2eb8330cb53d64534a43c473917a3248"
+    "bytes": 20603,
+    "sha256": "a77addc721e88d5d190f89cac83eef63a4c1762e7b6f97b95807e6217fef34c2"
   },
   {
     "path": "assets/ui/eternal_items/weapon_claymore.png",
-    "bytes": 9583,
-    "sha256": "78dd19ebdf00c054bde66213a65723890ecd70ce39f22c05fe07ad8f791f381f"
+    "bytes": 17107,
+    "sha256": "013053b57544370e81a8c81413b7205ab5d3f5de12ab65070f4191412d2266b2"
   },
   {
     "path": "assets/ui/eternal_items/weapon_dagger.png",
-    "bytes": 11611,
-    "sha256": "b500d6fc697d437b1c9a3d42ec89f0e3eb23b4fdf5afa82236d1d2a0b70528e7"
+    "bytes": 17740,
+    "sha256": "10af710a92d877ad63b52bf60a20e36a3f14f040ce69d9c444026b09414a447b"
   },
   {
     "path": "assets/ui/eternal_items/weapon_dagger_2.png",
-    "bytes": 11952,
-    "sha256": "6e64dcd0120f93446a07b77e3761644da02c439e21bdef78b10861e00239b8c9"
+    "bytes": 18178,
+    "sha256": "4cd80f07a530794be34c1a3a59e2764c01bd4b53b0040d8fd9fb827b2311e6e6"
   },
   {
     "path": "assets/ui/eternal_items/weapon_hammer_double.png",
-    "bytes": 17760,
-    "sha256": "c8971dd99c738176190a73f896039bd726ff53ed6c70eecbda0d8d0782113d7e"
+    "bytes": 28411,
+    "sha256": "63c6f6509abda954a3f666e1d35e4f1fdd3f1497023e2a75120d3f9311bfe5da"
   },
   {
     "path": "assets/ui/eternal_items/weapon_hammer_small.png",
-    "bytes": 16926,
-    "sha256": "9b5677fe1ad1f4a277113b80fbe13977ef06b2964ebc7ed9c2a5ad8658bdbd60"
+    "bytes": 27129,
+    "sha256": "bd73933ec16d2551a817eef83657bb8029bf3395a84c80f9e823a195b6cf2a25"
   },
   {
     "path": "assets/ui/eternal_items/weapon_scythe.png",
-    "bytes": 15636,
-    "sha256": "11e92fbae91da6de93f9eae892d67634d86fc88674e7d2fabc0502c38749cdd9"
+    "bytes": 18876,
+    "sha256": "f70bdfebf21e0fb6da65bd24e82bd9c7741b4b2c7dce0bcec484a76d477583f6"
   },
   {
     "path": "assets/ui/eternal_items/weapon_shield_celtic_golden.png",
-    "bytes": 28624,
-    "sha256": "7591fbb9246982cf0204e5275c945523aac9beef1cc4e087e04d1e91a032d3c3"
+    "bytes": 30848,
+    "sha256": "4afad7061c434b40c05f8d466de001e0559723ed7d8aef9ff53429634c72281b"
   },
   {
     "path": "assets/ui/eternal_items/weapon_shield_heater.png",
-    "bytes": 22478,
-    "sha256": "17604f5065bca08d19cce4647a93f975c8f5aa3aac4ba30368dc5f4c4c464ef6"
+    "bytes": 24509,
+    "sha256": "b9719596976e3465cfed15455948dd7f1ba9820a11323b2407273febbb1cd06b"
   },
   {
     "path": "assets/ui/eternal_items/weapon_shield_heater_2.png",
-    "bytes": 20629,
-    "sha256": "3ffa6f15195e2448b00c54cb4d23c22126a2838ea84e04436a05ebae8513b732"
+    "bytes": 23547,
+    "sha256": "d08fba6e7e078e5b78ea0d7ffc0b26e4274c2ddf5b3e207a4e6fc657c902f1c1"
   },
   {
     "path": "assets/ui/eternal_items/weapon_shield_round.png",
-    "bytes": 21665,
-    "sha256": "457895f2b205181763cd397b94ddc44bee4d3390ecdad9c8c1db3db36a4b6193"
+    "bytes": 25690,
+    "sha256": "33b129f09fdd1b65cad292c45fe1217a04f4fdbc03788997e4725e0ec45114f5"
   },
   {
     "path": "assets/ui/eternal_items/weapon_shield_round_2.png",
-    "bytes": 22068,
-    "sha256": "e79fa2f0508e692ab5810958271db4ed2c84e6732fce84f18bffdef50dca0cee"
+    "bytes": 26411,
+    "sha256": "36463a06cea587488d9736cb6623266689df9d5d219db260b6be24ca9a2c55b8"
   },
   {
     "path": "assets/ui/eternal_items/weapon_spear.png",
-    "bytes": 8893,
-    "sha256": "9a5a674a6eb66bf8339724ee89ca0904fed263b236ce2f3855d175b93cbdfa05"
+    "bytes": 16538,
+    "sha256": "32da8d85d7254dfa417fda98cf82db931e5863db0d3829ee49997f858b5b5c71"
   },
   {
     "path": "assets/ui/eternal_items/weapon_sword.png",
-    "bytes": 10359,
-    "sha256": "10ba5b77bc52dc3a917bf25f04e2ff7a7ce873a35d81d52267cddc6e07b4bd3a"
+    "bytes": 17480,
+    "sha256": "7ee19b1f23948bf3c073fc4b66a3986d744ed0ba801ed645536d5f2fc0f7374f"
   },
   {
     "path": "assets/ui/eternal_items/weapon_sword_2.png",
-    "bytes": 10812,
-    "sha256": "9853d15dcb748132ab0b1038b14a6d12dadbdcd2a68837f21fa72c3c9c314472"
+    "bytes": 17185,
+    "sha256": "0184df042ab3aa20ecc5fb602e1c34873eea6ff267a88a8de853231c190d1f9e"
   },
   {
     "path": "assets/ui/eternal_items/weapon_sword_big.png",
-    "bytes": 8855,
-    "sha256": "e062365d9e3a24c6d66df07edbe13ca3473c5d8b32a543ae41eff8582c81b187"
+    "bytes": 16221,
+    "sha256": "843c7841c07b0a74420c25321dcf03a297c731ae676a5d5512db4a7b39afd071"
   },
   {
     "path": "assets/ui/eternal_items/weapon_sword_golden.png",
-    "bytes": 11053,
-    "sha256": "a155b0947c6f00318c79c6a32686b0849c7f531c033bb64972b61c4ba8aec927"
+    "bytes": 17964,
+    "sha256": "1d4a0d3f6d498271eb01e627664a67712aabbc68190faaff7ef81c7850c3479a"
+  },
+  {
+    "path": "assets/ui/inventory/.gdignore",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "assets/ui/skills_draft/bow.svg",
+    "bytes": 1964,
+    "sha256": "8570b6a87192accf09223262ac1a25e7ffe19fae724321dbd28364e9ede27cb5"
+  },
+  {
+    "path": "assets/ui/skills_draft/catalog.json",
+    "bytes": 4012,
+    "sha256": "0fc2e3bd077678fed993f019008fded66f11fc44d93da58304f4be6c9a801c15"
+  },
+  {
+    "path": "assets/ui/skills_draft/dodge.svg",
+    "bytes": 1914,
+    "sha256": "1c937ddf83337fdc045fbd2c07df0320407b49d65b8bb3c1dc7dad8d7458557a"
+  },
+  {
+    "path": "assets/ui/skills_draft/earth.svg",
+    "bytes": 1941,
+    "sha256": "5a547d28f46988d3784e2e40a0657914345df7d926f205844091ec48ab847b97"
+  },
+  {
+    "path": "assets/ui/skills_draft/fire.svg",
+    "bytes": 1931,
+    "sha256": "cfe8305ca9eab0dfe86900966debf0008b2853d83bf3dd2ce7650d864cdcf2d3"
+  },
+  {
+    "path": "assets/ui/skills_draft/heal.svg",
+    "bytes": 1920,
+    "sha256": "ed60fa23671da61e3166afac73011b5c4a80c93aa8df159adf2c92891d47011d"
+  },
+  {
+    "path": "assets/ui/skills_draft/holy.svg",
+    "bytes": 1998,
+    "sha256": "4c2c48e4d41baadd6fc273c24d3001020ebac41c1e3934ec891f68fbc74cf851"
+  },
+  {
+    "path": "assets/ui/skills_draft/ice.svg",
+    "bytes": 2205,
+    "sha256": "cb88c1e8628b75d176738ebcf72cd28cb83e85d7842495c552463e61526a7fe8"
+  },
+  {
+    "path": "assets/ui/skills_draft/lightning.svg",
+    "bytes": 1826,
+    "sha256": "6cd1d0995bdfde8faccfd59d09efa810a347e35c11e03132d4386335815f2084"
+  },
+  {
+    "path": "assets/ui/skills_draft/mana.svg",
+    "bytes": 1806,
+    "sha256": "9d98dfa87e780431a0f0901db54d4685dcb961b66e434ff1e0bf64aeb53758a8"
+  },
+  {
+    "path": "assets/ui/skills_draft/nature.svg",
+    "bytes": 2029,
+    "sha256": "8218741981b386f3e87b60b85c1723fe1c72fa5e070fa0c5d39941e0f1047ed3"
+  },
+  {
+    "path": "assets/ui/skills_draft/poison.svg",
+    "bytes": 2011,
+    "sha256": "9f0afa36fc83054b0d392fd5bf6e475b475636231862db629d51114c8ee164a0"
+  },
+  {
+    "path": "assets/ui/skills_draft/portal.svg",
+    "bytes": 2080,
+    "sha256": "a09fd6b4cce5b860e8a6ef85902b8be4b4f598888ba6577df50f8717fabe8c19"
+  },
+  {
+    "path": "assets/ui/skills_draft/shadow.svg",
+    "bytes": 1936,
+    "sha256": "e3aaf300e22d058ee8e97ecb8344c76f94ca2e703492068eb7d79833f7145172"
+  },
+  {
+    "path": "assets/ui/skills_draft/shield.svg",
+    "bytes": 1973,
+    "sha256": "d84838d2c7f728c0118408aa23b41514c80bf709f2ddbee3bd86cd87bef84631"
+  },
+  {
+    "path": "assets/ui/skills_draft/summon.svg",
+    "bytes": 1951,
+    "sha256": "fb1c06d9ab77844473b623718e3e1ff228a0c36f274d821774a1f21a8b43afde"
+  },
+  {
+    "path": "assets/ui/skills_draft/sword.svg",
+    "bytes": 2165,
+    "sha256": "2e38c85a52c23ddd4fd42b5294608a66422487e1cd92f80342b318fe3edc251f"
+  },
+  {
+    "path": "assets/ui/skills_draft/water.svg",
+    "bytes": 2001,
+    "sha256": "64dfab38d987b1397d865db5a4325a062cefde54a6d77ba51b4ad5b01b32dff0"
+  },
+  {
+    "path": "assets/ui/skills_draft/wind.svg",
+    "bytes": 2112,
+    "sha256": "382ac79e4a24ada8c1d136dafa53b3251e32c51b157c411e63a4b5e0d4ab0a47"
   },
   {
     "path": "assets/vfx/particles/License.txt",
