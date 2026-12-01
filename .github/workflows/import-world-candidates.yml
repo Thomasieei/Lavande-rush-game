@@ -1,0 +1,68 @@
+name: Import equipment and dungeon candidates
+on:
+  push:
+    paths:
+      - '.github/workflows/import-world-candidates.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch GLB conversions with documented CC0 provenance
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --sparse https://github.com/trebeljahr/quaternius-showcase.git /tmp/eternal-showcase
+          git -C /tmp/eternal-showcase sparse-checkout set public/glb/medieval_weapons_pack public/glb/modular_dungeon_1 public/glb/modular_dungeon_pack public/glb/rpg_items_pack public/glb/crops_pack public/glb/fish_pack
+          git clone --depth=1 --filter=blob:none --sparse https://github.com/Hakhyun-Kim/constellation-defense.git /tmp/eternal-monsters
+          git -C /tmp/eternal-monsters sparse-checkout set assets/models
+      - name: Validate GLBs and build inventory
+        run: |
+          python3 - <<'PY'
+          import pathlib, json, struct, hashlib, shutil
+          packs={'medieval_weapons_pack':'assets/equipment/weapons','modular_dungeon_1':'quarantine/environment/quaternius_dungeon_a','modular_dungeon_pack':'quarantine/environment/quaternius_dungeon_b','rpg_items_pack':'quarantine/props/rpg_items','crops_pack':'quarantine/props/crops','fish_pack':'quarantine/animals/fish'}
+          catalog=[]
+          def copy(p,target,source):
+            data=p.read_bytes()
+            assert data[:4]==b'glTF' and struct.unpack_from('<I',data,4)[0]==2 and struct.unpack_from('<I',data,8)[0]==len(data),str(p)
+            n,typ=struct.unpack_from('<II',data,12)
+            assert typ==0x4e4f534a
+            model=json.loads(data[20:20+n])
+            assert model.get('meshes'),str(p)
+            for item in model.get('images',[])+model.get('buffers',[]):
+              assert not item.get('uri') or item['uri'].startswith('data:'),str(p)
+            target.parent.mkdir(parents=True,exist_ok=True)
+            target.write_bytes(data)
+            catalog.append({'path':str(target),'source':source,'sha256':hashlib.sha256(data).hexdigest(),'animations':[a.get('name','') for a in model.get('animations',[])],'status':'candidate_needs_visual_review' if str(target).startswith('quarantine') else 'imported_needs_socket_and_scale_test'})
+          root=pathlib.Path('/tmp/eternal-showcase')
+          license=(root/'LICENSES.md').read_text()
+          for pack,dest in packs.items():
+            for p in (root/'public/glb'/pack).glob('*.glb'):
+              copy(p,pathlib.Path(dest)/p.name,'https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/'+pack)
+            assert any(r['path'].startswith(dest+'/') for r in catalog),pack
+          pathlib.Path('docs/QUATERNIUS_SHOWCASE_LICENSES.md').write_text(license)
+          monster_root=pathlib.Path('/tmp/eternal-monsters')
+          names=['alien','blue-demon','demon','green-blob','mushroom-king','orc-skull','orc','yeti']
+          for name in names:
+            p=monster_root/'assets/models'/('quaternius-'+name+'.glb')
+            copy(p,pathlib.Path('quarantine/creatures/ultimate_monsters')/p.name,'https://github.com/Hakhyun-Kim/constellation-defense/blob/main/assets/models/'+p.name)
+          pathlib.Path('docs/MONSTER_SOURCE_CREDITS.md').write_text((monster_root/'CREDITS.md').read_text())
+          pathlib.Path('docs/WORLD_CANDIDATES.json').write_text(json.dumps(catalog,indent=2))
+          inv=[]
+          for p in sorted(pathlib.Path('assets').rglob('*')):
+            if p.is_file() and p.name!='inventory.json':
+              inv.append({'path':str(p),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+          pathlib.Path('assets/inventory.json').write_text(json.dumps(inv,indent=2))
+          print('Validated GLB count:',len(catalog))
+          PY
+      - name: Commit models and provenance
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets quarantine docs
+          if ! git diff --cached --quiet; then
+            git commit -m "Import verified equipment GLBs and curated world candidates"
+            git push
+          fi
