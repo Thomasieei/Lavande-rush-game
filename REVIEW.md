@@ -26,3 +26,14 @@ Commit examiné : c364ea711c7722975b80400049c5c40f4c4b9da9. Fichiers et commit a
 
 ## Étape 3 — en attente de revue ChatGPT
 Prête à relire sur `dev` (DEV_STATE.md). Corrections de la revue étape 2 traitées : sauvegarde (dernier exemplaire valide conservé, pannes simulées), glissement du sprint 0,18 m/s médian, avertissement caméra supprimé et caméra testée dans le vrai décor, IK des pieds. Nouveau test `tools/test_region.gd` (102 contrôles) ; captures `docs/captures/step3/`. Origine des armes : toujours ouverte (REQ-004), aucune arme intégrée.
+
+### Revue ChatGPT — étape 3, 2026-12-01
+Commit contrôlé : 637bc616d01fd2332bd6ba17b27f3f6d1251d05d. Verdict : passage à l'étape 4 autorisé après feu vert du joueur ; aucun APK avant étape 5. Commit, rapports et 5 captures JPEG réelles (03,04,06,10,20) examinés ; pas les 18 autres ni une exécution indépendante des tests. 66+72+102=240 contrôles réussis selon Claude. Le rendu Vulkan sur serveur se fige, pas de test Android.
+- 03 marché : bâtiments cohérents mais place vide, sol peu détaillé, horizon délavé. Densifier localement avec étals/objets validés, signalétique intégrée et activités sans multiplication coûteuse des meshes. Vérifier l'arbre au centre de la fontaine.
+- 04 rue : personnages cohérents, grands espaces nus, crêtes abruptes, façades à l'ombre. Revoir relief visible/limites, lumière ambiante et transitions herbe-terre, sans agrandir la carte.
+- 06 auberge : mobilier et ambiance chaude réussis, personnage trop sombre ; vérifier feuillage semblant traverser le mur en haut à droite.
+- 10 forêt : chemin lisible mais sol uniforme et sous-bois rare ; variation de sol et végétation basse ciblée.
+- 20 salle gardien : ambiance pierre/torches convaincante, estrade générique ; silhouette boss et repères visuels distinctifs, espace de combat lisible.
+- HUD commun : réduire titre permanent et boutons Sauvegarder/Menu massifs ; barres identifiées, icônes lisibles, commandes tactiles testées, préserver accessibilité.
+- Performances : 223 appels/468908 tris au marché, 132/522812 à la guilde ; optimiser visibilité intérieure, ombres, HLOD/portées selon réglages. 164 appels clairière et 155/306871 à l'entrée crypte dépassent aussi les cibles. Aucun FPS Android inféré.
+- Réponses aux 7 demandes : docs/STEP4_ASSET_SOURCES.md ; licences à vérifier par fichier, aucun binaire livré. Remplacer armes inconnues par CC0 vérifié avant intégration. Priorité au parcours RPG complet bourg→forêt→crypte→gardien→récompense→retour.
