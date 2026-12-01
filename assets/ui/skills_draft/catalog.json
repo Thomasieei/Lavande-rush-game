@@ -1,0 +1,164 @@
+[
+  {
+    "id": "fire",
+    "name": "Flamme",
+    "category": "elementaire",
+    "icon": "assets/ui/skills_draft/fire.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "ice",
+    "name": "Givre",
+    "category": "elementaire",
+    "icon": "assets/ui/skills_draft/ice.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "lightning",
+    "name": "Foudre",
+    "category": "elementaire",
+    "icon": "assets/ui/skills_draft/lightning.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "earth",
+    "name": "Terre",
+    "category": "elementaire",
+    "icon": "assets/ui/skills_draft/earth.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "wind",
+    "name": "Vent",
+    "category": "elementaire",
+    "icon": "assets/ui/skills_draft/wind.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "water",
+    "name": "Vague",
+    "category": "elementaire",
+    "icon": "assets/ui/skills_draft/water.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "heal",
+    "name": "Soin",
+    "category": "sacre",
+    "icon": "assets/ui/skills_draft/heal.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "holy",
+    "name": "Lumière sacrée",
+    "category": "sacre",
+    "icon": "assets/ui/skills_draft/holy.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "shield",
+    "name": "Protection",
+    "category": "defense",
+    "icon": "assets/ui/skills_draft/shield.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "sword",
+    "name": "Lame spirituelle",
+    "category": "martial",
+    "icon": "assets/ui/skills_draft/sword.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "bow",
+    "name": "Arc astral",
+    "category": "martial",
+    "icon": "assets/ui/skills_draft/bow.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "dodge",
+    "name": "Esquive",
+    "category": "martial",
+    "icon": "assets/ui/skills_draft/dodge.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "shadow",
+    "name": "Ombre",
+    "category": "arcane",
+    "icon": "assets/ui/skills_draft/shadow.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "portal",
+    "name": "Portail",
+    "category": "arcane",
+    "icon": "assets/ui/skills_draft/portal.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "summon",
+    "name": "Invocation",
+    "category": "arcane",
+    "icon": "assets/ui/skills_draft/summon.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "poison",
+    "name": "Poison",
+    "category": "nature",
+    "icon": "assets/ui/skills_draft/poison.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "nature",
+    "name": "Racines",
+    "category": "nature",
+    "icon": "assets/ui/skills_draft/nature.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "id": "mana",
+    "name": "Concentration",
+    "category": "arcane",
+    "icon": "assets/ui/skills_draft/mana.svg",
+    "status": "original_vector_draft_needs_visual_review",
+    "width": 512,
+    "height": 512
+  }
+]

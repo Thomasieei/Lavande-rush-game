@@ -29,12 +29,12 @@ func _run() -> void:
 	env.background_mode = Environment.BG_CLEAR_COLOR
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color = Color("#dce8f8")
-	env.ambient_light_energy = 0.62
+	env.ambient_light_energy = 0.95
 	env_node.environment = env
 	stage.add_child(env_node)
-	_light(Vector3(-3, 5, 4), Color("#fff1da"), 1.7)
-	_light(Vector3(4, 2, 1), Color("#b5d4ff"), 0.75)
-	_light(Vector3(1, 4, -4), Color("#ffe3ae"), 1.25)
+	_light(Vector3(-3, 5, 4), Color("#fff1da"), 2.1)
+	_light(Vector3(4, 2, 1), Color("#b5d4ff"), 1.15)
+	_light(Vector3(1, 4, -4), Color("#ffe3ae"), 1.45)
 	camera = Camera3D.new()
 	camera.projection = Camera3D.PROJECTION_ORTHOGONAL
 	camera.near = 0.01
@@ -103,7 +103,15 @@ func _render_item(item: Dictionary) -> void:
 	var dir := Vector3(3.0, 2.0, 4.0).normalized()
 	camera.position = center + dir * (span + 4.0)
 	camera.look_at(center, Vector3.UP)
-	camera.size = span * 1.15
+	# A diagonal pose uses square thumbnail space more efficiently for long upright models.
+	if bounds.size.y > maxf(bounds.size.x, bounds.size.z) * 1.6:
+		camera.rotate_object_local(Vector3.BACK, deg_to_rad(-34.0))
+	var inv := camera.global_transform.affine_inverse()
+	var half_span: float = 0.0
+	for i in range(8):
+		var corner: Vector3 = inv * bounds.get_endpoint(i)
+		half_span = maxf(half_span, maxf(absf(corner.x), absf(corner.y)))
+	camera.size = maxf(half_span * 2.0 * 1.10, 0.03)
 	camera.far = maxf(100.0, span * 4.0 + 10.0)
 	for frame in range(3):
 		await process_frame
