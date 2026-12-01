@@ -6,17 +6,13 @@
     "title": "Town Theme RPG",
     "page": "https://opengameart.org/content/town-theme-rpg",
     "license": "CC0",
-    "status": "unavailable",
-    "attempts": [
-      {
-        "url": "https://lpc.opengameart.org/sites/default/files/TownTheme.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      },
-      {
-        "url": "https://opengameart.org/sites/default/files/TownTheme.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      }
-    ]
+    "status": "downloaded_needs_listening_review",
+    "path": "assets/audio/music/town.mp3",
+    "url": "https://lpc.opengameart.org/sites/default/files/TownTheme.mp3",
+    "duration_seconds": 97.45,
+    "bytes": 1316581,
+    "sha256": "2657861d5107d4a3c01ef81cb6a4d61ddd5e7a054b6da57e658373d79d0c3466",
+    "attempts": []
   },
   {
     "id": "forest",
@@ -25,17 +21,13 @@
     "title": "Forest Ambience",
     "page": "https://opengameart.org/content/forest-ambience",
     "license": "CC0",
-    "status": "unavailable",
-    "attempts": [
-      {
-        "url": "https://lpc.opengameart.org/sites/default/files/Forest_Ambience.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      },
-      {
-        "url": "https://opengameart.org/sites/default/files/Forest_Ambience.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      }
-    ]
+    "status": "downloaded_needs_listening_review",
+    "path": "assets/audio/music/forest.mp3",
+    "url": "https://lpc.opengameart.org/sites/default/files/Forest_Ambience.mp3",
+    "duration_seconds": 44.74,
+    "bytes": 716670,
+    "sha256": "9850aa1d0d5d66bd9c5daf8bb77c6d852e01f2f4de22f283bd5621e8bed13b75",
+    "attempts": []
   },
   {
     "id": "tavern",
@@ -44,17 +36,13 @@
     "title": "Medieval: The Bard's Tale",
     "page": "https://opengameart.org/content/medieval-the-bards-tale",
     "license": "CC0",
-    "status": "unavailable",
-    "attempts": [
-      {
-        "url": "https://lpc.opengameart.org/sites/default/files/The_Bards_Tale.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      },
-      {
-        "url": "https://opengameart.org/sites/default/files/The_Bards_Tale.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      }
-    ]
+    "status": "downloaded_needs_listening_review",
+    "path": "assets/audio/music/tavern.mp3",
+    "url": "https://lpc.opengameart.org/sites/default/files/The_Bards_Tale.mp3",
+    "duration_seconds": 158.59,
+    "bytes": 3810344,
+    "sha256": "6e93e8e8215bea17a209c321c182111058e024c53e3ad775ce1481ca1d1fcfc2",
+    "attempts": []
   },
   {
     "id": "exploration",
@@ -63,17 +51,13 @@
     "title": "Medieval: Exploration",
     "page": "https://opengameart.org/content/medieval-exploration",
     "license": "CC0",
-    "status": "unavailable",
-    "attempts": [
-      {
-        "url": "https://lpc.opengameart.org/sites/default/files/Exploration.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      },
-      {
-        "url": "https://opengameart.org/sites/default/files/Exploration.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      }
-    ]
+    "status": "downloaded_needs_listening_review",
+    "path": "assets/audio/music/exploration.mp3",
+    "url": "https://lpc.opengameart.org/sites/default/files/Exploration.mp3",
+    "duration_seconds": 236.15,
+    "bytes": 9446112,
+    "sha256": "7e412350d4f4a777981285ca36b1c1a30feb7e5e255d7774ce61480e99daa8d9",
+    "attempts": []
   },
   {
     "id": "night",
@@ -82,16 +66,12 @@
     "title": "Fantasy: Rising Moon",
     "page": "https://opengameart.org/content/fantasy-rising-moon",
     "license": "CC0",
-    "status": "unavailable",
-    "attempts": [
-      {
-        "url": "https://lpc.opengameart.org/sites/default/files/Rising_Moon.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      },
-      {
-        "url": "https://opengameart.org/sites/default/files/Rising_Moon.mp3",
-        "error": "[Errno 2] No such file or directory: 'ffprobe'"
-      }
-    ]
+    "status": "downloaded_needs_listening_review",
+    "path": "assets/audio/music/night.mp3",
+    "url": "https://lpc.opengameart.org/sites/default/files/Rising_Moon.mp3",
+    "duration_seconds": 224.73,
+    "bytes": 5397782,
+    "sha256": "0e56e864d19ea50cf78851baa2edbeab319fc75527140c7be7ade6ecb4c8f4d2",
+    "attempts": []
   }
 ]

@@ -3115,6 +3115,31 @@
     "sha256": "2d5eec254fe490a58210fa068a73eb76690ce9afd85fa5c85aadfaad2aa56bd2"
   },
   {
+    "path": "assets/audio/music/exploration.mp3",
+    "bytes": 9446112,
+    "sha256": "7e412350d4f4a777981285ca36b1c1a30feb7e5e255d7774ce61480e99daa8d9"
+  },
+  {
+    "path": "assets/audio/music/forest.mp3",
+    "bytes": 716670,
+    "sha256": "9850aa1d0d5d66bd9c5daf8bb77c6d852e01f2f4de22f283bd5621e8bed13b75"
+  },
+  {
+    "path": "assets/audio/music/night.mp3",
+    "bytes": 5397782,
+    "sha256": "0e56e864d19ea50cf78851baa2edbeab319fc75527140c7be7ade6ecb4c8f4d2"
+  },
+  {
+    "path": "assets/audio/music/tavern.mp3",
+    "bytes": 3810344,
+    "sha256": "6e93e8e8215bea17a209c321c182111058e024c53e3ad775ce1481ca1d1fcfc2"
+  },
+  {
+    "path": "assets/audio/music/town.mp3",
+    "bytes": 1316581,
+    "sha256": "2657861d5107d4a3c01ef81cb6a4d61ddd5e7a054b6da57e658373d79d0c3466"
+  },
+  {
     "path": "assets/audio/rpg/Audio/beltHandle1.ogg",
     "bytes": 10820,
     "sha256": "2ef665bd8b65dbe669f4560be38a6d8f04a162e618b15a49e3e71b58e558aab0"
