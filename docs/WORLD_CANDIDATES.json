@@ -1,0 +1,2465 @@
+[
+  {
+    "path": "assets/equipment/weapons/Sword_Big.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "2cc50215b851e80821559e76ba7b1d459dfa3fe59a4c9f3bedb61b330f14c222",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Bow_Wooden2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "1d20495bc81ac76cac03e7da08695fab81b374c17370da4ec8e51bbe3668ee5d",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Celtic_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "189ae922fd481230b35042676a6b4a081fc078fc2ddebcf0b0094374b87af236",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Bow_Evil.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "7406211a4acbf2663816f63fac396bee1c51457fc1829ba0c3631eca43008127",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Scythe.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "e3c710901b23224e5dd7b6555e40d2c3e6f044f1c67e5cd0afe66549408a198b",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Axe.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "6bf561bb3d4c1d1cfbc32d925f2afb47fa06b1ddabe180426d4cc4d3cfd12ee1",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Dagger.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "7b9a26d5c5b1f267669c476cbd801af5ff10cede7610cbee28994efe3d254266",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Round_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "d84f41cd0eb8dd77089b82fdf5a9ee3b6ced7d0e8e0ee05711113d2ccd640c39",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Hammer_Double.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "5ebe511952f2f7806cce9f2e586742c6744b140f008b37c57bf1b723c04809cc",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Sword_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "5d49392aa725967e36accaddac4740183a092570efc6977db280b884cd607269",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Round.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "562d6101149ff5fe33cbb46e3ea2dd91542421da89ab9a41e9ab9a0dde5fc3ca",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Heater_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "0421c6a6bcca2cdd5a18f72f6436e5679a423744979c6019b60bb3139347180f",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Claymore.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "a3ea019a6ac39dfdffd90f115e480122deffea802a120a5a842c165085f5be89",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Spear.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "782d0df743960a7e5151e646be151272a30d3ed3698af4b7d1b713c41cc445f0",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Sword.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "c70d6eb917b8a740727e238e28b8c7d1a87dd1ee47d77faf6e5b78227039f28c",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Dagger_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "d3f6af0b5b7192cbaf785cabce58df68d85166470ce9616f87f166980f064068",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Heater.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "457649d10c3e29555814ee796a6aa90f2a8f5bab33240ffd23f327de32c6ebe3",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Axe_Small.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "62a45672638b821ffc1a9398a4954be3c1a84c891efc35fbf4d166c7fd175f81",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Axe_Double.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "932421cd009c116bd97c9b97f6fde87631a879975f8370d43b25054d4e771458",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Arrow.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "f9a2bef6b536abd78a3fac5cc768fbded5e6c431811f774e35e262be7018e7db",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Bow_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "e20a1ffe6ee31e69c50cebe87f9bf9b4c5e84a9e28f24505075a1a38267b06a3",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Sword_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "eb3e9037c0579e2f05662442da58b8998541f6b07c460182930fe3dab8dbbccd",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Bow_Wooden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "70b781f976324b3f698cca5c6406e67c90ab44a9d1dfa80929f0dd3b56f2e26b",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "assets/equipment/weapons/Hammer_Small.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack",
+    "sha256": "aa313ac5b683dee8f75fbfd4f391ad44b762ce1c8598808cae9b22f601340d3c",
+    "animations": [],
+    "status": "imported_needs_socket_and_scale_test"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Vase.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "519b8c263bffd00877737b3bb897fcb35c4bc4bab9711c454da6bfb449463dbc",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Woodfire.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "986bc996eaab2de88a2f32d72ee36c43ca111a3762cce21b51ebfac416ab18fc",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Arch_bars.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "6230c8e4be8d6b8f84ed1b8339a3e86e32541077e22113dd3cf773d40119235c",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Barrel2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "4d7425f619546718f12b4d7ac590d34cff846f75cc3f36e3be1c45354401ac7e",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Torch.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "f6a8c78b5a79175df86e25fc9ba3b470101dc78529c05fe64d977c90b65610af",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Brick.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "74bd5ea205efa7878eede8f4a3a2ce6c224a7dbacfd72927c2ac8a593746eede",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Bucket.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "bdf24cde2e74d8995a2dd4e2f70f6f759e644f1ed5f151e2e9fa2f65fb1fcf0d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Floor_BricksSeparate2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "09685a8413580e508ed6180f56dce722520e3fb520ec7cc16dc0e945c70e73de",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Floor_BricksSeparate.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "a29419b7c9d314ce61c2b5302d285a738bf96156b449f2168236d0be9895eb35",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Sword_WallMount.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "33131da8defd67bcb46fb7860df67c0f77fdbae99a0ff0165877ae59da70116a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Barrel.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "bc2fe12bd6f04492ea22d89394324c18e32c77afe85194d1319c16585777963a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Banner_wall.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "4f9f8af26f4b46f18bd9f6a03de4978d70788f161e0d4a3c26286985f3c78c62",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Chest_Gold.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "05d070621f02839c04a2c07caa43eccd84aee2a01deb04102649d2cd641bbc9e",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Column.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "c5c0692f7622f152efa2d565ddb8a85d7002e0ee7948c1fca5410a287f0e4fe0",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Skull.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "16ce719ed8770c9cf0a9d0680be5e727d398358f519c6d6792349b0c82f5aeb7",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Chair.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "52019d4113d1382277e86b053cb0010b6d8c88fdbf54efa671dc0db2566de394",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Coin_Pile.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "30b933c5fcd1fc7e6d0146efe41115ee18f9091ed81d6fa9a1594589dba3e671",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Stairs_SideCoverWall.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "f07fbff320ddb91b4b1278a365f350e8c4219b7b208ec1c2a93fd0555fc1089a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Arch_Door.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "78525c991bfeeb3297cc11260de92e323f130c6cd6eedbd58d7b913a649809cc",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Wall_Modular.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "052a5ff5a468c946dcfe170d907a0c4554a96c7f253c89ff54e72fdf048d22c6",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Stairs_Modular.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "7e860ae6cfac43e4199af265bcb995fb6f71d15242a37330c709d4e16cdc8bd2",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Decorative_Wall.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "1906750fc9c64cb0d63ca8067a820a34fa80682fdefc41989651cbb0d2a86788",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Banner.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "7e29fd7a4142ad3f174e7fd3ef91f7903ae6434e36e8a6d8865ddb9eb212f570",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Fence_Straight_Modular.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "4873ffc0a3ad10af17c32c3705539e03a525fcd63641bb276279c71649babd27",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Trap_empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "fafc63233ccc9d17534a90c8aba2f36c0e3ac7333739633430f43c92322ae96d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Bag_Standing.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "5b0177b4b8b5de18d4d454b726f9bbbb8c01ec4e4931b8a712862d3ae6208c25",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/WallCover_Modular.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "26e8a94b13c6b08c8dfb909561fb091d397e1fe0b949e22c63ae0ee87bf8d103",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Bag_Coins.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "824489179cdcc3c5bd3f6cafc90b85204376450a8df1dc5cd110223dda149d1a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Trapdoor_open.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "4ccde8fe800cf87823cec740b6cf853dc5549cb62853b1e7523a65db2cc595fc",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Table_Small.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "fd3c98a8293913697b3942d74897263d27352bd1ec4513aa3489f6e1470e59f9",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Spikes.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "894634be7286076daffcd2a06cb0aa4bdda0fa2e3359487faac5a336f5e3cc5d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Stairs_SideCover.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "44effbb347ea0c648784720746c4c96912b87da1c5d7371deb6d18c5a11cf598",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Arch_Door_bottompivot.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "a5fd5c90a77eae1385e679540582e239c90eed2c9504654eff2f8f193a148352",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Floor_Modular.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "e1010fc4b9c7d9c1c1997f2f1c2e0d77d4b82b8a2dd03c3bb345ef62d168497a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Fence_End_Modular.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "672fa2727fde2d9a8189eb13fc36a7220094ebe7bb02b8d18e09ee757b185da8",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Pedestal.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "0c799362ddaf885a7e4d412d83cfb2efdc3f214e3b6c76bd8385606d4585b889",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Pedestal2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "502b3644c09ecd77568aec90889bb7e801843e17d1fb45afe9de2a4abac4567b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Column2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "801df4da3026c50ae757195f49244d7b1c68b4860d3b816f5b5ae2a54b5bcc69",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Statue_Horse.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "e9d22843b9bef1a6a943b8d59bcee99e5a3702904150fba4a4e4ba1af53448c2",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Cobweb2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "7fb03bac919bff20a78b6647afb428c9ffac2afcfe990bc4948f317f49551a5a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Trapdoor.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "805a866ee5fd1969b329dc44c6d31498672657f6bad93efe1a4264169b870a3d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Fence_90_Modular.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "01b06310bc5b0e0e07498599644712378b6454d2e4a9d028fd76b43db4ed0a77",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Table_Big.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "8e1d0c7493a6adb72a623d04afaa5e47f36349ca15eb20c4b4671dce29e26f1f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Crate.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "782913d4b9e5aebd896e5281254fffa9f80422f7780dbef7bd683a98d3b32d98",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Arch.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "857ee40c846fb94b3f8daf7c53d205c8c70d3308beb8f74dc917927bc890492a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Chest.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "07193221a749d5dcf2b0a3d82d4ee9831da2e2c4ca71b395050a88bb2babe75b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Trap_spikes.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "0b82f730c6764438e2dc3a4967ed47ffef357d987346fe5c10222ffb3cbb7677",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_a/Cobweb.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_1",
+    "sha256": "01ad3a4d7da42ea769cee7ba6a83b82a5a4459e64de346e33d3d614a77b279a0",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Column_Broken2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "ad6fcc404aae5d73150491734f81458c61bbfab7f66f595b4dba20547ae0a5ad",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/ModularColumn_top.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "b3ad850caa9664440e02ae2ec2b943e0234ac268a866a8d2d941a50c0bc94df9",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Potion2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "673aa1e92d8bb0f40942d861c97627ff02c525304ab88352638be25f8652d148",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Torch.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "af9c7da16fd38f5744f90018507f94cf3007720fb648c63507be45d7c22a4acc",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Potion3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "e708d695e8b140e161c9384ed58462cf32d7af33d38e8294eda020026b53c341",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Candelabrum.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "93c5bcf8ebb3dac303ed0becba8880ae4c95279a0c93f0b1697e98910dc91fa2",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Rock1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "f875626fe3b348a1056d78b3db817ec95b4b9d7f844a128ed0861ddd8df83ab5",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Barrel.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "33533ea59f230f1d10feeb60ad8bc735dc9dd44d73bbe595cbffe7e5a408274f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Torch_wall.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "c671eafa474eae038965d3917de7eb6bad5950e807406ddcde364774a20e7b71",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Entrance.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "0b30d2006292ce70c671953cb87f8b95c76daf931ecf6521f2293563b7fe3ca0",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/ModularColumn_middle.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "2f8205cedc21cffeccde33740c1efae8f732d34219a8f9b3314e1f76754cc1ec",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Chest_gold.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "f857d0391c663a15cd4995ab75f198854e5a3801a5cd650e62a41f9ac1b7af63",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Rock2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "0e292b0d67e99bc0ed1f107ae27dee8c1d49e302a136b4b7f481f7429a5299c1",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Column.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "a3689469cbf5d2f6382e61e1fe389ab90d28965913d94938a83bdce2e746a108",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Rock4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "19f9c5c9aa48cb740b6f3eeae1aa623b470f600de0a201a0a78239fd3a036520",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Stairs.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "4a4d0cb66693577f5ac5226316eea0c416a48ec37b16bfa3bd915871aab0a430",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Column_Broken.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "52452260770aee865e0aee7a4fbbfad7c19ce0fd62d949e8c8bb2fd76e0af119",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Bones2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "96ab2631c691bdd740ba1ccd795eee877916f0109d4b8298931068071b421d8b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Window.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "2bac0ba9284a09168bf2c47d4d5c5ad09122503ac40a4fd1e723c230fbe4062d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Entrance2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "dca0cce65d93a4a8faffb707ee1dc340998ab7e30cf444fbb9a242c3ff7580c9",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Potion.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "472ab5eca5adf273a627fbcb0ff07322f35601a9cf452a1804ddb14c3b6be553",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Candle.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "8c453a1969c4ddb67339a6f7a127c26ffc8360074f28de25e6d32d99f79569db",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/ModularFloor.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "f2391a5102751191d2eaad6d72dd8d7cc97614f38e4b229864796f3707505130",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/ModularColumn_bottom.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "d00b1a4dd28aec70af888d54938ffec81d90f734fe333b2c46f2aaae132fcf9c",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Rock5.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "1ae0378d7f228a0323354ee67a8b16c45056ea2de1e4cbb25e26bc68c4386d77",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Bars.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "a88902d54995b47f1cf57d01cb378dd711768f0c3dc6b7a5838c5cea42d52e61",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Potion5.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "165905ca6bdad8815c3c1292bfa2b5c9d4e91aa8ee2afcb001747a69bf2d94b9",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Book2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "bf87dcc6ac6443f0206b9639b25bb9250103c70a1408a703a77e45d5ba6dab93",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Potion4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "c804587fb0543465c08cb5bd6f5104d1ab9c21ea4ca44567fe9a9ba42f67628b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Bones.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "27d666637e1e73d0be53c1a1d13df4d4cc52a1ed86b07a2b010561999e7f069f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Potion6.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "e012b31a5638cca49a16a8c0183f863905ab87a32490f588cd74c81659606575",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/ModularStoneWall_top.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "a68321d4c3bc1f525620167e85ad7654b4526950f32b86974a7cfb8a0f27a1c7",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/ModularStoneWall.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "f70180b66247aafcf5b0aafc9c1b94ca6613e817960b31016b07312fcb3a9211",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Book_Open.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "d0ad61bdf0b71b5ae0f1e34b6048d4624ab5b3f8756ad526f39bc03321957432",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Book3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "8e15b9d009684c0c669fbd11fa16e3c787ec532c142a46eb699e9c30ef7b993b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Rock3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "5387a3f30a72eb90732aba88541bd719a57232fd52ae1a5a5f86d535d9a62eb5",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Chest.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "03003be754d2af8d89812aa63abf45888bb88964fdd6058427cafdd744e5bbd1",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Carpet.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "ceba5dcbbbfe5d9555df390d49f17a90f6c82391c9a5cc2a1ad39d1bf0b91cd8",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/Candelabrum_tall.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "ffaf7b133eff7f246bedab5dadecf7e6d3d3a05a01c34f07ef8c76625eb4332d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/ModularStoneWall_EntranceTop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "2b08dc9970542980ae344a24d3180ed588e4e46de9449faedad8d93ed3edf557",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/environment/quaternius_dungeon_b/WallRocks.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/modular_dungeon_pack",
+    "sha256": "c85a641cdb959976c26b52b9a02bdb7b7fea68e914e350c453c379bc306f755b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Axe_Double_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "520a88595e7614ba8fd0188e83c9a72161f4e9ee658cd84f90af9d4123574e5d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Skull2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "abcf5e4de38fce8df6afecbc327a2d84da45db6a1ea5f92a30d37caca9e6b5da",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Armor_Metal.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "34690f8a1741ecd521cd4bf16a5bf4a3c8d0cb548198d49da023966653c0ed56",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Mineral.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "2765cb07df13fad9d8a8e2194dd8446bc7afe098ae18097e58ae1059a855f715",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Dagger_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "1f37dd74cf406e3040c32d5d767ef286d3f0516e3e33f450c5ff95cb4c58fbb9",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion6_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "2caec07e7435f032bc631f2272f865167d815fd28877e9f4e4e7671f5efdca80",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion1_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "3b797074b292e476cf9158c15284a463a08ab53cb29c46b3bc542473857fe057",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Hammer_Double_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "c9ba0e177491c2fbdcd79992a1f440afe7fa428189a8cfdd0f78b9f1d758805d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion10_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "5bdef7f25a2b04ee746c35a616cf2b36af585bd2eb4d139def3c13471fa8f742",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Scroll.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "8fac47752a27580e0b5ebaf067e920235f1f129737773481163a1603b4b90017",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crystal3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "81a510d5ef0bd558ae9af007cc4942d6326d7d437eb5af8bcf94989a1c81c85c",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Key4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "2d447d3dbf30b91f8ff074e1c50773bb87270dde627c198339ec3021edcc0201",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Book2_Open.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "5e2341d6a227f5cffd4b9118388a34e2f8f0b875401e3f6dd35b399ff7cafb05",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Key1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "65eb4ed65f7f6c350fee04ca2054baa3184b591f770445ebee5cfaad2d43d4b8",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Bone.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "390d953550c2cc3fabe1cecd88b8e8dd803bdaa51e2d1fe6be609fef1beb2b35",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Book3_Open.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "632265646561b2aba1d703a9cd17e1d324f3505f7348212709ecb0ca69c2c0bf",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Book1_Open.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "8cb0f24d264ace445b992c8b411f8d637458663738f7a792f387074e2e6231d3",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Chest_Ingots.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "f702c92ef95015ec35703280034e8f9fe88f49dcf31de05018c32e47746407c4",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Ring7.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "7a6a4789541cd9f13abfd84d9a074b6bffabee5e47d2769b9201f0d65bf37343",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Parchment.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "b6a9af0edf312acd17bd44fec9665a8906f4cee394885f113073ec72b111f4b5",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion10_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "7616368142d11a4df1fd1cafbcc416c86f1126c5e237ed91988378cbfc8c3ab3",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion2_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "b3337834c36a30a7ef22de419b700905fac174414e4ab3084bfdaabc649768e3",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion5_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "c0addb2db9b759ff11479b9ace6698fbe46b808cb204e9a55f5ea6456bdb7763",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Book1_Closed.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "9319ec9eb0530b2004e7151475db8238611e4b34b46f3e2d193f43fc5a6b1608",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crystal4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "639e2e28dfc25bf853630d34ca6d7856f2dd68f1349e96bf4c94e6c3f5a31d2f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crystal5_Damaged.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "05d3f12988a3a270a9c7499b2e217e2185e6aa00303d6627d09794f054e23fc1",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crown.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "615e631235ef61af91a14131f537640111018e0f445211fba8f2a4fefc336e9d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Coin_Skull.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "f09fc4060834d0fa600e1d1f6dd871cf5dfadcb57a3f2644f9f5993b595020c6",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Key3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "1f816fc749379750bc5f443bb3c8184840e1c8da450754d3504d64d1c9a82252",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Skull.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "5e29b14ddb0c3aeb48a68645b5395e10930e2d065c81caed97304d7fa85f9dfe",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Book3_Closed.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "7921eaa2894a65c24353d3b7aa9c22134d3c72a20b1d9eead0f180ca900054f0",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion3_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "da3629ca40a684fb5227d080484941c2896ae98cf6a7466979c1de479a3075f0",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Axe_small_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "5e8892ad96c81d79b090b88ed7abf36db9d84b7e6506e7c7c5730be6665ed355",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Heart_Broken.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "42524e234e937e4a336e80a2b8834fe7e9c3a6e1f607c9a8591fb879450ef858",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Dagger.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "59cdd0eeec26f70a43ed754b26dce9dae51fe3d1eee846d36fec92b951dd982c",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crystal1_Damaged.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "64258d3e38c2b5ba56353529cce8a74a09779dd0d2c2e524268eefa22eee36f4",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Ring5.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "e29f90b22b1e8d96e8bbbc25b3b3b7ba4e6004c1b9b8f458a350a78a40f883fb",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Bag.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "23e88aee3b14b9763555e242a95679957fa4334917c9f87d222b7ea390589c58",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Chest_Open.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "7109636736dee7867787f2e3b143e0ba4c8bc76c9efe74f81984eaf875cab206",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion8_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "2c7c357b09769eee1720ae8cced561fdf6ebaf8d28b4f5ee6d02f1d79555eb5c",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Coin_Star.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "558caa1769f7b0229c2218a821cf2523e279bb808195325c06364ba1e68889cc",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Armor_Leather.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "80326a8e690cfa8813638f22c284f81ea0b0e8d525caa0ccd78f765933c66cfd",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Hammer_Double.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "372b0fe8863f4f58c4bc126ff5f73bc24e035569d6954b474c3b26226afe5b16",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Sword_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "249f9508bff98e2453a21e273e888bd81051e5a62597ed7f79bbefae468392ce",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Sword_big.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "eca13ae89d844d32ccc639c55e9d5c6077217c885bd5b0b3cf6b96d7ca0470b8",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Star.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "20116775c0d19be74b0206402f9bba2e95e04d93f3588ae46c04295bea19476e",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Armor_Metal2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "f584937911ef122d874fe463912f534cdb153e63fabb05fc0c10d2f629216af0",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crown2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "c2b598cfd997ab367e2036a77d186cc02f5d2a0410209e49237b55d383c68e88",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Armor_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "d42352f397c1cc63aff51502a9ac28ad9d16704663c3d4b2e5225c8a18cab20f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion11_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "42881fa59b74de01c1a93c864e3b0179c6dc672d643a06066062711163c3e284",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion5_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "76ccc4f72e6545f5bec790cfe9c580bdcf579f3194e840739169f3d9600c5b66",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion7_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "4ea3ce29d2c276a40a192459635aa65481f339047be5bd0c5d8e472080e0b00f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Ring2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "2055f638f0ce3632945900665fb714cce5176e75876a649cd8c88f45400f2437",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Chest_Closed.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "dd2fb4e207bfbe3ce9dfeae6a7286e681ec92f062d4d366ef15a2952b01dbc92",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crystal2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "56c9541ec50ae3ad3b202ec298527204e96dffcd3681b6c2595596c9a0aea18d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crystal1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "9858671248a3b70bd953074b4596ad49d4fa62ec58bad5d7644d096693ce01c8",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Snowflake3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "354bf019a5d433e69cd6f75165a36892bee38f2cb822fdca7330462ff7efb5b4",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion2_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "aea4350179c4b915403a321461fcb1ad5b117c927c948171f570d4c3b02e1e7d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion7_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "0e8a211f7f27db80b9a1b5e7c8c22fd2bbf8a675da1669e53884e4c57da3f7a0",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion9_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "c503319e619b1b2cd2a1036199f5a10bb394651f5307833fe439c708d02be428",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Backpack.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "404af15a4bc0a955d9d8133d16de7a4b900663f3a11f5364624ab8e7e9b6f68a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/ChickenLeg.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "6f4b6a18e1eb4bf518a7a033b9aa19757d3e133def061a501ca0c4a858d95841",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Armor_Black.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "a427d099c7bb380b241a3509bb636fe0ecc4132d90fd749b34711d2d79be56e5",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Sword.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "ebf6a37a1570d3c01822f3e65ae3dca76a76fcc1943ed33bdcd90dc75329218a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Heart.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "0423cbf79be1cf7e49fdfeea2548b0d2ba9543d69b2753bb3542f25d4d31c634",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Padlock.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "06dc72d51e8d1dc637ffdd5eac5ee626624bba6ab1dfcfb0b1f6a5f08af0fccf",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crystal5.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "88cb76c75e5fe0d44542886db15668d857b0e1fcaaaea3d958550adbbf5d066d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Necklace1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "37312414537eb4ae36e9db05e7928f83af99d8bbb24335944fc5568802d6c4fb",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion11_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "ce26a205438d27533dffaa6aea94a62a6cc7f0be5e2d5c8d7f4fd7a336a0131f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Ring6.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "16f6a77813809715c2547ad2b047e0f212e4e47bd99baf790520288aeceb659c",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Key2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "d1e85210a5c68bcad71d47ed4e261f2cc20736174fd091d71fad60849b4dab8a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Chalice.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "8ba554489e4d3abd78b315ef2c71456524ab94a961fd492eadf736a8d5408b82",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Axe_small.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "b4eedc707dabb98883f0e18a096953dbea164b9d2d40a657bd44805886f33b8d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion9_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "47965132a4500c65f9afc7637e3d8678164f671672b30ae71cef8d32f9113677",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Axe_Double.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "f403f3940042ac2579b88c032d5a3b3efc5d9c55b6a8586d9538bd4a6e525af2",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion8_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "7ad92744f2cd6d1003a1ccae1cd2d3e878b6d8462ccfe1aac51fdbb4db3fdee8",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Glove.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "e4cfc171bab24a5b2df400f142b06b43a25a67c828870ffceadebc5a917280a6",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Necklace2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "e79916f65a7c177d3458a2036958227c7694e882965dfd55f329f76112eea151",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Arrow.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "47ea38795fccadaddc22fad9896b1ade073fd97b69c59894e183e7f352ea2081",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion4_Empty.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "f07ab494d0606251a02de92d9ad79f67673ea9c141d2ca7f64fd6763fdb178e4",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Ring3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "920b84bdda0107c78fd460b5fe27d02364a039d24e5eaf85d1338a63c0387816",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crystal2_Damaged.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "fdd0dabbf61e62cf0b8d7dd8431572a337a0e58f450d267fb98f1bd3a1331e28",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion4_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "826e30bd8aaba0e534f5adef21856ee29bcf67906b1b17cc814db014976bf5b6",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Sword_big_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "791661495de0e9dfd780f7707a9b66c1a1c2438460bac95293b5c584a923c4a3",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Book2_Closed.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "0461522b4eca8b48f18338a0378e3f74ad23847be1a252282cf59be9b688d859",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion6_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "048b5379a003df7cb1ef55845a579cb016acebfb2853ecbdf5918d4161e577bd",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Dart_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "bae9c2cdd53245314f8cc56eb566fcf8db8bf391ab67ba22a8a3720464894d1b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Snowflake2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "008a67f764798c0b5f9b261755ad24286a8f07d2e72829ff2abe5ac702346d7f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Coin.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "7163e6e639c6f7251cd8eef817a64c3038c9a6ce45668b177cc5c65ea45c0a6b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Heart_Half.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "516c9a5ea4aa75c3c7d00a1f5f324951b66a7adc610024eb54e72f29138bfe11",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Crystal3_Damaged.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "a3c696ac13783713955326a20dc9679c6df015dc9fedab5b1bbe5b4972a5d380",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/FishBone.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "d15fc15f86f84ba38b3a0cf18e5b23651f7541433b59d045233793b2a54fb51e",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Book4_Open.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "015d6c9254f8046182474903554faca8d27cd646b3fde6326aa08f5243ec0d3b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Gold_Ingots.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "fea904965ac800dde95a79dc5de4c5c4bf8f6532f21ea515e6d87c76cb3e4bb4",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Pouch.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "e6d3f12a63cfb7b2b505ae60dec7e174dd33c16933c5db9e2286a7b55863ff7b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Bow_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "95a308405e2696ada92ae5a3bfa709f338919d16ac8bde4bd364a3a8cbf11bbb",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Necklace3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "37ea8faac1315ae920a0d3536e5352be4894491a42fceaa59fa5c4873b79710a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Dart.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "e1b635f24884d78ee123979be7d5c2c02d8b010ce49ed93b324a50731be8fd57",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion3_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "bc43094b3765a745e5c6043ec152f97b7230d3928ad248ca035f3fd17bd0b232",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Snowflake1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "93931cd4d4f94caf0c1b900961724cffd4741e607cd20da5923452155b61f5bf",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Bow_Wooden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "0aca54204443e70af43a9cc7e98c5c9ae42c938595078c801f2303fedd2f6d8f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Potion1_Filled.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "ad7e6a90d6691ac70b00a776be190a3d01e047b579dfab8ece18582bc88f8892",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Ring4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "fe9617e0fe3ee4a2a58d0bb50ce8a20ce1e23fd899da40978a2f152da4ab62fb",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Arrow_Golden.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "a1b569e30309664a79ed7a486df3a1214c308b7842328d9492d11406843c24d7",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Ring1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "c8c0413e14d5a137eb6da8eb7ecd74c1903fc649745d3ce604bdb981b417bfa4",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/rpg_items/Book4_Closed.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack",
+    "sha256": "4864229ae887a6f50e97d389c1c397a843240a47658cd3e397565e52e7449ea2",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Cactus_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "c1c8e45f6696a25192bb8c75143c3fcc0babc6691b1b0146081b55653f1b0330",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Mushroom_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "389cac81ad9a72c359dd02a4846ac5e90fcf38258f88cc6c9716fd90bff37523",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Cactus_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "db40e4fccaebc0d4fa7242e12a4d9b102c1b247361a060cf7f6e2c84cabb7c2f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Corn_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "6145ae91839127d4c4158b775bbd50a9e1d1d1f6ee366a336b1f34c4217f544b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Tomato_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "c459dae7e15726214dad2ebd51a13f4c151f5e8babf36e75220dfef6fb247899",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Mushroom_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "9769fe084cc66b02dabecfb5c6e9dba694e536ac0cd0d87fb1fa63aa854f7145",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Cactus_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "10d1fe5e8a66fc36e73401077ed5719031ca7293553098751c66a9f22f415a17",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Rice_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "7ddaf86f9ea54917158f98b154036a9de703ac2e626cdc2a4d49194bd8637278",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/BushBerries_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "fa064cdb1f6961110f700b16a9d895bbfe2ec23c0e5b7ec32bf12fc8d54c7d74",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Watermelon_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "9c84f82cc3d55ee15b0006df46155be5f5149feca25a475827f00275ad6c4cc6",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/BushBerries_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "fd952d470b0f306ded0fbe6dd6f6ef81696b07273059027fb5b06bee1b77d834",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Flowers_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "74867bb0810288558de8b8db8955ebf9b0d9609d1ece5cad359f770e2ce74f43",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Rice_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "c82feb2a11bd096da449d699b5e9ad8a7658b8d8d1dc045c3060fe8e1ab042e7",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Wheat_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "eff562ce20d97a44d9fb6ad0d5ba86fdeda0feda4e8464feea9ad8abe7dbfa0d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Pumpkin_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "f15570e3f262e913290df06719bd666173653df1204f4c3a2c897043dd4ceb88",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Corn_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "77263a924c0a725990c87547755ad68390ecf58f6846aac18bf9f847298be767",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Wheat_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "5b2d3680d174365ab5132cc830bcdc292e6368da216679363120f43b5b1bd843",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Mushroom_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "d805853219fc8658918767a9f0a91f1cd52a7a3de67d3641f2867c67b9415ba8",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/PalmTree_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "e0e183d22884330c471001b511bf604f5224ca21278fa9e64e425f63133c495e",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Lettuce_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "4824db356663f415cf1c09067ca56985fe049338d966825a055968722302c07f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Bamboo_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "0b814e47fd2c464eb4ade88984b5cba1ae43f109ec60da4053787d12d008e176",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Apple_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "9d83bea4621f31e166b59e3130c52aa0f145f43cb286a851f6531c6f34aed0de",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Lettuce_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "1bee4a17ab145a0c2a50e8a9617829c0f576e9f3d6f8ceffb0c012c3e0e3ac91",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Beet_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "e232544719941dae2ce4e51623708ffa234f95b48200cf31d2e16a09e4306a2f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Flower_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "cc2d564a3e62098e5aba517b691648f08c3a73884e941085214959324ed81010",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Wheat_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "55c0b2cd14337034b8607a22783bcb1d13bc07f54519b0509ce50e483134728d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Orange_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "5b428b0acd3e763bafd1102df45b6ddeac7d546a555cfc2477957c74e84c23ba",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Lettuce_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "65043001438585f844b3bd0af2694a3244763f4da5c9ebf8479070cd20c4be6a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Tomato_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "39a42267f00450802337f1a1d03160d308d75708db8f30871eb9b516ced94763",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Grass_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "610e18fd80981f1ce3349a912fdbb27cd9e1a539a9b31d926de61289c1c91313",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Beet_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "051b3ddea62c39f3185e9f476269e9aceb4c763b1d1ba8b434db58cb0e0b360e",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/PalmTree_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "c6a64237659142eaf9753674ac9abe74fc49abbc8e1122c41c180ecd68192b81",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Apple_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "5efdd027eb14bff60486cb9c8784df70f4e488947d874d5bdf68197b13946f28",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Tomato_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "4da5fe7277c04553e51ace3016b14a95dd5042a8280bc8d4825d610c1b2194c0",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Flowers_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "757b5f285b064b09f2eb6695ac238fb653f2124fb06d4e253cf3530f2bd540c7",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/BushBerries_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "b8115caa1d2be753f78ac8391fd7aca34d1e978939da4e65c880000f3cb37daf",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Pumpkin_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "5369c13f2a61664faf53879a74dee3ce8343f5fc1b100d3420d7130b5cd2dfad",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Carrot_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "644f17780a1946dfe9c38d53cbe544cdf3629fbd2e96160d3b002a33d39aa129",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Bamboo_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "faa76f4f82a749cab3db10428348af9b255d367081058fcf1a962030fc43cafb",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Pumpkin_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "90ab7676673b0bcb08e8f3850eb84dc8b3091fbb8000b79193278a5ba6598571",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Apple_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "f84a8fbc27572b971508272f826adc2981d049494b855438eaaffb338210025b",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Pumpkin_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "b502bfea1f91c7f658bed55eb38668563acce6dd2adcc08adf7efa2e2e27eb5f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/BushBerries_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "9dfd6d202ee0188e27c6054c0b393e9a20a90f9699a7808c32ba8160fa9e987e",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Corn_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "d33d8d8941f63d2bc47d4e509f08d2c14de1b9280d419a787cb0063c3fc0f269",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Apple_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "a3c06366c8064bd27c8917ea8da837aea8e9bac0d71046fa56928b0bb03a7106",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Orange_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "d4ed30f7e7ad3ca146038d40e64eed6b7456d409014583fbdd443f43de97bc89",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Tomato_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "de5bfbc456700498924b6b158596a743ef444da3742d6a5d93918e9a59c5a509",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/BushBerries_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "51ac58aa26e12bc93ed5270d3622727f5c62e6871725e94e2daa62e8e92444ff",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/PalmTree_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "a0f9d1f41d707c102b5f7790f4732fbc375a1a43afc8bebd1c645f12e4596441",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Lettuce_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "62ab2e3ba5acdc130a3db76dfd459dabec52e5200af036430b57aac5a524bf85",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Watermelon_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "76caee8e06e6a43b6c098a420c1ca49af0a60c59b414191e792fb9b90f8f36ca",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Pumpkin_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "d2d249d68a8111134ecdc023076f35b8d7d64796eae35f864d9678d4010ed838",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Mushroom_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "e533c294eff2ccd7f109f7ad1ac7eb963c50eade0b0e9de0c5632b0be7ed1978",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Lettuce_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "e1b4d9f5be1d94b82b10ea21f7438d069d9f2a789fc83ab96d4c65ebb4821ea1",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Bamboo_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "df8ffddd7f2314b1b3b1ae90ea6a293f7438a77e299636f12729169222d0a014",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Coconut_Half.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "43ebe135636d6929ea0968c08a4195dacbb1f2e58f8dc17487bfae48f5bad193",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Mushroom_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "f5b96caf32b0df6695f592886f3d2bf0bf5d72c308b451c98cff9afabfdb12ea",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Carrot_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "3e49a8dd8f4476bf2b5aaf98a903e1775b91cbae3b2c6a84420420531eee2e32",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Cactus_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "d5bc0c35689b828de7e83074f48580a9790ce7ff42fb015af1c9ee0033693b0f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Orange_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "77e3ef6872fc6edc4511779c663454e340a0b28c604fe4eb37e256dd5fdfe445",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Beet_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "46bff59c50155735bdadc8f2a110fdae645955b243dd54ce754a08c7abc20bf1",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Corn_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "a261771c472623612ea4c6681e940cdc123e26906a3c675ae1a9cc12618b4d6c",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/PalmTree_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "39384a72d3e6ae1e0639f0ea47592259f466524b643c39b04c894e1f462df2ee",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Bamboo_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "9c8147a1ba22bcf61d1224f1a63b777c2d788b5409a4ca94cded1a0fb7d41e56",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Orange_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "431de62e98e184fc531bd39aa294ba370d7246a3667b573f57a4205d6e2700ec",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/PalmTree_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "05e7cdfc8673269ea06b7a187a1805a4bd7cb1be90a2a42aea18ebb18cfc4f92",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Beet_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "b03aaac0f6bb89bfe6b60858edcb7fd9342fbd5cafe56473ae4813f7c5712af5",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Rice_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "deec002689a1034e761990d0f33ad99d8185df68d8db30df5e8814d09beda504",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/PalmTree_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "197f64f825e411b4c682d5de7874dfea0eee28553dcca0f93c89b6a47b02ba30",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Wheat_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "5ad83a976c46d9dae887474343b0a7f39e215182ac25bd1f379e162278d92362",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Watermelon_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "02cc138dff6939725802395bafa72b758b717abef1a65f40bb8f06b0795eb10a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Tomato_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "966e4504dc0d02be12143322a7bf1d6fd7609f1578e213a7ec990b7044371aec",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Lettuce_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "a9ab0ab3f7fb8c70d1f746cf3bfcd357509195c51d2a41abc45feb6407a4916a",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Rice_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "823815ca69840e4c38cfa462643996233f66da6a1e65ad844c2c6e2a8b195752",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Grass_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "f151f9cb69544f2dbc18e578b1fdfb11073d813a229332d025cfe628d2ec23f4",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Flower_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "f12b0abb8a59ae97c8208e1ff0908a32ea009a71ddc13244246c9900d4ed8a49",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Orange_Harvested.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "242d7d49227dc898b618c26a89b704ce35223fbf5ed353ae798a8f88c0a7c8cf",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Cactus_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "eedc94580921db1488fb0bb46440fb4baf496f38aa54a33c0e3d86f0f8c34994",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Flower_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "1106ce39a484972438a1d2c7c03220174a3b1d5e0f8398ccbb2d140075e5ed35",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Beet_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "f2d77559467e7e4a175cf46770a25f7a4af69d37c073e6cee1d536cdb440beff",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Flower_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "0992f90e34f84428928cf59991982dc5f3130d7612a9b8bc1c7797fc46a716f9",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Cactus_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "152335475e11295fe7821f944b116ca1924a744734a554a1e23afe568575d8b6",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Corn_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "15a775b204acc4176472c0ecf17a75a7a534ec8281c3797a361b4a53e9d7cf51",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Corn_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "eb5291ac269ced3247831133b3a74d7e15e6e376fde84889d3743eeb5b19f45f",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Watermelon_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "90cd29442a49433a5f006cadc8f641d50ea984053780fa4eee23ba71079b3d8d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Tomato_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "be8746b966e96110333c4674a661b0c18d82c4c5b1c387f8bccfbb2e971de3f4",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Carrot_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "d286008abd5fbb9758ae78eabc7985b2653426d4d67d18f337082130dbe1e3f9",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Carrot_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "6967e32243e5dc820c17ac64bcdd2e880724f7daf7582bd22afe3e016fe045ae",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Pumpkin_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "a2b5ff29fc1b7c87300c45ce2808d29d16a6e58a3f28c81b2674064dad1e0893",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/BushBerries_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "86debcd77065932e07c772a0385d6ca53ffbaef5c386d51c6dd27f83df3cefb8",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Rice_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "60cdbf76473fc341066ce9658f513e9e7f270f86d1a6ebc93b6510b07d89af1c",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Watermelon_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "688717bd784eefca7b16a2b0c2c9f791a2a3cff23d1d2757a252186b065497fd",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Bamboo_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "a736ce78eff909b6657a4fadc6b9624a61a60d6064fb11e13ee27550c9e41503",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Apple_4.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "31cb5f5422b3ba2d55f0d584e85b25afbded96b6daa8057445b7082ecb3771d4",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Apple_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "28c4954537ca379e9cd8bbaf4443e86251a471462a8db65dc9b83b3d28d0d19d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Watermelon_Crop.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "666c5565f2b1f5a617d4263217174543fd86015f2cbebb8bfe12002f224e9ea6",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Carrot_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "bfea2e1cda00fdfc42c6a333acb020f722346ca181688ee387861e9d0c59965d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Grass_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "99b9bffacf46b6c7ea8af417b935c8d8b20e38a2e146ea6f5edb6e61792e462d",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Grass_2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "a9988361183bddedf4040314ebbe2294a8e3061427eff7ec67cff342013d7ee0",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Mushroom_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "75ee228486d241038c52f5b7762713867c57432579ae4d0291ab9f410a22d740",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Wheat_3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "6fd21846b092032f70f53e54b1695c7375debec032aa414bafa0445b179900d2",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/props/crops/Orange_1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/crops_pack",
+    "sha256": "83b1d8fa3bd76350a8725437a0cd21524b7a9d1a34f7e028e49d7aa0a11d8c06",
+    "animations": [],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/animals/fish/Dolphin.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/fish_pack",
+    "sha256": "3c8bdc0440b5585c15c753a6b6a07f57a80ce3f33f58333c804069c714dd9993",
+    "animations": [
+      "Armature|Swim"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/animals/fish/Manta_ray.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/fish_pack",
+    "sha256": "32597a7752bac30dfceec15d2702e1fe4065f1f5cccc7ddd8e8196cb6fc2d51b",
+    "animations": [
+      "Armature|Swim"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/animals/fish/Shark.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/fish_pack",
+    "sha256": "6d5cf3cd7ea749583b622a306cfcae4de85432efcc74a1ec6f52e5430cf13aff",
+    "animations": [
+      "Armature|Swim"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/animals/fish/Fish3.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/fish_pack",
+    "sha256": "9607de8de8a0ac2d857f271272e70e6d8d3fd19852d979c2cfbe9eafe1e4fcc5",
+    "animations": [
+      "Armature|Swim"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/animals/fish/Whale.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/fish_pack",
+    "sha256": "153d6814c67039378fce22d4c347ed35d7febf2bedac866de91cf9b5dd7945f2",
+    "animations": [
+      "Armature|Swim"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/animals/fish/Fish1.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/fish_pack",
+    "sha256": "bfea34878b92eb05d9b2c584c3a9e97abe2b402141b9c7b4b3f1ecb55a29df02",
+    "animations": [
+      "Armature|Swim"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/animals/fish/Fish2.glb",
+    "source": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/fish_pack",
+    "sha256": "6e04c645836f1ad6cabf1b999976fa74d50fd7dd23f504154ee03427eb194d51",
+    "animations": [
+      "Armature|Swim.001"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/creatures/ultimate_monsters/quaternius-alien.glb",
+    "source": "https://github.com/Hakhyun-Kim/constellation-defense/blob/main/assets/models/quaternius-alien.glb",
+    "sha256": "e032f24296ab40779f00367362b62b665ee1e228b17abf36e9dd4144aef96412",
+    "animations": [
+      "Death",
+      "Duck",
+      "HitReact",
+      "Idle",
+      "Jump",
+      "Jump_Idle",
+      "Jump_Land",
+      "No",
+      "Punch",
+      "Run",
+      "Walk",
+      "Wave",
+      "Weapon",
+      "Yes"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/creatures/ultimate_monsters/quaternius-blue-demon.glb",
+    "source": "https://github.com/Hakhyun-Kim/constellation-defense/blob/main/assets/models/quaternius-blue-demon.glb",
+    "sha256": "eb19af07094c60c852c1869342c2a8c2a0956b10c70bfb39249b04c07bd6e74c",
+    "animations": [
+      "Death",
+      "Duck",
+      "HitReact",
+      "Idle",
+      "Jump",
+      "Jump_Idle",
+      "Jump_Land",
+      "No",
+      "Punch",
+      "Run",
+      "Walk",
+      "Wave",
+      "Weapon",
+      "Yes"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/creatures/ultimate_monsters/quaternius-demon.glb",
+    "source": "https://github.com/Hakhyun-Kim/constellation-defense/blob/main/assets/models/quaternius-demon.glb",
+    "sha256": "fba1c35d92e8f2d44f6377c7f09c6373aae8e1e47b7ed7f55838a0d77f314ba5",
+    "animations": [
+      "Flying_Idle"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/creatures/ultimate_monsters/quaternius-green-blob.glb",
+    "source": "https://github.com/Hakhyun-Kim/constellation-defense/blob/main/assets/models/quaternius-green-blob.glb",
+    "sha256": "fc68353469e3fe36586b7051a39bfdd0a466e48187f57fb39abf3932ca72447d",
+    "animations": [
+      "Bite_Front",
+      "Dance",
+      "Death",
+      "HitRecieve",
+      "Idle",
+      "Jump",
+      "No",
+      "Walk",
+      "Yes"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/creatures/ultimate_monsters/quaternius-mushroom-king.glb",
+    "source": "https://github.com/Hakhyun-Kim/constellation-defense/blob/main/assets/models/quaternius-mushroom-king.glb",
+    "sha256": "d13be9e9b50e8e7507911dda26fc3146c6b75997def98a4bf1fa6cce57c8c913",
+    "animations": [
+      "Death",
+      "Duck",
+      "HitReact",
+      "Idle",
+      "Jump",
+      "Jump_Idle",
+      "Jump_Land",
+      "No",
+      "Punch",
+      "Run",
+      "Walk",
+      "Wave",
+      "Weapon",
+      "Yes"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/creatures/ultimate_monsters/quaternius-orc-skull.glb",
+    "source": "https://github.com/Hakhyun-Kim/constellation-defense/blob/main/assets/models/quaternius-orc-skull.glb",
+    "sha256": "f1a0fa6105b4b9f7d8aac3751aca73ee9f34b74cf90249b0121b9781cfd0316f",
+    "animations": [
+      "Death",
+      "Duck",
+      "HitReact",
+      "Idle",
+      "Jump",
+      "Jump_Idle",
+      "Jump_Land",
+      "No",
+      "Punch",
+      "Run",
+      "Walk",
+      "Wave",
+      "Weapon",
+      "Yes"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/creatures/ultimate_monsters/quaternius-orc.glb",
+    "source": "https://github.com/Hakhyun-Kim/constellation-defense/blob/main/assets/models/quaternius-orc.glb",
+    "sha256": "b04239cc7727e975e3dc0c3c783a757ff7a1aa4f57bd87ba0b5c15be74c6d552",
+    "animations": [
+      "Death",
+      "Duck",
+      "HitReact",
+      "Idle",
+      "Jump",
+      "Jump_Idle",
+      "Jump_Land",
+      "No",
+      "Punch",
+      "Run",
+      "Walk",
+      "Wave",
+      "Weapon",
+      "Yes"
+    ],
+    "status": "candidate_needs_visual_review"
+  },
+  {
+    "path": "quarantine/creatures/ultimate_monsters/quaternius-yeti.glb",
+    "source": "https://github.com/Hakhyun-Kim/constellation-defense/blob/main/assets/models/quaternius-yeti.glb",
+    "sha256": "68b26d4793cd1567139a72a009845be1c1f3b09e871653fd254d891bcef69ad9",
+    "animations": [
+      "Bite_Front",
+      "Dance",
+      "Death",
+      "HitRecieve",
+      "Idle",
+      "Jump",
+      "No",
+      "Walk",
+      "Yes"
+    ],
+    "status": "candidate_needs_visual_review"
+  }
+]

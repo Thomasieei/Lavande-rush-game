@@ -3385,6 +3385,126 @@
     "sha256": "95e32dab53d491d95b1247e8402489cd651079e0d5aaf82662e1cae43a85db19"
   },
   {
+    "path": "assets/equipment/weapons/Arrow.glb",
+    "bytes": 16828,
+    "sha256": "f9a2bef6b536abd78a3fac5cc768fbded5e6c431811f774e35e262be7018e7db"
+  },
+  {
+    "path": "assets/equipment/weapons/Axe.glb",
+    "bytes": 63764,
+    "sha256": "6bf561bb3d4c1d1cfbc32d925f2afb47fa06b1ddabe180426d4cc4d3cfd12ee1"
+  },
+  {
+    "path": "assets/equipment/weapons/Axe_Double.glb",
+    "bytes": 101596,
+    "sha256": "932421cd009c116bd97c9b97f6fde87631a879975f8370d43b25054d4e771458"
+  },
+  {
+    "path": "assets/equipment/weapons/Axe_Small.glb",
+    "bytes": 54740,
+    "sha256": "62a45672638b821ffc1a9398a4954be3c1a84c891efc35fbf4d166c7fd175f81"
+  },
+  {
+    "path": "assets/equipment/weapons/Bow_Evil.glb",
+    "bytes": 44556,
+    "sha256": "7406211a4acbf2663816f63fac396bee1c51457fc1829ba0c3631eca43008127"
+  },
+  {
+    "path": "assets/equipment/weapons/Bow_Golden.glb",
+    "bytes": 45448,
+    "sha256": "e20a1ffe6ee31e69c50cebe87f9bf9b4c5e84a9e28f24505075a1a38267b06a3"
+  },
+  {
+    "path": "assets/equipment/weapons/Bow_Wooden.glb",
+    "bytes": 42668,
+    "sha256": "70b781f976324b3f698cca5c6406e67c90ab44a9d1dfa80929f0dd3b56f2e26b"
+  },
+  {
+    "path": "assets/equipment/weapons/Bow_Wooden2.glb",
+    "bytes": 39308,
+    "sha256": "1d20495bc81ac76cac03e7da08695fab81b374c17370da4ec8e51bbe3668ee5d"
+  },
+  {
+    "path": "assets/equipment/weapons/Claymore.glb",
+    "bytes": 54980,
+    "sha256": "a3ea019a6ac39dfdffd90f115e480122deffea802a120a5a842c165085f5be89"
+  },
+  {
+    "path": "assets/equipment/weapons/Dagger.glb",
+    "bytes": 43740,
+    "sha256": "7b9a26d5c5b1f267669c476cbd801af5ff10cede7610cbee28994efe3d254266"
+  },
+  {
+    "path": "assets/equipment/weapons/Dagger_2.glb",
+    "bytes": 40368,
+    "sha256": "d3f6af0b5b7192cbaf785cabce58df68d85166470ce9616f87f166980f064068"
+  },
+  {
+    "path": "assets/equipment/weapons/Hammer_Double.glb",
+    "bytes": 105748,
+    "sha256": "5ebe511952f2f7806cce9f2e586742c6744b140f008b37c57bf1b723c04809cc"
+  },
+  {
+    "path": "assets/equipment/weapons/Hammer_Small.glb",
+    "bytes": 82540,
+    "sha256": "aa313ac5b683dee8f75fbfd4f391ad44b762ce1c8598808cae9b22f601340d3c"
+  },
+  {
+    "path": "assets/equipment/weapons/Scythe.glb",
+    "bytes": 75252,
+    "sha256": "e3c710901b23224e5dd7b6555e40d2c3e6f044f1c67e5cd0afe66549408a198b"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Celtic_Golden.glb",
+    "bytes": 47584,
+    "sha256": "189ae922fd481230b35042676a6b4a081fc078fc2ddebcf0b0094374b87af236"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Heater.glb",
+    "bytes": 97820,
+    "sha256": "457649d10c3e29555814ee796a6aa90f2a8f5bab33240ffd23f327de32c6ebe3"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Heater_2.glb",
+    "bytes": 63424,
+    "sha256": "0421c6a6bcca2cdd5a18f72f6436e5679a423744979c6019b60bb3139347180f"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Round.glb",
+    "bytes": 60448,
+    "sha256": "562d6101149ff5fe33cbb46e3ea2dd91542421da89ab9a41e9ab9a0dde5fc3ca"
+  },
+  {
+    "path": "assets/equipment/weapons/Shield_Round_2.glb",
+    "bytes": 69492,
+    "sha256": "d84f41cd0eb8dd77089b82fdf5a9ee3b6ced7d0e8e0ee05711113d2ccd640c39"
+  },
+  {
+    "path": "assets/equipment/weapons/Spear.glb",
+    "bytes": 69892,
+    "sha256": "782d0df743960a7e5151e646be151272a30d3ed3698af4b7d1b713c41cc445f0"
+  },
+  {
+    "path": "assets/equipment/weapons/Sword.glb",
+    "bytes": 48384,
+    "sha256": "c70d6eb917b8a740727e238e28b8c7d1a87dd1ee47d77faf6e5b78227039f28c"
+  },
+  {
+    "path": "assets/equipment/weapons/Sword_2.glb",
+    "bytes": 54156,
+    "sha256": "eb3e9037c0579e2f05662442da58b8998541f6b07c460182930fe3dab8dbbccd"
+  },
+  {
+    "path": "assets/equipment/weapons/Sword_Big.glb",
+    "bytes": 50336,
+    "sha256": "2cc50215b851e80821559e76ba7b1d459dfa3fe59a4c9f3bedb61b330f14c222"
+  },
+  {
+    "path": "assets/equipment/weapons/Sword_Golden.glb",
+    "bytes": 58220,
+    "sha256": "5d49392aa725967e36accaddac4740183a092570efc6977db280b884cd607269"
+  },
+  {
     "path": "assets/nature/License_Standard.txt",
     "bytes": 852,
     "sha256": "120710e542c3ebaf83856c4eb55b4a1e680593b39302eba7fdc5d942dfe78c58"
