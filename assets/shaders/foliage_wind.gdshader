@@ -24,7 +24,14 @@ void vertex() {
 	VERTEX.y -= abs(w) * sway * 0.15 * k;
 }
 
+uniform float camera_fade = 2.6;     // feuillage tramé près de la caméra (jamais de mur vert à l'écran)
+
 void fragment() {
+	float d = length(VERTEX);
+	if (d < camera_fade) {
+		float bayer = fract(dot(floor(FRAGCOORD.xy), vec2(0.5, 0.25)) + fract(FRAGCOORD.y * 0.5) * 0.5);
+		if (smoothstep(camera_fade * 0.45, camera_fade, d) < bayer) discard;
+	}
 	vec4 c = texture(albedo_tex, UV) * albedo_color;
 	ALBEDO = c.rgb * COLOR.rgb;
 	ALPHA = c.a;

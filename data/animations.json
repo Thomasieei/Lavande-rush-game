@@ -1,15 +1,275 @@
 [
-  {"id": "idle", "library": "ual1", "clip": "Idle", "role": "locomotion"},
-  {"id": "idle_fold_arms", "library": "ual2", "clip": "Idle_FoldArms", "role": "idle_variant"},
-  {"id": "idle_look", "library": "ual1", "clip": "Idle_Talking", "role": "idle_variant"},
-  {"id": "walk", "library": "ual1", "clip": "Walk", "role": "locomotion", "native_speed": 1.08, "root_speed": 0.975},
-  {"id": "jog", "library": "ual1", "clip": "Jog_Fwd", "role": "locomotion", "native_speed": 6.2, "root_speed": 5.357},
-  {"id": "sprint", "library": "ual1", "clip": "Sprint", "role": "locomotion", "native_speed": 9.45, "root_speed": 8.25},
-  {"id": "jump_start", "library": "ual1", "clip": "Jump_Start", "role": "air"},
-  {"id": "fall", "library": "ual1", "clip": "Jump", "role": "air"},
-  {"id": "land", "library": "ual1", "clip": "Jump_Land", "role": "air"},
-  {"id": "dodge_roll", "library": "ual1", "clip": "Roll", "role": "action", "root_motion_library": "ual1_rm"},
-  {"id": "interact", "library": "ual1", "clip": "Interact", "role": "action"},
-  {"id": "pick_up", "library": "ual1", "clip": "PickUp_Table", "role": "action"},
-  {"id": "open_chest", "library": "ual2", "clip": "Chest_Open", "role": "action"}
+ {
+  "id": "idle",
+  "library": "ual1",
+  "clip": "Idle",
+  "role": "locomotion"
+ },
+ {
+  "id": "idle_fold_arms",
+  "library": "ual2",
+  "clip": "Idle_FoldArms",
+  "role": "idle_variant"
+ },
+ {
+  "id": "idle_look",
+  "library": "ual1",
+  "clip": "Idle_Talking",
+  "role": "idle_variant"
+ },
+ {
+  "id": "walk",
+  "library": "ual1",
+  "clip": "Walk",
+  "role": "locomotion",
+  "native_speed": 1.08,
+  "root_speed": 0.975
+ },
+ {
+  "id": "jog",
+  "library": "ual1",
+  "clip": "Jog_Fwd",
+  "role": "locomotion",
+  "native_speed": 6.2,
+  "root_speed": 5.357
+ },
+ {
+  "id": "sprint",
+  "library": "ual1",
+  "clip": "Sprint",
+  "role": "locomotion",
+  "native_speed": 9.45,
+  "root_speed": 8.25
+ },
+ {
+  "id": "jump_start",
+  "library": "ual1",
+  "clip": "Jump_Start",
+  "role": "air"
+ },
+ {
+  "id": "fall",
+  "library": "ual1",
+  "clip": "Jump",
+  "role": "air"
+ },
+ {
+  "id": "land",
+  "library": "ual1",
+  "clip": "Jump_Land",
+  "role": "air"
+ },
+ {
+  "id": "dodge_roll",
+  "library": "ual1",
+  "clip": "Roll",
+  "role": "action",
+  "root_motion_library": "ual1_rm"
+ },
+ {
+  "id": "interact",
+  "library": "ual1",
+  "clip": "Interact",
+  "role": "action"
+ },
+ {
+  "id": "pick_up",
+  "library": "ual1",
+  "clip": "PickUp_Table",
+  "role": "action"
+ },
+ {
+  "id": "open_chest",
+  "library": "ual2",
+  "clip": "Chest_Open",
+  "role": "action"
+ },
+ {
+  "id": "combat_idle",
+  "library": "ual1",
+  "clip": "Sword_Idle",
+  "role": "combat"
+ },
+ {
+  "id": "atk_a",
+  "library": "ual2",
+  "clip": "Sword_Regular_A",
+  "role": "combat"
+ },
+ {
+  "id": "atk_a_rec",
+  "library": "ual2",
+  "clip": "Sword_Regular_A_Rec",
+  "role": "combat"
+ },
+ {
+  "id": "atk_b",
+  "library": "ual2",
+  "clip": "Sword_Regular_B",
+  "role": "combat"
+ },
+ {
+  "id": "atk_b_rec",
+  "library": "ual2",
+  "clip": "Sword_Regular_B_Rec",
+  "role": "combat"
+ },
+ {
+  "id": "atk_c",
+  "library": "ual2",
+  "clip": "Sword_Regular_C",
+  "role": "combat"
+ },
+ {
+  "id": "atk_heavy",
+  "library": "ual1",
+  "clip": "Sword_Attack",
+  "role": "combat"
+ },
+ {
+  "id": "atk_heavy_combo",
+  "library": "ual2",
+  "clip": "Sword_Heavy_Combo",
+  "role": "combat"
+ },
+ {
+  "id": "atk_combo",
+  "library": "ual2",
+  "clip": "Sword_Regular_Combo",
+  "role": "combat"
+ },
+ {
+  "id": "sword_dash",
+  "library": "ual2",
+  "clip": "Sword_Dash",
+  "role": "combat"
+ },
+ {
+  "id": "shield_bash",
+  "library": "ual2",
+  "clip": "Shield_OneShot",
+  "role": "combat"
+ },
+ {
+  "id": "shield_dash",
+  "library": "ual2",
+  "clip": "Shield_Dash",
+  "role": "combat"
+ },
+ {
+  "id": "block",
+  "library": "ual2",
+  "clip": "Idle_Shield",
+  "role": "combat"
+ },
+ {
+  "id": "block_break",
+  "library": "ual2",
+  "clip": "Idle_Shield_Break",
+  "role": "reaction"
+ },
+ {
+  "id": "parry",
+  "library": "ual2",
+  "clip": "Sword_Block",
+  "role": "combat"
+ },
+ {
+  "id": "punch_jab",
+  "library": "ual1",
+  "clip": "Punch_Jab",
+  "role": "combat"
+ },
+ {
+  "id": "punch_cross",
+  "library": "ual1",
+  "clip": "Punch_Cross",
+  "role": "combat"
+ },
+ {
+  "id": "melee_hook",
+  "library": "ual2",
+  "clip": "Melee_Hook",
+  "role": "combat"
+ },
+ {
+  "id": "melee_hook_rec",
+  "library": "ual2",
+  "clip": "Melee_Hook_Rec",
+  "role": "combat"
+ },
+ {
+  "id": "spell_shoot",
+  "library": "ual1",
+  "clip": "Spell_Simple_Shoot",
+  "role": "combat"
+ },
+ {
+  "id": "spell_cast",
+  "library": "ual1",
+  "clip": "Spell_Simple_Enter",
+  "role": "combat"
+ },
+ {
+  "id": "spell_exit",
+  "library": "ual1",
+  "clip": "Spell_Simple_Exit",
+  "role": "combat"
+ },
+ {
+  "id": "hit_chest",
+  "library": "ual1",
+  "clip": "Hit_Chest",
+  "role": "reaction"
+ },
+ {
+  "id": "hit_head",
+  "library": "ual1",
+  "clip": "Hit_Head",
+  "role": "reaction"
+ },
+ {
+  "id": "hit_knockback",
+  "library": "ual2",
+  "clip": "Hit_Knockback",
+  "role": "reaction"
+ },
+ {
+  "id": "death",
+  "library": "ual1",
+  "clip": "Death01",
+  "role": "reaction"
+ },
+ {
+  "id": "consume",
+  "library": "ual2",
+  "clip": "Consume",
+  "role": "action"
+ },
+ {
+  "id": "talk",
+  "library": "ual1",
+  "clip": "Idle_Talking",
+  "role": "idle_variant"
+ },
+ {
+  "id": "zombie_idle",
+  "library": "ual2",
+  "clip": "Zombie_Idle",
+  "role": "locomotion"
+ },
+ {
+  "id": "zombie_scratch",
+  "library": "ual2",
+  "clip": "Zombie_Scratch",
+  "role": "combat"
+ },
+ {
+  "id": "zombie_walk",
+  "library": "ual2",
+  "clip": "Zombie_Walk_Fwd",
+  "role": "locomotion",
+  "native_speed": 0.94,
+  "root_speed": 0.94
+ }
 ]

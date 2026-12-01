@@ -1,0 +1,416 @@
+[
+ {
+  "id": "wolf",
+  "name": "Loup gris",
+  "kind": "beast",
+  "model": "assets/creatures/wolf/Wolf.glb",
+  "scale": 0.26,
+  "faction": "beast",
+  "behavior": "territorial",
+  "level": 2,
+  "health": 55,
+  "damage": 7,
+  "defense": 2,
+  "poise": 18,
+  "radius": 0.45,
+  "height": 0.9,
+  "detect": 13.0,
+  "leash": 28.0,
+  "attack_range": 1.5,
+  "walk_speed": 0.8,
+  "run_speed": 4.6,
+  "native": {
+   "walk": 0.59,
+   "run": 2.3
+  },
+  "anims": {
+   "idle": "AnimalArmature|Idle",
+   "idle2": "AnimalArmature|Idle_2_HeadLow",
+   "walk": "AnimalArmature|Walk",
+   "run": "AnimalArmature|Gallop",
+   "attack": "AnimalArmature|Attack",
+   "hit_l": "AnimalArmature|Idle_HitReact_Left",
+   "hit_r": "AnimalArmature|Idle_HitReact_Right",
+   "death": "AnimalArmature|Death"
+  },
+  "attack": {
+   "hits": [
+    [
+     0.22,
+     0.4,
+     1.0
+    ]
+   ],
+   "end": 1.0,
+   "cooldown": [
+    1.1,
+    1.9
+   ],
+   "poise": 10,
+   "reaction": "light",
+   "lunge": [
+    0.05,
+    0.3,
+    0.8
+   ]
+  },
+  "xp": 30,
+  "coins": [
+   0,
+   0
+  ],
+  "loot": [],
+  "pack_call": 18.0,
+  "respawn_s": 90
+ },
+ {
+  "id": "spider",
+  "name": "Araignée géante",
+  "kind": "beast",
+  "model": "assets/creatures/spider/Spider.glb",
+  "scale": 0.32,
+  "faction": "beast",
+  "behavior": "aggressive",
+  "level": 3,
+  "health": 75,
+  "damage": 10,
+  "defense": 4,
+  "poise": 28,
+  "radius": 0.75,
+  "height": 0.8,
+  "detect": 10.0,
+  "leash": 24.0,
+  "attack_range": 1.9,
+  "walk_speed": 1.2,
+  "run_speed": 2.6,
+  "native": {
+   "walk": 1.24,
+   "run": 1.24
+  },
+  "anims": {
+   "idle": "SpiderArmature|Spider_Idle",
+   "walk": "SpiderArmature|Spider_Walk",
+   "run": "SpiderArmature|Spider_Walk",
+   "attack": "SpiderArmature|Spider_Attack",
+   "hit_l": "SpiderArmature|Spider_Jump",
+   "hit_r": "SpiderArmature|Spider_Jump",
+   "death": "SpiderArmature|Spider_Death"
+  },
+  "attack": {
+   "hits": [
+    [
+     0.32,
+     0.5,
+     1.0
+    ]
+   ],
+   "end": 0.75,
+   "cooldown": [
+    1.3,
+    2.2
+   ],
+   "poise": 16,
+   "reaction": "light",
+   "lunge": [
+    0.1,
+    0.35,
+    0.6
+   ]
+  },
+  "xp": 45,
+  "coins": [
+   0,
+   0
+  ],
+  "loot": [
+   {
+    "item": "loot_crystal",
+    "chance": 0.15,
+    "qty": [
+     1,
+     1
+    ]
+   }
+  ],
+  "respawn_s": 120
+ },
+ {
+  "id": "deer",
+  "name": "Biche",
+  "kind": "beast",
+  "model": "assets/creatures/deer/Deer.glb",
+  "scale": 0.3,
+  "faction": "beast",
+  "behavior": "passive",
+  "level": 1,
+  "health": 35,
+  "damage": 0,
+  "defense": 0,
+  "poise": 10,
+  "radius": 0.45,
+  "height": 1.4,
+  "detect": 9.0,
+  "leash": 40.0,
+  "attack_range": 0.0,
+  "walk_speed": 0.9,
+  "run_speed": 6.2,
+  "native": {
+   "walk": 0.74,
+   "run": 3.1
+  },
+  "anims": {
+   "idle": "AnimalArmature|Idle",
+   "idle2": "AnimalArmature|Eating",
+   "walk": "AnimalArmature|Walk",
+   "run": "AnimalArmature|Gallop",
+   "attack": "AnimalArmature|Attack_Kick",
+   "hit_l": "AnimalArmature|Idle_HitReact_Left",
+   "hit_r": "AnimalArmature|Idle_HitReact_Right",
+   "death": "AnimalArmature|Death"
+  },
+  "attack": {
+   "hits": [
+    [
+     0.25,
+     0.45,
+     1.0
+    ]
+   ],
+   "end": 0.79,
+   "cooldown": [
+    2,
+    3
+   ],
+   "poise": 5,
+   "reaction": "light",
+   "lunge": [
+    0,
+    0,
+    0
+   ]
+  },
+  "xp": 12,
+  "coins": [
+   0,
+   0
+  ],
+  "loot": [],
+  "respawn_s": 120
+ },
+ {
+  "id": "stag",
+  "name": "Cerf",
+  "kind": "beast",
+  "model": "assets/creatures/stag/Stag.glb",
+  "scale": 0.35,
+  "faction": "beast",
+  "behavior": "defensive",
+  "level": 3,
+  "health": 80,
+  "damage": 11,
+  "defense": 3,
+  "poise": 30,
+  "radius": 0.55,
+  "height": 1.8,
+  "detect": 8.0,
+  "leash": 26.0,
+  "attack_range": 1.8,
+  "walk_speed": 1.0,
+  "run_speed": 5.8,
+  "native": {
+   "walk": 0.86,
+   "run": 3.6
+  },
+  "anims": {
+   "idle": "AnimalArmature|Idle",
+   "idle2": "AnimalArmature|Eating",
+   "walk": "AnimalArmature|Walk",
+   "run": "AnimalArmature|Gallop",
+   "attack": "AnimalArmature|Attack_Headbutt",
+   "hit_l": "AnimalArmature|Idle_HitReact_Left",
+   "hit_r": "AnimalArmature|Idle_HitReact_Right",
+   "death": "AnimalArmature|Death"
+  },
+  "attack": {
+   "hits": [
+    [
+     0.28,
+     0.46,
+     1.0
+    ]
+   ],
+   "end": 0.79,
+   "cooldown": [
+    1.5,
+    2.5
+   ],
+   "poise": 30,
+   "reaction": "heavy",
+   "lunge": [
+    0.05,
+    0.35,
+    1.1
+   ]
+  },
+  "xp": 40,
+  "coins": [
+   0,
+   0
+  ],
+  "loot": [],
+  "respawn_s": 150
+ },
+ {
+  "id": "undead_villager",
+  "name": "Mort sans repos",
+  "kind": "humanoid",
+  "actor": "undead_villager",
+  "faction": "undead",
+  "behavior": "aggressive",
+  "level": 3,
+  "health": 60,
+  "damage": 9,
+  "defense": 3,
+  "poise": 22,
+  "radius": 0.35,
+  "height": 1.8,
+  "detect": 11.0,
+  "leash": 30.0,
+  "attack_range": 1.4,
+  "walk_speed": 0.94,
+  "run_speed": 0.94,
+  "tint": "#8fa38a",
+  "eyes": "#9be0ff",
+  "attack_set": [
+   "zb_scratch"
+  ],
+  "locomotion": {
+   "idle": "zombie_idle",
+   "walk": "zombie_walk",
+   "jog": "zombie_walk",
+   "sprint": "zombie_walk"
+  },
+  "xp": 40,
+  "coins": [
+   2,
+   6
+  ],
+  "loot": [
+   {
+    "item": "loot_bone",
+    "chance": 0.6,
+    "qty": [
+     1,
+     2
+    ]
+   },
+   {
+    "item": "loot_skull",
+    "chance": 0.15,
+    "qty": [
+     1,
+     1
+    ]
+   }
+  ],
+  "respawn_s": 0
+ },
+ {
+  "id": "corrupted_guard",
+  "name": "Garde corrompu",
+  "kind": "humanoid",
+  "actor": "corrupted_guard",
+  "faction": "undead",
+  "behavior": "aggressive",
+  "level": 4,
+  "health": 95,
+  "damage": 12,
+  "defense": 8,
+  "poise": 40,
+  "radius": 0.35,
+  "height": 1.8,
+  "detect": 12.0,
+  "leash": 30.0,
+  "attack_range": 1.8,
+  "walk_speed": 1.1,
+  "run_speed": 3.8,
+  "tint": "#6f7f86",
+  "eyes": "#ff6a3a",
+  "weapon": "weapon_sword_2",
+  "offhand": "weapon_shield_heater",
+  "block_chance": 0.35,
+  "attack_set": [
+   "gd_light_1",
+   "gd_heavy"
+  ],
+  "xp": 65,
+  "coins": [
+   8,
+   18
+  ],
+  "loot": [
+   {
+    "item": "prop_potion_1",
+    "chance": 0.3,
+    "qty": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "loot_bone",
+    "chance": 0.4,
+    "qty": [
+     1,
+     1
+    ]
+   },
+   {
+    "item": "weapon_sword_2",
+    "chance": 0.06,
+    "qty": [
+     1,
+     1
+    ]
+   }
+  ],
+  "respawn_s": 0
+ },
+ {
+  "id": "crypt_guardian",
+  "name": "Le Gardien de la crypte",
+  "kind": "boss",
+  "actor": "crypt_guardian",
+  "faction": "undead",
+  "behavior": "boss",
+  "level": 6,
+  "health": 900,
+  "damage": 16,
+  "defense": 14,
+  "poise": 260,
+  "radius": 0.6,
+  "height": 2.9,
+  "detect": 14.0,
+  "leash": 60.0,
+  "attack_range": 2.6,
+  "walk_speed": 1.6,
+  "run_speed": 3.6,
+  "scale": 1.62,
+  "tint": "#4b4f5e",
+  "eyes": "#7dd8ff",
+  "weapon": "weapon_claymore",
+  "attack_set": [
+   "bs_combo",
+   "bs_slam",
+   "bs_charge",
+   "bs_shockwave"
+  ],
+  "xp": 500,
+  "coins": [
+   0,
+   0
+  ],
+  "loot": [],
+  "respawn_s": 0
+ }
+]

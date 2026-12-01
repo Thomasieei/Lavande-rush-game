@@ -1,164 +1,272 @@
 [
-  {
-    "id": "fire",
-    "name": "Flamme",
-    "category": "elementaire",
-    "icon": "assets/ui/skills_draft/fire.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
+ {
+  "id": "fire",
+  "name": "Flamme",
+  "category": "elementaire",
+  "icon": "assets/ui/skills_draft/fire.svg",
+  "status": "step4_gameplay",
+  "width": 512,
+  "height": 512,
+  "kind": "active",
+  "unlock_level": 5,
+  "cost": {
+   "mana": 20
   },
-  {
-    "id": "ice",
-    "name": "Givre",
-    "category": "elementaire",
-    "icon": "assets/ui/skills_draft/ice.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
+  "cooldown": 3.5,
+  "anim": "spell_shoot",
+  "power": 1.3,
+  "speed": 16.0,
+  "range": 22.0,
+  "desc": "Projette une boule de feu qui explose au contact.",
+  "available": true,
+  "also_from_item": "prop_scroll_2"
+ },
+ {
+  "id": "ice",
+  "name": "Givre",
+  "category": "elementaire",
+  "icon": "assets/ui/skills_draft/ice.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "lightning",
+  "name": "Foudre",
+  "category": "elementaire",
+  "icon": "assets/ui/skills_draft/lightning.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "earth",
+  "name": "Terre",
+  "category": "elementaire",
+  "icon": "assets/ui/skills_draft/earth.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "wind",
+  "name": "Vent",
+  "category": "elementaire",
+  "icon": "assets/ui/skills_draft/wind.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "water",
+  "name": "Vague",
+  "category": "elementaire",
+  "icon": "assets/ui/skills_draft/water.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "heal",
+  "name": "Soin",
+  "category": "sacre",
+  "icon": "assets/ui/skills_draft/heal.svg",
+  "status": "step4_gameplay",
+  "width": 512,
+  "height": 512,
+  "kind": "active",
+  "unlock_level": 4,
+  "cost": {
+   "mana": 30
   },
-  {
-    "id": "lightning",
-    "name": "Foudre",
-    "category": "elementaire",
-    "icon": "assets/ui/skills_draft/lightning.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
+  "cooldown": 14.0,
+  "anim": "spell_cast",
+  "heal_ratio": 0.4,
+  "desc": "Prière brève : rend 40 % de la santé.",
+  "available": true
+ },
+ {
+  "id": "holy",
+  "name": "Lumière sacrée",
+  "category": "sacre",
+  "icon": "assets/ui/skills_draft/holy.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "shield",
+  "name": "Protection",
+  "category": "defense",
+  "icon": "assets/ui/skills_draft/shield.svg",
+  "status": "step4_gameplay",
+  "width": 512,
+  "height": 512,
+  "kind": "active",
+  "unlock_level": 3,
+  "cost": {
+   "stamina": 20
   },
-  {
-    "id": "earth",
-    "name": "Terre",
-    "category": "elementaire",
-    "icon": "assets/ui/skills_draft/earth.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
+  "cooldown": 12.0,
+  "anim": "shield_bash",
+  "power": 0.6,
+  "duration": 4.0,
+  "reduction": 0.5,
+  "desc": "Coup de bouclier qui déséquilibre, puis réduit de moitié les dégâts reçus pendant 4 s.",
+  "available": true
+ },
+ {
+  "id": "sword",
+  "name": "Lame spirituelle",
+  "category": "martial",
+  "icon": "assets/ui/skills_draft/sword.svg",
+  "status": "step4_gameplay",
+  "width": 512,
+  "height": 512,
+  "kind": "active",
+  "unlock_level": 2,
+  "cost": {
+   "stamina": 25
   },
-  {
-    "id": "wind",
-    "name": "Vent",
-    "category": "elementaire",
-    "icon": "assets/ui/skills_draft/wind.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
+  "cooldown": 7.0,
+  "anim": "sword_dash",
+  "power": 1.6,
+  "desc": "Bond en avant et taille spectrale : traverse la garde des ennemis alignés.",
+  "available": true
+ },
+ {
+  "id": "bow",
+  "name": "Arc astral",
+  "category": "martial",
+  "icon": "assets/ui/skills_draft/bow.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "dodge",
+  "name": "Esquive",
+  "category": "martial",
+  "icon": "assets/ui/skills_draft/dodge.svg",
+  "status": "step4_gameplay",
+  "width": 512,
+  "height": 512,
+  "kind": "passive",
+  "unlock_level": 6,
+  "effects": {
+   "dodge_cost_mult": 0.7,
+   "iframe_bonus": 0.08
   },
-  {
-    "id": "water",
-    "name": "Vague",
-    "category": "elementaire",
-    "icon": "assets/ui/skills_draft/water.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
+  "desc": "Esquive moins coûteuse et plus sûre.",
+  "available": true
+ },
+ {
+  "id": "shadow",
+  "name": "Ombre",
+  "category": "arcane",
+  "icon": "assets/ui/skills_draft/shadow.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "portal",
+  "name": "Portail",
+  "category": "arcane",
+  "icon": "assets/ui/skills_draft/portal.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "summon",
+  "name": "Invocation",
+  "category": "arcane",
+  "icon": "assets/ui/skills_draft/summon.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "poison",
+  "name": "Poison",
+  "category": "nature",
+  "icon": "assets/ui/skills_draft/poison.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "nature",
+  "name": "Racines",
+  "category": "nature",
+  "icon": "assets/ui/skills_draft/nature.svg",
+  "status": "original_vector_draft_needs_visual_review",
+  "width": 512,
+  "height": 512,
+  "kind": "exceptional",
+  "available": false,
+  "planned_step": 8,
+  "desc": "Pouvoir exceptionnel prévu : non distribué à cette étape."
+ },
+ {
+  "id": "mana",
+  "name": "Concentration",
+  "category": "arcane",
+  "icon": "assets/ui/skills_draft/mana.svg",
+  "status": "step4_gameplay",
+  "width": 512,
+  "height": 512,
+  "kind": "passive",
+  "unlock_level": 7,
+  "effects": {
+   "mana_regen": 3.0
   },
-  {
-    "id": "heal",
-    "name": "Soin",
-    "category": "sacre",
-    "icon": "assets/ui/skills_draft/heal.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "holy",
-    "name": "Lumière sacrée",
-    "category": "sacre",
-    "icon": "assets/ui/skills_draft/holy.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "shield",
-    "name": "Protection",
-    "category": "defense",
-    "icon": "assets/ui/skills_draft/shield.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "sword",
-    "name": "Lame spirituelle",
-    "category": "martial",
-    "icon": "assets/ui/skills_draft/sword.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "bow",
-    "name": "Arc astral",
-    "category": "martial",
-    "icon": "assets/ui/skills_draft/bow.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "dodge",
-    "name": "Esquive",
-    "category": "martial",
-    "icon": "assets/ui/skills_draft/dodge.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "shadow",
-    "name": "Ombre",
-    "category": "arcane",
-    "icon": "assets/ui/skills_draft/shadow.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "portal",
-    "name": "Portail",
-    "category": "arcane",
-    "icon": "assets/ui/skills_draft/portal.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "summon",
-    "name": "Invocation",
-    "category": "arcane",
-    "icon": "assets/ui/skills_draft/summon.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "poison",
-    "name": "Poison",
-    "category": "nature",
-    "icon": "assets/ui/skills_draft/poison.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "nature",
-    "name": "Racines",
-    "category": "nature",
-    "icon": "assets/ui/skills_draft/nature.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  },
-  {
-    "id": "mana",
-    "name": "Concentration",
-    "category": "arcane",
-    "icon": "assets/ui/skills_draft/mana.svg",
-    "status": "original_vector_draft_needs_visual_review",
-    "width": 512,
-    "height": 512
-  }
+  "desc": "Le mana revient plus vite.",
+  "available": true
+ }
 ]

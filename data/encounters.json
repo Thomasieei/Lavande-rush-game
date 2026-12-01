@@ -1,0 +1,16 @@
+[
+ {"id": "enc_wolves_north", "zone": "overworld", "point": "spawn_wolves", "creatures": [["wolf", 4]], "spread": 5.0, "respawn_s": 90},
+ {"id": "enc_wolves_wood", "zone": "overworld", "point": "res_wood_2", "creatures": [["wolf", 2]], "spread": 4.0, "respawn_s": 120, "offset": [6, -8]},
+ {"id": "enc_spiders", "zone": "overworld", "point": "spawn_spiders", "creatures": [["spider", 2]], "spread": 4.0, "respawn_s": 120},
+ {"id": "enc_deer_west", "zone": "overworld", "point": "spawn_deer", "creatures": [["deer", 3]], "spread": 6.0, "respawn_s": 120},
+ {"id": "enc_stags", "zone": "overworld", "point": "spawn_boars", "creatures": [["stag", 1], ["deer", 2]], "spread": 6.0, "respawn_s": 150},
+ {"id": "enc_deer_fields", "zone": "overworld", "point": "spawn_rabbits", "creatures": [["deer", 2]], "spread": 5.0, "respawn_s": 150},
+ {"id": "enc_crypt_guard_1", "zone": "dungeon", "point": "garde_1", "creatures": [["corrupted_guard", 1]], "spread": 0.5},
+ {"id": "enc_crypt_guard_2", "zone": "dungeon", "point": "garde_2", "creatures": [["corrupted_guard", 1]], "spread": 0.5},
+ {"id": "enc_crypt_guard_3", "zone": "dungeon", "point": "garde_3", "creatures": [["undead_villager", 1]], "spread": 0.5},
+ {"id": "enc_ossuary_1", "zone": "dungeon", "point": "ossuaire_1", "creatures": [["undead_villager", 1]], "spread": 0.5},
+ {"id": "enc_ossuary_2", "zone": "dungeon", "point": "ossuaire_2", "creatures": [["undead_villager", 2]], "spread": 2.0},
+ {"id": "enc_ossuary_3", "zone": "dungeon", "point": "ossuaire_3", "creatures": [["corrupted_guard", 1]], "spread": 0.5},
+ {"id": "enc_gallery", "zone": "dungeon", "point": "galerie_1", "creatures": [["undead_villager", 2]], "spread": 1.5},
+ {"id": "enc_guardian", "zone": "dungeon", "point": "gardien", "creatures": [["crypt_guardian", 1]], "spread": 0.0, "unique_flag": "crypt_guardian_defeated"}
+]

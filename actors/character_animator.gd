@@ -25,6 +25,7 @@ var _upper_bones: Array[String] = []
 var _visual: Node3D
 var _last_pos := Vector3.ZERO
 var _shown_speed := 0.0
+var size_scale := 1.0            # personnage agrandi (gardien) : foulée plus longue
 
 func setup(visual: CharacterVisual) -> void:
 	_visual = visual
@@ -54,12 +55,13 @@ func setup(visual: CharacterVisual) -> void:
 		trans.add_input(id)
 		if e.has("native_speed"):
 			native_speed[sid] = float(e.native_speed)
-			root.add_node("ts_" + id, AnimationNodeTimeScale.new())
-			root.connect_node("ts_" + id, 0, "a_" + id)
+		# Vitesse de lecture réglable pour tous les états (cadence de marche, vitesse d'arme).
+		root.add_node("ts_" + id, AnimationNodeTimeScale.new())
+		root.connect_node("ts_" + id, 0, "a_" + id)
 	root.add_node("state", trans)
 	for i in _states.size():
 		var sid := _states[i]
-		root.connect_node("state", i, ("ts_" if native_speed.has(sid) else "a_") + sid)
+		root.connect_node("state", i, "ts_" + sid)
 	# Couche haut du corps (OneShot filtré) pour les actions futures en mouvement.
 	var upper := AnimationNodeOneShot.new()
 	upper.fadein_time = 0.15
@@ -99,7 +101,7 @@ func _process(delta: float) -> void:
 		return  # téléportation
 	_shown_speed = lerpf(_shown_speed, d, 0.5)
 	if native_speed.has(state) and _shown_speed > 0.3:
-		set_play_rate(state, clampf(_shown_speed / float(native_speed[state]), 0.3, 1.6))
+		set_play_rate(state, clampf(_shown_speed / (float(native_speed[state]) * size_scale), 0.3, 1.6))
 
 func has_state(s: StringName) -> bool:
 	return s in _states
@@ -119,8 +121,16 @@ func restart(s: StringName, xfade := 0.12) -> void:
 	travel(s, xfade)
 
 func set_play_rate(s: StringName, rate: float) -> void:
-	if native_speed.has(s):
+	if has_state(s):
 		tree.set("parameters/ts_%s/scale" % s, rate)
+
+## Repositionne l'état courant (attaque commencée en cours de clip : riposte).
+func seek_current(time: float) -> void:
+	if state != &"":
+		state_time = time
+
+## Allures et repos remplaçables (morts-vivants : marche traînante ; combat : garde).
+var locomotion := {&"idle": &"idle", &"walk": &"walk", &"jog": &"jog", &"sprint": &"sprint"}
 
 func is_state_finished(margin := 0.0) -> bool:
 	return state_time >= float(lengths.get(state, 0.0)) - margin
@@ -133,16 +143,20 @@ func update_ground(delta: float, h_speed: float, gait: StringName) -> void:
 		return
 	_idle_timer = 0.0
 	var clip: StringName = gait if native_speed.has(gait) else (&"jog" if h_speed > 2.5 else &"walk")
-	var rate := clampf(h_speed / float(native_speed[clip]), 0.3, 1.6)
+	clip = locomotion.get(clip, clip)
+	var rate := clampf(h_speed / (float(native_speed.get(clip, 1.0)) * size_scale), 0.3, 1.6)
 	set_play_rate(clip, rate)
-	travel(clip, 0.18 if state in [&"walk", &"jog", &"sprint"] else XFADE)
+	travel(clip, 0.18 if state in [&"walk", &"jog", &"sprint", &"zombie_walk"] else XFADE)
 
 func _update_idle(delta: float) -> void:
 	if state in [&"idle_fold_arms", &"idle_look"]:
 		if state_time >= _variant_until:
 			travel(&"idle", 0.5)
 		return
-	travel(&"idle", 0.25)
+	var idle_id: StringName = locomotion.get(&"idle", &"idle")
+	travel(idle_id, 0.25)
+	if idle_id != &"idle":
+		return
 	_idle_timer += delta
 	if _idle_timer >= _next_variant:
 		_idle_timer = 0.0

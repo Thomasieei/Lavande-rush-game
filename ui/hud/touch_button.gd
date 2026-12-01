@@ -12,10 +12,15 @@ var is_pressed := false
 var active := false        # bascule allumée (sprint)
 var dimmed := false        # action indisponible (endurance)
 var fill := 0.0            # 0..1 jauge circulaire optionnelle (endurance du sprint)
+var cooldown := 0.0        # 0..1 part de recharge restante (secteur sombre)
+var badge := ""            # petit compteur (potions)
+var icon_tint := Color.WHITE
+var ring_color := Color(0, 0, 0, 0)   # anneau de couleur (rareté, compétence prête)
+var held := false          # bouton à maintenir (garde)
 var _scale := 1.0
 
 func _init(icon_path: String, r: float) -> void:
-	icon = load(icon_path)
+	icon = load(icon_path) if not icon_path.is_empty() else null
 	radius = r
 	custom_minimum_size = Vector2(r, r) * 2.0
 	size = custom_minimum_size
@@ -50,6 +55,21 @@ func _draw() -> void:
 	if fill > 0.0 and fill < 0.999:
 		draw_arc(c, r + 5.0, -PI * 0.5, -PI * 0.5 + TAU * fill, 64, Color(EternalTheme.GOLD, 0.85), 4.0, true)
 	if icon:
-		var s := r * 1.15
-		var mod := Color(1, 1, 1, 0.35 if dimmed else 1.0)
+		var s := r * (1.15 if icon.get_width() <= 160 else 1.5)
+		var mod := Color(icon_tint, 0.35 if dimmed else icon_tint.a)
 		draw_texture_rect(icon, Rect2(c - Vector2(s, s) * 0.5, Vector2(s, s)), false, mod)
+	if cooldown > 0.001:
+		var pts := PackedVector2Array([c])
+		var steps := 32
+		for i in steps + 1:
+			var a := -PI * 0.5 + TAU * cooldown * float(i) / steps
+			pts.append(c + Vector2(cos(a), sin(a)) * (r - 2.0))
+		draw_colored_polygon(pts, Color(0.02, 0.03, 0.05, 0.62))
+	if ring_color.a > 0.0:
+		draw_arc(c, r + 2.5, 0.0, TAU, 64, ring_color, 2.5, true)
+	if not badge.is_empty():
+		var f := EternalTheme.get_theme().default_font
+		var bp := c + Vector2(r * 0.62, r * 0.62)
+		draw_circle(bp, 13.0, Color(0.08, 0.1, 0.13, 0.95))
+		draw_arc(bp, 13.0, 0, TAU, 24, EternalTheme.GOLD, 1.5, true)
+		draw_string(f, bp + Vector2(-13, 6), badge, HORIZONTAL_ALIGNMENT_CENTER, 26, 15, EternalTheme.LIGHT)

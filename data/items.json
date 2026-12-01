@@ -1,282 +1,968 @@
 [
-  {
-    "id": "weapon_arrow",
-    "model": "assets/equipment/weapons/Arrow.glb",
-    "category": "equipment"
+ {
+  "id": "weapon_arrow",
+  "model": "assets/equipment/weapons/Arrow.glb",
+  "category": "equipment",
+  "type": "ammo",
+  "slot": "",
+  "name": "Flèche",
+  "rarity": "common",
+  "value": 1,
+  "stats": {},
+  "future": true,
+  "desc": "Munition. Le tir à l'arc arrivera avec les métiers de chasseur.",
+  "stack": 99
+ },
+ {
+  "id": "weapon_axe",
+  "model": "assets/equipment/weapons/Axe.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Hache de bûcheron",
+  "rarity": "common",
+  "value": 38,
+  "stats": {
+   "damage": 14,
+   "speed": 0.95,
+   "reach": 1.9,
+   "stamina_mult": 1.05,
+   "poise": 1.2
   },
-  {
-    "id": "weapon_axe",
-    "model": "assets/equipment/weapons/Axe.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "Lourde et franche : coupe bois et os.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_axe_double",
+  "model": "assets/equipment/weapons/Axe_Double.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Hache double",
+  "rarity": "rare",
+  "value": 180,
+  "stats": {
+   "damage": 26,
+   "speed": 0.8,
+   "reach": 2.2,
+   "stamina_mult": 1.35,
+   "poise": 1.8
   },
-  {
-    "id": "weapon_axe_double",
-    "model": "assets/equipment/weapons/Axe_Double.glb",
-    "category": "equipment"
+  "style": "two_hand",
+  "desc": "Arme à deux mains. Chaque coup brise la garde.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_axe_small",
+  "model": "assets/equipment/weapons/Axe_Small.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Hachette",
+  "rarity": "common",
+  "value": 24,
+  "stats": {
+   "damage": 10,
+   "speed": 1.1,
+   "reach": 1.7,
+   "stamina_mult": 0.9,
+   "poise": 0.9
   },
-  {
-    "id": "weapon_axe_small",
-    "model": "assets/equipment/weapons/Axe_Small.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "Légère, rapide, fiable.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_bow_evil",
+  "model": "assets/equipment/weapons/Bow_Evil.glb",
+  "category": "equipment",
+  "type": "ranged",
+  "slot": "",
+  "name": "Arc maudit",
+  "rarity": "epic",
+  "value": 420,
+  "stats": {},
+  "future": true,
+  "desc": "Arc d'os noirci. Tir à l'arc prévu à l'étape 8.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_bow_golden",
+  "model": "assets/equipment/weapons/Bow_Golden.glb",
+  "category": "equipment",
+  "type": "ranged",
+  "slot": "",
+  "name": "Arc doré",
+  "rarity": "rare",
+  "value": 260,
+  "stats": {},
+  "future": true,
+  "desc": "Arc d'apparat. Tir à l'arc prévu à l'étape 8.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_bow_wooden",
+  "model": "assets/equipment/weapons/Bow_Wooden.glb",
+  "category": "equipment",
+  "type": "ranged",
+  "slot": "",
+  "name": "Arc de chasse",
+  "rarity": "common",
+  "value": 40,
+  "stats": {},
+  "future": true,
+  "desc": "Arc simple. Tir à l'arc prévu à l'étape 8.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_bow_wooden2",
+  "model": "assets/equipment/weapons/Bow_Wooden2.glb",
+  "category": "equipment",
+  "type": "ranged",
+  "slot": "",
+  "name": "Arc long",
+  "rarity": "uncommon",
+  "value": 75,
+  "stats": {},
+  "future": true,
+  "desc": "Arc long. Tir à l'arc prévu à l'étape 8.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_claymore",
+  "model": "assets/equipment/weapons/Claymore.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Claymore",
+  "rarity": "rare",
+  "value": 210,
+  "stats": {
+   "damage": 28,
+   "speed": 0.82,
+   "reach": 2.35,
+   "stamina_mult": 1.3,
+   "poise": 1.6
   },
-  {
-    "id": "weapon_bow_evil",
-    "model": "assets/equipment/weapons/Bow_Evil.glb",
-    "category": "equipment"
+  "style": "two_hand",
+  "desc": "Grande épée à deux mains, portée exceptionnelle.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_dagger",
+  "model": "assets/equipment/weapons/Dagger.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Dague",
+  "rarity": "common",
+  "value": 22,
+  "stats": {
+   "damage": 8,
+   "speed": 1.3,
+   "reach": 1.5,
+   "stamina_mult": 0.75,
+   "poise": 0.6
   },
-  {
-    "id": "weapon_bow_golden",
-    "model": "assets/equipment/weapons/Bow_Golden.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "Frappe vite, enchaîne sans fatigue.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_dagger_2",
+  "model": "assets/equipment/weapons/Dagger_2.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Dague effilée",
+  "rarity": "uncommon",
+  "value": 55,
+  "stats": {
+   "damage": 11,
+   "speed": 1.3,
+   "reach": 1.5,
+   "stamina_mult": 0.75,
+   "poise": 0.7
   },
-  {
-    "id": "weapon_bow_wooden",
-    "model": "assets/equipment/weapons/Bow_Wooden.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "Lame fine des voleurs de grand chemin.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_hammer_double",
+  "model": "assets/equipment/weapons/Hammer_Double.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Marteau de guerre",
+  "rarity": "rare",
+  "value": 190,
+  "stats": {
+   "damage": 27,
+   "speed": 0.78,
+   "reach": 2.1,
+   "stamina_mult": 1.4,
+   "poise": 2.0
   },
-  {
-    "id": "weapon_bow_wooden2",
-    "model": "assets/equipment/weapons/Bow_Wooden2.glb",
-    "category": "equipment"
+  "style": "two_hand",
+  "desc": "Écrase les boucliers et les os.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_hammer_small",
+  "model": "assets/equipment/weapons/Hammer_Small.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Masse",
+  "rarity": "uncommon",
+  "value": 60,
+  "stats": {
+   "damage": 15,
+   "speed": 0.95,
+   "reach": 1.8,
+   "stamina_mult": 1.05,
+   "poise": 1.4
   },
-  {
-    "id": "weapon_claymore",
-    "model": "assets/equipment/weapons/Claymore.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "Arme de garde, efficace contre les morts.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_scythe",
+  "model": "assets/equipment/weapons/Scythe.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Faux",
+  "rarity": "uncommon",
+  "value": 70,
+  "stats": {
+   "damage": 20,
+   "speed": 0.85,
+   "reach": 2.4,
+   "stamina_mult": 1.2,
+   "poise": 1.1
   },
-  {
-    "id": "weapon_dagger",
-    "model": "assets/equipment/weapons/Dagger.glb",
-    "category": "equipment"
+  "style": "two_hand",
+  "desc": "Outil des champs devenu arme : grande portée.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_shield_celtic_golden",
+  "model": "assets/equipment/weapons/Shield_Celtic_Golden.glb",
+  "category": "equipment",
+  "type": "shield",
+  "slot": "offhand",
+  "name": "Bouclier du gardien",
+  "rarity": "epic",
+  "value": 380,
+  "stats": {
+   "block": 0.85
   },
-  {
-    "id": "weapon_dagger_2",
-    "model": "assets/equipment/weapons/Dagger_2.glb",
-    "category": "equipment"
+  "desc": "Orné d'or celtique. Repousse presque tout.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_shield_heater",
+  "model": "assets/equipment/weapons/Shield_Heater.glb",
+  "category": "equipment",
+  "type": "shield",
+  "slot": "offhand",
+  "name": "Écu de chevalier",
+  "rarity": "uncommon",
+  "value": 85,
+  "stats": {
+   "block": 0.65
   },
-  {
-    "id": "weapon_hammer_double",
-    "model": "assets/equipment/weapons/Hammer_Double.glb",
-    "category": "equipment"
+  "desc": "Écu triangulaire de la garde.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_shield_heater_2",
+  "model": "assets/equipment/weapons/Shield_Heater_2.glb",
+  "category": "equipment",
+  "type": "shield",
+  "slot": "offhand",
+  "name": "Écu renforcé",
+  "rarity": "rare",
+  "value": 150,
+  "stats": {
+   "block": 0.72
   },
-  {
-    "id": "weapon_hammer_small",
-    "model": "assets/equipment/weapons/Hammer_Small.glb",
-    "category": "equipment"
+  "desc": "Écu cerclé de fer.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_shield_round",
+  "model": "assets/equipment/weapons/Shield_Round.glb",
+  "category": "equipment",
+  "type": "shield",
+  "slot": "offhand",
+  "name": "Rondache",
+  "rarity": "common",
+  "value": 35,
+  "stats": {
+   "block": 0.55
   },
-  {
-    "id": "weapon_scythe",
-    "model": "assets/equipment/weapons/Scythe.glb",
-    "category": "equipment"
+  "desc": "Bouclier rond en bois cerclé.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_shield_round_2",
+  "model": "assets/equipment/weapons/Shield_Round_2.glb",
+  "category": "equipment",
+  "type": "shield",
+  "slot": "offhand",
+  "name": "Rondache cloutée",
+  "rarity": "uncommon",
+  "value": 70,
+  "stats": {
+   "block": 0.6
   },
-  {
-    "id": "weapon_shield_celtic_golden",
-    "model": "assets/equipment/weapons/Shield_Celtic_Golden.glb",
-    "category": "equipment"
+  "desc": "Rondache renforcée de clous.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_spear",
+  "model": "assets/equipment/weapons/Spear.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Lance",
+  "rarity": "uncommon",
+  "value": 65,
+  "stats": {
+   "damage": 16,
+   "speed": 0.95,
+   "reach": 2.6,
+   "stamina_mult": 1.0,
+   "poise": 1.0
   },
-  {
-    "id": "weapon_shield_heater",
-    "model": "assets/equipment/weapons/Shield_Heater.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "Tient les bêtes à distance.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_sword",
+  "model": "assets/equipment/weapons/Sword.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Épée d'acier",
+  "rarity": "common",
+  "value": 60,
+  "stats": {
+   "damage": 15,
+   "speed": 1.0,
+   "reach": 1.95,
+   "stamina_mult": 1.0,
+   "poise": 1.0
   },
-  {
-    "id": "weapon_shield_heater_2",
-    "model": "assets/equipment/weapons/Shield_Heater_2.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "L'arme des aventuriers de la guilde.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_sword_2",
+  "model": "assets/equipment/weapons/Sword_2.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Épée de garde",
+  "rarity": "uncommon",
+  "value": 110,
+  "stats": {
+   "damage": 18,
+   "speed": 1.0,
+   "reach": 2.0,
+   "stamina_mult": 1.0,
+   "poise": 1.1
   },
-  {
-    "id": "weapon_shield_round",
-    "model": "assets/equipment/weapons/Shield_Round.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "Forgée pour la garde du bourg.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_sword_big",
+  "model": "assets/equipment/weapons/Sword_Big.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Espadon",
+  "rarity": "rare",
+  "value": 220,
+  "stats": {
+   "damage": 27,
+   "speed": 0.82,
+   "reach": 2.3,
+   "stamina_mult": 1.3,
+   "poise": 1.6
   },
-  {
-    "id": "weapon_shield_round_2",
-    "model": "assets/equipment/weapons/Shield_Round_2.glb",
-    "category": "equipment"
+  "style": "two_hand",
+  "desc": "Lame large à deux mains.",
+  "stack": 1
+ },
+ {
+  "id": "weapon_sword_golden",
+  "model": "assets/equipment/weapons/Sword_Golden.glb",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Lame du gardien",
+  "rarity": "epic",
+  "value": 520,
+  "stats": {
+   "damage": 24,
+   "speed": 1.05,
+   "reach": 2.05,
+   "stamina_mult": 0.95,
+   "poise": 1.3
   },
-  {
-    "id": "weapon_spear",
-    "model": "assets/equipment/weapons/Spear.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "Arrachée au gardien de la crypte. Sa garde brille encore.",
+  "stack": 1
+ },
+ {
+  "id": "prop_anvil",
+  "model": "assets/props/Exports/glTF/Anvil.gltf",
+  "category": "items",
+  "type": "world_object",
+  "name": "Enclume",
+  "rarity": "common",
+  "value": 0,
+  "desc": "Équipement de forge.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_axe_bronze",
+  "model": "assets/props/Exports/glTF/Axe_Bronze.gltf",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Hache de bronze",
+  "rarity": "common",
+  "value": 18,
+  "stats": {
+   "damage": 11,
+   "speed": 0.95,
+   "reach": 1.85,
+   "stamina_mult": 1.0,
+   "poise": 1.1
   },
-  {
-    "id": "weapon_sword",
-    "model": "assets/equipment/weapons/Sword.glb",
-    "category": "equipment"
+  "style": "one_hand",
+  "desc": "Vieille hache de bronze.",
+  "stack": 1
+ },
+ {
+  "id": "prop_bag",
+  "model": "assets/props/Exports/glTF/Bag.gltf",
+  "category": "items",
+  "type": "valuable",
+  "name": "Sac de grain",
+  "rarity": "common",
+  "value": 6,
+  "desc": "Se vend à l'épicerie.",
+  "stack": 99
+ },
+ {
+  "id": "prop_barrel",
+  "model": "assets/props/Exports/glTF/Barrel.gltf",
+  "category": "items",
+  "type": "world_object",
+  "name": "Tonneau",
+  "rarity": "common",
+  "value": 0,
+  "desc": "Décor.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_barrel_apples",
+  "model": "assets/props/Exports/glTF/Barrel_Apples.gltf",
+  "category": "items",
+  "type": "world_object",
+  "name": "Tonneau de pommes",
+  "rarity": "common",
+  "value": 0,
+  "desc": "Décor.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_book_5",
+  "model": "assets/props/Exports/glTF/Book_5.gltf",
+  "category": "items",
+  "type": "valuable",
+  "name": "Chronique du bourg",
+  "rarity": "uncommon",
+  "value": 30,
+  "desc": "Histoire des fondateurs. Les érudits la rachètent.",
+  "stack": 99
+ },
+ {
+  "id": "prop_book_7",
+  "model": "assets/props/Exports/glTF/Book_7.gltf",
+  "category": "items",
+  "type": "valuable",
+  "name": "Grimoire usé",
+  "rarity": "rare",
+  "value": 70,
+  "desc": "Notes d'un mage disparu.",
+  "stack": 99
+ },
+ {
+  "id": "prop_book_simplified_single",
+  "model": "assets/props/Exports/glTF/Book_Simplified_Single.gltf",
+  "category": "items",
+  "type": "valuable",
+  "name": "Carnet",
+  "rarity": "common",
+  "value": 8,
+  "desc": "Carnet de comptes.",
+  "stack": 99
+ },
+ {
+  "id": "prop_bottle_1",
+  "model": "assets/props/Exports/glTF/Bottle_1.gltf",
+  "category": "items",
+  "type": "consumable",
+  "name": "Eau de source",
+  "rarity": "common",
+  "value": 4,
+  "desc": "Rend un peu d'endurance.",
+  "use": {
+   "stamina": 40
   },
-  {
-    "id": "weapon_sword_2",
-    "model": "assets/equipment/weapons/Sword_2.glb",
-    "category": "equipment"
+  "stack": 1
+ },
+ {
+  "id": "prop_bucket_metal",
+  "model": "assets/props/Exports/glTF/Bucket_Metal.gltf",
+  "category": "items",
+  "type": "world_object",
+  "name": "Seau en métal",
+  "rarity": "common",
+  "value": 0,
+  "desc": "Décor.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_bucket_wooden_1",
+  "model": "assets/props/Exports/glTF/Bucket_Wooden_1.gltf",
+  "category": "items",
+  "type": "world_object",
+  "name": "Seau en bois",
+  "rarity": "common",
+  "value": 0,
+  "desc": "Décor.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_carrot",
+  "model": "assets/props/Exports/glTF/Carrot.gltf",
+  "category": "items",
+  "type": "consumable",
+  "name": "Carotte",
+  "rarity": "common",
+  "value": 2,
+  "desc": "Rend un peu de santé.",
+  "use": {
+   "health": 12
   },
-  {
-    "id": "weapon_sword_big",
-    "model": "assets/equipment/weapons/Sword_Big.glb",
-    "category": "equipment"
+  "stack": 20
+ },
+ {
+  "id": "prop_chalice",
+  "model": "assets/props/Exports/glTF/Chalice.gltf",
+  "category": "items",
+  "type": "valuable",
+  "name": "Calice d'argent",
+  "rarity": "rare",
+  "value": 90,
+  "desc": "Objet de culte, de grande valeur.",
+  "stack": 99
+ },
+ {
+  "id": "prop_chest_wood",
+  "model": "assets/props/Exports/glTF/Chest_Wood.gltf",
+  "category": "items",
+  "type": "world_object",
+  "name": "Coffre",
+  "rarity": "common",
+  "value": 0,
+  "desc": "Décor.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_coin",
+  "model": "assets/props/Exports/glTF/Coin.gltf",
+  "category": "items",
+  "type": "currency",
+  "name": "Pièce",
+  "rarity": "common",
+  "value": 1,
+  "desc": "Monnaie du bourg.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_coin_pile",
+  "model": "assets/props/Exports/glTF/Coin_Pile.gltf",
+  "category": "items",
+  "type": "currency",
+  "name": "Tas de pièces",
+  "rarity": "common",
+  "value": 25,
+  "desc": "Converti en pièces au ramassage.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_crate_wooden",
+  "model": "assets/props/Exports/glTF/Crate_Wooden.gltf",
+  "category": "items",
+  "type": "world_object",
+  "name": "Caisse",
+  "rarity": "common",
+  "value": 0,
+  "desc": "Décor.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_key_gold",
+  "model": "assets/props/Exports/glTF/Key_Gold.gltf",
+  "category": "items",
+  "type": "quest",
+  "name": "Clé du trésor",
+  "rarity": "epic",
+  "value": 0,
+  "desc": "Laissée par le gardien. Ouvre le coffre de la crypte.",
+  "quest": true,
+  "stack": 1
+ },
+ {
+  "id": "prop_key_metal",
+  "model": "assets/props/Exports/glTF/Key_Metal.gltf",
+  "category": "items",
+  "type": "quest",
+  "name": "Clé de fer",
+  "rarity": "uncommon",
+  "value": 0,
+  "desc": "Clé confiée par la guilde.",
+  "quest": true,
+  "stack": 1
+ },
+ {
+  "id": "prop_mug",
+  "model": "assets/props/Exports/glTF/Mug.gltf",
+  "category": "items",
+  "type": "consumable",
+  "name": "Chope de bière",
+  "rarity": "common",
+  "value": 5,
+  "desc": "Réchauffe : santé et endurance.",
+  "use": {
+   "health": 15,
+   "stamina": 25
   },
-  {
-    "id": "weapon_sword_golden",
-    "model": "assets/equipment/weapons/Sword_Golden.glb",
-    "category": "equipment"
+  "stack": 1
+ },
+ {
+  "id": "prop_pickaxe_bronze",
+  "model": "assets/props/Exports/glTF/Pickaxe_Bronze.gltf",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Pioche",
+  "rarity": "common",
+  "value": 16,
+  "stats": {
+   "damage": 9,
+   "speed": 0.9,
+   "reach": 1.85,
+   "stamina_mult": 1.1,
+   "poise": 1.0
   },
-  {
-    "id": "prop_anvil",
-    "model": "assets/props/Exports/glTF/Anvil.gltf",
-    "category": "items"
+  "style": "one_hand",
+  "desc": "Outil de mineur, arme de fortune.",
+  "stack": 1
+ },
+ {
+  "id": "prop_potion_1",
+  "model": "assets/props/Exports/glTF/Potion_1.gltf",
+  "category": "items",
+  "type": "consumable",
+  "name": "Potion de soin",
+  "rarity": "uncommon",
+  "value": 30,
+  "desc": "Rend 60 points de santé.",
+  "use": {
+   "health": 60
   },
-  {
-    "id": "prop_axe_bronze",
-    "model": "assets/props/Exports/glTF/Axe_Bronze.gltf",
-    "category": "items"
+  "stack": 10
+ },
+ {
+  "id": "prop_potion_2",
+  "model": "assets/props/Exports/glTF/Potion_2.gltf",
+  "category": "items",
+  "type": "consumable",
+  "name": "Potion de mana",
+  "rarity": "uncommon",
+  "value": 30,
+  "desc": "Rend 50 points de mana.",
+  "use": {
+   "mana": 50
   },
-  {
-    "id": "prop_bag",
-    "model": "assets/props/Exports/glTF/Bag.gltf",
-    "category": "items"
+  "stack": 10
+ },
+ {
+  "id": "prop_potion_4",
+  "model": "assets/props/Exports/glTF/Potion_4.gltf",
+  "category": "items",
+  "type": "consumable",
+  "name": "Élixir d'endurance",
+  "rarity": "uncommon",
+  "value": 25,
+  "desc": "Rend toute l'endurance.",
+  "use": {
+   "stamina": 999
   },
-  {
-    "id": "prop_barrel",
-    "model": "assets/props/Exports/glTF/Barrel.gltf",
-    "category": "items"
+  "stack": 10
+ },
+ {
+  "id": "prop_pouch_large",
+  "model": "assets/props/Exports/glTF/Pouch_Large.gltf",
+  "category": "items",
+  "type": "valuable",
+  "name": "Bourse",
+  "rarity": "uncommon",
+  "value": 40,
+  "desc": "Bourse bien remplie.",
+  "stack": 99
+ },
+ {
+  "id": "prop_rope_1",
+  "model": "assets/props/Exports/glTF/Rope_1.gltf",
+  "category": "items",
+  "type": "material",
+  "name": "Corde",
+  "rarity": "common",
+  "value": 4,
+  "desc": "Toujours utile.",
+  "stack": 99
+ },
+ {
+  "id": "prop_scroll_1",
+  "model": "assets/props/Exports/glTF/Scroll_1.gltf",
+  "category": "items",
+  "type": "quest",
+  "name": "Contrat de la guilde",
+  "rarity": "uncommon",
+  "value": 0,
+  "desc": "Mission signée par la maîtresse de guilde.",
+  "quest": true,
+  "stack": 1
+ },
+ {
+  "id": "prop_scroll_2",
+  "model": "assets/props/Exports/glTF/Scroll_2.gltf",
+  "category": "items",
+  "type": "skill_book",
+  "name": "Parchemin de flamme",
+  "rarity": "rare",
+  "value": 120,
+  "desc": "Enseigne la compétence Flamme.",
+  "teaches": "fire",
+  "stack": 1
+ },
+ {
+  "id": "prop_shield_wooden",
+  "model": "assets/props/Exports/glTF/Shield_Wooden.gltf",
+  "category": "equipment",
+  "type": "shield",
+  "slot": "offhand",
+  "name": "Bouclier de bois",
+  "rarity": "common",
+  "value": 12,
+  "stats": {
+   "block": 0.45
   },
-  {
-    "id": "prop_barrel_apples",
-    "model": "assets/props/Exports/glTF/Barrel_Apples.gltf",
-    "category": "items"
+  "desc": "Bouclier d'entraînement en planches.",
+  "stack": 1
+ },
+ {
+  "id": "prop_sword_bronze",
+  "model": "assets/props/Exports/glTF/Sword_Bronze.gltf",
+  "category": "equipment",
+  "type": "weapon",
+  "slot": "weapon",
+  "name": "Épée de bronze",
+  "rarity": "common",
+  "value": 20,
+  "stats": {
+   "damage": 11,
+   "speed": 1.0,
+   "reach": 1.9,
+   "stamina_mult": 1.0,
+   "poise": 0.9
   },
-  {
-    "id": "prop_book_5",
-    "model": "assets/props/Exports/glTF/Book_5.gltf",
-    "category": "items"
+  "style": "one_hand",
+  "desc": "Épée d'entraînement de la guilde.",
+  "stack": 1
+ },
+ {
+  "id": "prop_torch_metal",
+  "model": "assets/props/Exports/glTF/Torch_Metal.gltf",
+  "category": "items",
+  "type": "world_object",
+  "name": "Torche",
+  "rarity": "common",
+  "value": 0,
+  "desc": "Décor.",
+  "obtainable": false,
+  "stack": 1
+ },
+ {
+  "id": "prop_whetstone",
+  "model": "assets/props/Exports/glTF/Whetstone.gltf",
+  "category": "items",
+  "type": "material",
+  "name": "Pierre à aiguiser",
+  "rarity": "common",
+  "value": 6,
+  "desc": "Servira à l'entretien des armes.",
+  "stack": 99
+ },
+ {
+  "id": "loot_bone",
+  "model": "assets/props/rpg/Bone.glb",
+  "category": "items",
+  "type": "material",
+  "name": "Os ancien",
+  "rarity": "common",
+  "value": 3,
+  "desc": "Reste d'un mort sans repos.",
+  "stack": 99
+ },
+ {
+  "id": "loot_skull",
+  "model": "assets/props/rpg/Skull.glb",
+  "category": "items",
+  "type": "material",
+  "name": "Crâne",
+  "rarity": "uncommon",
+  "value": 12,
+  "desc": "Les érudits en paient un bon prix.",
+  "stack": 99
+ },
+ {
+  "id": "loot_crystal",
+  "model": "assets/props/rpg/Crystal1.glb",
+  "category": "items",
+  "type": "valuable",
+  "name": "Cristal d'ombre",
+  "rarity": "rare",
+  "value": 60,
+  "desc": "Cristal né dans les profondeurs de la crypte.",
+  "stack": 99
+ },
+ {
+  "id": "loot_gold_ingots",
+  "model": "assets/props/rpg/Gold_Ingots.glb",
+  "category": "items",
+  "type": "valuable",
+  "name": "Lingots d'or",
+  "rarity": "rare",
+  "value": 150,
+  "desc": "Trésor du gardien.",
+  "stack": 99
+ },
+ {
+  "id": "ring_guardian",
+  "model": "assets/props/rpg/Ring1.glb",
+  "category": "equipment",
+  "type": "accessory",
+  "slot": "accessory",
+  "name": "Anneau du gardien",
+  "rarity": "epic",
+  "value": 300,
+  "stats": {
+   "max_health": 25,
+   "power": 4
   },
-  {
-    "id": "prop_book_7",
-    "model": "assets/props/Exports/glTF/Book_7.gltf",
-    "category": "items"
+  "desc": "Lié au gardien vaincu : santé et puissance accrues.",
+  "stack": 1
+ },
+ {
+  "id": "amulet_wanderer",
+  "model": "assets/props/rpg/Necklace1.glb",
+  "category": "equipment",
+  "type": "accessory",
+  "slot": "accessory",
+  "name": "Amulette du voyageur",
+  "rarity": "uncommon",
+  "value": 90,
+  "stats": {
+   "max_stamina": 20,
+   "stamina_regen": 4
   },
-  {
-    "id": "prop_book_simplified_single",
-    "model": "assets/props/Exports/glTF/Book_Simplified_Single.gltf",
-    "category": "items"
+  "desc": "Récompense de la guilde pour la chasse aux loups.",
+  "stack": 1
+ },
+ {
+  "id": "relic_guardian_crown",
+  "model": "assets/props/rpg/Crown.glb",
+  "category": "items",
+  "type": "quest",
+  "name": "Couronne du gardien",
+  "rarity": "epic",
+  "value": 0,
+  "desc": "Preuve de la chute du gardien. La guilde l'attend.",
+  "quest": true,
+  "stack": 1
+ },
+ {
+  "id": "quest_parchment_map",
+  "model": "assets/props/rpg/Parchment.glb",
+  "category": "items",
+  "type": "quest",
+  "name": "Carte de la crypte",
+  "rarity": "uncommon",
+  "value": 0,
+  "desc": "Plan griffonné de la crypte.",
+  "quest": true,
+  "stack": 1
+ },
+ {
+  "id": "res_herb",
+  "model": "assets/nature/glTF/Flower_4_Single.gltf",
+  "category": "items",
+  "type": "material",
+  "name": "Herbe de soin",
+  "rarity": "common",
+  "value": 4,
+  "desc": "Fleur des lisières, base des potions de la guérisseuse.",
+  "stack": 20
+ },
+ {
+  "id": "res_mushroom",
+  "model": "assets/nature/glTF/Mushroom_Common.gltf",
+  "category": "items",
+  "type": "consumable",
+  "name": "Champignon des bois",
+  "rarity": "common",
+  "value": 3,
+  "desc": "Comestible une fois cuit... ou presque.",
+  "use": {
+   "health": 8
   },
-  {
-    "id": "prop_bottle_1",
-    "model": "assets/props/Exports/glTF/Bottle_1.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_bucket_metal",
-    "model": "assets/props/Exports/glTF/Bucket_Metal.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_bucket_wooden_1",
-    "model": "assets/props/Exports/glTF/Bucket_Wooden_1.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_carrot",
-    "model": "assets/props/Exports/glTF/Carrot.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_chalice",
-    "model": "assets/props/Exports/glTF/Chalice.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_chest_wood",
-    "model": "assets/props/Exports/glTF/Chest_Wood.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_coin",
-    "model": "assets/props/Exports/glTF/Coin.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_coin_pile",
-    "model": "assets/props/Exports/glTF/Coin_Pile.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_crate_wooden",
-    "model": "assets/props/Exports/glTF/Crate_Wooden.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_key_gold",
-    "model": "assets/props/Exports/glTF/Key_Gold.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_key_metal",
-    "model": "assets/props/Exports/glTF/Key_Metal.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_mug",
-    "model": "assets/props/Exports/glTF/Mug.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_pickaxe_bronze",
-    "model": "assets/props/Exports/glTF/Pickaxe_Bronze.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_potion_1",
-    "model": "assets/props/Exports/glTF/Potion_1.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_potion_2",
-    "model": "assets/props/Exports/glTF/Potion_2.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_potion_4",
-    "model": "assets/props/Exports/glTF/Potion_4.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_pouch_large",
-    "model": "assets/props/Exports/glTF/Pouch_Large.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_rope_1",
-    "model": "assets/props/Exports/glTF/Rope_1.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_scroll_1",
-    "model": "assets/props/Exports/glTF/Scroll_1.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_scroll_2",
-    "model": "assets/props/Exports/glTF/Scroll_2.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_shield_wooden",
-    "model": "assets/props/Exports/glTF/Shield_Wooden.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_sword_bronze",
-    "model": "assets/props/Exports/glTF/Sword_Bronze.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_torch_metal",
-    "model": "assets/props/Exports/glTF/Torch_Metal.gltf",
-    "category": "items"
-  },
-  {
-    "id": "prop_whetstone",
-    "model": "assets/props/Exports/glTF/Whetstone.gltf",
-    "category": "items"
-  }
+  "stack": 20
+ }
 ]

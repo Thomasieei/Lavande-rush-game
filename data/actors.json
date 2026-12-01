@@ -154,5 +154,356 @@
    "capsule_radius": 0.32,
    "capsule_height": 1.78
   }
+ },
+ {
+  "id": "npc_aldra",
+  "appearance": {
+   "body": "female",
+   "hair": "hair_buns",
+   "facial_hair": "",
+   "hair_color": "#7a3d22"
+  },
+  "equipment": {
+   "outfit": "outfit_ranger"
+  },
+  "stats": {
+   "max_health": 100,
+   "max_stamina": 100,
+   "max_mana": 50,
+   "stamina_regen": 22.0,
+   "stamina_regen_delay": 0.9,
+   "sprint_cost": 16.0,
+   "jump_cost": 8.0,
+   "dodge_cost": 22.0
+  },
+  "movement": {
+   "walk_speed": 0.975,
+   "jog_speed": 5.357,
+   "sprint_speed": 8.25,
+   "walk_threshold": 0.55,
+   "acceleration": 22.0,
+   "deceleration": 26.0,
+   "air_control": 0.35,
+   "turn_speed_deg": 720.0,
+   "jump_height": 1.15,
+   "step_height": 0.35,
+   "max_slope_deg": 46.0,
+   "coyote_time": 0.12,
+   "jump_buffer": 0.15,
+   "capsule_radius": 0.32,
+   "capsule_height": 1.78
+  }
+ },
+ {
+  "id": "npc_mireille",
+  "appearance": {
+   "body": "female",
+   "hair": "hair_long",
+   "facial_hair": "",
+   "hair_color": "#c9b07a"
+  },
+  "equipment": {
+   "outfit": "outfit_peasant"
+  },
+  "stats": {
+   "max_health": 100,
+   "max_stamina": 100,
+   "max_mana": 50,
+   "stamina_regen": 22.0,
+   "stamina_regen_delay": 0.9,
+   "sprint_cost": 16.0,
+   "jump_cost": 8.0,
+   "dodge_cost": 22.0
+  },
+  "movement": {
+   "walk_speed": 0.975,
+   "jog_speed": 5.357,
+   "sprint_speed": 8.25,
+   "walk_threshold": 0.55,
+   "acceleration": 22.0,
+   "deceleration": 26.0,
+   "air_control": 0.35,
+   "turn_speed_deg": 720.0,
+   "jump_height": 1.15,
+   "step_height": 0.35,
+   "max_slope_deg": 46.0,
+   "coyote_time": 0.12,
+   "jump_buffer": 0.15,
+   "capsule_radius": 0.32,
+   "capsule_height": 1.78
+  }
+ },
+ {
+  "id": "npc_gunnar",
+  "appearance": {
+   "body": "male",
+   "hair": "hair_buzzed",
+   "facial_hair": "beard_full",
+   "hair_color": "#2a1a12"
+  },
+  "equipment": {
+   "outfit": "outfit_peasant"
+  },
+  "stats": {
+   "max_health": 100,
+   "max_stamina": 100,
+   "max_mana": 50,
+   "stamina_regen": 22.0,
+   "stamina_regen_delay": 0.9,
+   "sprint_cost": 16.0,
+   "jump_cost": 8.0,
+   "dodge_cost": 22.0
+  },
+  "movement": {
+   "walk_speed": 0.975,
+   "jog_speed": 5.357,
+   "sprint_speed": 8.25,
+   "walk_threshold": 0.55,
+   "acceleration": 22.0,
+   "deceleration": 26.0,
+   "air_control": 0.35,
+   "turn_speed_deg": 720.0,
+   "jump_height": 1.15,
+   "step_height": 0.35,
+   "max_slope_deg": 46.0,
+   "coyote_time": 0.12,
+   "jump_buffer": 0.15,
+   "capsule_radius": 0.32,
+   "capsule_height": 1.78
+  }
+ },
+ {
+  "id": "npc_bertin",
+  "appearance": {
+   "body": "male",
+   "hair": "hair_simple_parted",
+   "facial_hair": "beard_full",
+   "hair_color": "#8a6a4a"
+  },
+  "equipment": {
+   "outfit": "outfit_peasant"
+  },
+  "stats": {
+   "max_health": 100,
+   "max_stamina": 100,
+   "max_mana": 50,
+   "stamina_regen": 22.0,
+   "stamina_regen_delay": 0.9,
+   "sprint_cost": 16.0,
+   "jump_cost": 8.0,
+   "dodge_cost": 22.0
+  },
+  "movement": {
+   "walk_speed": 0.975,
+   "jog_speed": 5.357,
+   "sprint_speed": 8.25,
+   "walk_threshold": 0.55,
+   "acceleration": 22.0,
+   "deceleration": 26.0,
+   "air_control": 0.35,
+   "turn_speed_deg": 720.0,
+   "jump_height": 1.15,
+   "step_height": 0.35,
+   "max_slope_deg": 46.0,
+   "coyote_time": 0.12,
+   "jump_buffer": 0.15,
+   "capsule_radius": 0.32,
+   "capsule_height": 1.78
+  }
+ },
+ {
+  "id": "npc_odile",
+  "appearance": {
+   "body": "female",
+   "hair": "hair_buzzed_female",
+   "facial_hair": "",
+   "hair_color": "#3a2416"
+  },
+  "equipment": {
+   "outfit": "outfit_peasant"
+  },
+  "stats": {
+   "max_health": 100,
+   "max_stamina": 100,
+   "max_mana": 50,
+   "stamina_regen": 22.0,
+   "stamina_regen_delay": 0.9,
+   "sprint_cost": 16.0,
+   "jump_cost": 8.0,
+   "dodge_cost": 22.0
+  },
+  "movement": {
+   "walk_speed": 0.975,
+   "jog_speed": 5.357,
+   "sprint_speed": 8.25,
+   "walk_threshold": 0.55,
+   "acceleration": 22.0,
+   "deceleration": 26.0,
+   "air_control": 0.35,
+   "turn_speed_deg": 720.0,
+   "jump_height": 1.15,
+   "step_height": 0.35,
+   "max_slope_deg": 46.0,
+   "coyote_time": 0.12,
+   "jump_buffer": 0.15,
+   "capsule_radius": 0.32,
+   "capsule_height": 1.78
+  }
+ },
+ {
+  "id": "npc_corbin",
+  "appearance": {
+   "body": "male",
+   "hair": "hair_buzzed",
+   "facial_hair": "",
+   "hair_color": "#4a4038"
+  },
+  "equipment": {
+   "outfit": "outfit_ranger"
+  },
+  "stats": {
+   "max_health": 100,
+   "max_stamina": 100,
+   "max_mana": 50,
+   "stamina_regen": 22.0,
+   "stamina_regen_delay": 0.9,
+   "sprint_cost": 16.0,
+   "jump_cost": 8.0,
+   "dodge_cost": 22.0
+  },
+  "movement": {
+   "walk_speed": 0.975,
+   "jog_speed": 5.357,
+   "sprint_speed": 8.25,
+   "walk_threshold": 0.55,
+   "acceleration": 22.0,
+   "deceleration": 26.0,
+   "air_control": 0.35,
+   "turn_speed_deg": 720.0,
+   "jump_height": 1.15,
+   "step_height": 0.35,
+   "max_slope_deg": 46.0,
+   "coyote_time": 0.12,
+   "jump_buffer": 0.15,
+   "capsule_radius": 0.32,
+   "capsule_height": 1.78
+  }
+ },
+ {
+  "id": "undead_villager",
+  "appearance": {
+   "body": "male",
+   "hair": "hair_long",
+   "facial_hair": "",
+   "hair_color": "#55554a"
+  },
+  "equipment": {
+   "outfit": "outfit_peasant"
+  },
+  "stats": {
+   "max_health": 60,
+   "max_stamina": 100,
+   "max_mana": 0,
+   "stamina_regen": 22.0,
+   "stamina_regen_delay": 0.9,
+   "sprint_cost": 16.0,
+   "jump_cost": 8.0,
+   "dodge_cost": 22.0
+  },
+  "movement": {
+   "walk_speed": 0.94,
+   "jog_speed": 0.94,
+   "sprint_speed": 0.94,
+   "walk_threshold": 0.55,
+   "acceleration": 10,
+   "deceleration": 26.0,
+   "air_control": 0.35,
+   "turn_speed_deg": 300,
+   "jump_height": 1.15,
+   "step_height": 0.35,
+   "max_slope_deg": 46.0,
+   "coyote_time": 0.12,
+   "jump_buffer": 0.15,
+   "capsule_radius": 0.32,
+   "capsule_height": 1.78
+  }
+ },
+ {
+  "id": "corrupted_guard",
+  "appearance": {
+   "body": "male",
+   "hair": "",
+   "facial_hair": "",
+   "hair_color": "#222222"
+  },
+  "equipment": {
+   "outfit": "outfit_ranger"
+  },
+  "stats": {
+   "max_health": 95,
+   "max_stamina": 100,
+   "max_mana": 0,
+   "stamina_regen": 22.0,
+   "stamina_regen_delay": 0.9,
+   "sprint_cost": 16.0,
+   "jump_cost": 8.0,
+   "dodge_cost": 22.0
+  },
+  "movement": {
+   "walk_speed": 0.975,
+   "jog_speed": 4.2,
+   "sprint_speed": 8.25,
+   "walk_threshold": 0.55,
+   "acceleration": 22.0,
+   "deceleration": 26.0,
+   "air_control": 0.35,
+   "turn_speed_deg": 420,
+   "jump_height": 1.15,
+   "step_height": 0.35,
+   "max_slope_deg": 46.0,
+   "coyote_time": 0.12,
+   "jump_buffer": 0.15,
+   "capsule_radius": 0.32,
+   "capsule_height": 1.78
+  }
+ },
+ {
+  "id": "crypt_guardian",
+  "appearance": {
+   "body": "male",
+   "hair": "",
+   "facial_hair": "",
+   "hair_color": "#111111"
+  },
+  "equipment": {
+   "outfit": "outfit_ranger"
+  },
+  "stats": {
+   "max_health": 900,
+   "max_stamina": 100,
+   "max_mana": 0,
+   "stamina_regen": 22.0,
+   "stamina_regen_delay": 0.9,
+   "sprint_cost": 16.0,
+   "jump_cost": 8.0,
+   "dodge_cost": 22.0
+  },
+  "movement": {
+   "walk_speed": 1.6,
+   "jog_speed": 3.6,
+   "sprint_speed": 8.25,
+   "walk_threshold": 0.55,
+   "acceleration": 22.0,
+   "deceleration": 26.0,
+   "air_control": 0.35,
+   "turn_speed_deg": 200,
+   "jump_height": 1.15,
+   "step_height": 0.5,
+   "max_slope_deg": 46.0,
+   "coyote_time": 0.12,
+   "jump_buffer": 0.15,
+   "capsule_radius": 0.55,
+   "capsule_height": 2.9
+  }
  }
 ]

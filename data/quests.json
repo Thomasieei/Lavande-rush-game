@@ -1,0 +1,29 @@
+[
+ {"id": "q_registration", "name": "Un nom sur le registre", "giver": "npc_guildmaster", "turn_in": "npc_guildmaster", "requires": [],
+  "summary": "Se présenter à la maîtresse de guilde pour devenir aventurier.",
+  "objectives": [{"id": "talk", "kind": "talk", "target": "npc_guildmaster", "count": 1, "text": "Parler à Aldra, à la guilde"}],
+  "reward": {"items": {"prop_sword_bronze": 1, "prop_shield_wooden": 1, "prop_potion_1": 2}, "coins": 15, "xp": 40},
+  "auto_complete": true},
+ {"id": "q_herbs", "name": "Herbes de la lisière", "giver": "npc_healer", "turn_in": "npc_healer", "requires": ["q_registration"],
+  "summary": "Mireille manque d'herbes de soin. Elles poussent au bord des bois, au nord-ouest et près de l'étang.",
+  "objectives": [{"id": "herbs", "kind": "collect", "target": "res_herb", "count": 4, "text": "Cueillir des herbes de soin", "consume": true}],
+  "reward": {"items": {"prop_potion_1": 3}, "coins": 25, "xp": 70}},
+ {"id": "q_wolves", "name": "Les loups de la lisière", "giver": "npc_guildmaster", "turn_in": "npc_guildmaster", "requires": ["q_registration"],
+  "summary": "Une meute rôde au nord du bourg et attaque les bûcherons. Repoussez-la.",
+  "objectives": [{"id": "wolves", "kind": "kill", "target": "wolf", "count": 4, "text": "Vaincre des loups"}],
+  "reward": {"items": {"amulet_wanderer": 1}, "coins": 60, "xp": 160}},
+ {"id": "q_explore", "name": "Les yeux du sergent", "giver": "npc_guard", "turn_in": "npc_guard", "requires": ["q_registration"],
+  "summary": "Le sergent Corbin veut des nouvelles des environs : le cercle de pierres, l'étang et la porte de la crypte.",
+  "objectives": [
+   {"id": "stones", "kind": "reach", "target": "rest_stone_circle", "count": 1, "text": "Visiter le cercle de pierres"},
+   {"id": "pond", "kind": "reach", "target": "rest_pond", "count": 1, "text": "Visiter l'étang"},
+   {"id": "gate", "kind": "reach", "target": "dungeon_return", "count": 1, "text": "Trouver la porte de la crypte"}],
+  "reward": {"items": {"quest_parchment_map": 1, "prop_potion_4": 1}, "coins": 30, "xp": 110}},
+ {"id": "q_crypt", "name": "Le gardien de la crypte", "giver": "npc_guildmaster", "turn_in": "npc_guildmaster", "requires": ["q_registration"],
+  "summary": "Quelque chose garde la crypte sous la falaise. Descendez, vainquez le gardien et rapportez une preuve à la guilde.",
+  "objectives": [
+   {"id": "enter", "kind": "reach", "target": "entrance", "count": 1, "text": "Entrer dans la crypte"},
+   {"id": "boss", "kind": "kill", "target": "crypt_guardian", "count": 1, "text": "Vaincre le gardien"},
+   {"id": "crown", "kind": "deliver", "target": "relic_guardian_crown", "count": 1, "text": "Rapporter la couronne à Aldra"}],
+  "reward": {"coins": 250, "xp": 450, "items": {"prop_potion_1": 2}}}
+]

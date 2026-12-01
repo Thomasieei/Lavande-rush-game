@@ -12,16 +12,18 @@ var region: Dictionary = {}
 var zone_id := ""
 var zone: Node3D
 var player: Player
-var _status: Label
-var _zone_label: Label
 var _switching := false
 var _last_safe := Vector3.ZERO
 var _safe_timer := 0.0
 var _music: AudioStreamPlayer
+var director: EncounterDirector
+var population: WorldPopulation
+var ambience: AmbienceDirector
 
 func _ready() -> void:
 	if not SaveService.has_active_game():
 		SaveService.new_game(0)  # lancement direct de la scène depuis l'éditeur
+	RPG.bind_save()
 	var p: Dictionary = SaveService.data.player
 	region = GameData.get_entry(&"regions", str(p.region_id))
 	_apply_quality(Settings.quality)
@@ -39,8 +41,9 @@ func _ready() -> void:
 	_last_safe = player.global_position
 	EventBus.quality_changed.connect(_apply_quality)
 	EventBus.save_completed.connect(_on_saved)
-	EventBus.save_failed.connect(func(_s, reason): _status.text = "Échec : " + reason)
+	EventBus.save_failed.connect(func(_s, reason): if rpg_hud: rpg_hud.notify("Échec de la sauvegarde : " + reason, "warning"))
 	EventBus.save_preparing.connect(func(): SaveService.data.player.zone_id = zone_id)
+	EventBus.player_respawned.connect(_on_player_respawned)
 	_build_hud()
 
 func _apply_quality(_tier: StringName) -> void:
@@ -60,16 +63,63 @@ func _load_zone(id: String) -> void:
 	add_child(zone)
 	move_child(zone, 0)
 	_canonical_points(zone)
+	_populate.call_deferred(id)
 	# Lumière et ciel : les zones intérieures (donjon) fournissent leur propre éclairage.
 	var interior := zone.has_meta("interior") and bool(zone.get_meta("interior"))
 	sun.visible = not interior
+	_character_fill(interior)
 	$WorldEnvironment.environment = load("res://world/environment/dungeon_environment.tres") if interior and ResourceLoader.exists("res://world/environment/dungeon_environment.tres") else load("res://world/environment/default_environment.tres")
 	for portal in zone.find_children("*", "Area3D", true, false):
 		if portal.has_signal("travel_requested"):
 			portal.travel_requested.connect(request_zone)
-	if _zone_label:
-		_zone_label.text = _zone_title()
+	if rpg_hud:
+		rpg_hud.show_zone(_zone_title())
 	_play_music(str(info.get("music", "")))
+
+## Lumière d'appoint des personnages : directionnelle sans ombre, venant de la caméra,
+## n'éclairant que la couche des personnages (visages et tenues lisibles à contre-jour et en
+## intérieur) ; aucun coût sur le décor.
+var _fill: DirectionalLight3D
+
+func _character_fill(interior: bool) -> void:
+	if _fill == null:
+		_fill = DirectionalLight3D.new()
+		_fill.name = "CharacterFill"
+		_fill.shadow_enabled = false
+		_fill.light_cull_mask = CharacterVisual.CHARACTER_LAYER
+		add_child(_fill)
+	_fill.light_color = Color(1.0, 0.86, 0.7) if interior else Color(0.85, 0.9, 1.0)
+	_fill.light_energy = 0.55 if interior else 0.4
+
+func _process(_delta: float) -> void:
+	if _fill and player and player.camera_rig:
+		var cam: Camera3D = player.camera_rig.camera
+		# Légèrement au-dessus et sur le côté de la caméra.
+		_fill.global_transform = Transform3D(cam.global_transform.basis * Basis(Vector3.UP, 0.35) * Basis(Vector3.RIGHT, -0.35), cam.global_position)
+
+## Créatures, habitants, cueillette, coffre et sons d'ambiance de la zone.
+func _populate(id: String) -> void:
+	for n in [director, population, ambience]:
+		if is_instance_valid(n):
+			n.queue_free()
+	director = EncounterDirector.new()
+	director.name = "Encounters"
+	add_child(director)
+	director.setup(self, zone, id)
+	population = WorldPopulation.new()
+	population.name = "Population"
+	add_child(population)
+	population.setup(self, id)
+	ambience = AmbienceDirector.new()
+	ambience.name = "Ambience"
+	add_child(ambience)
+	ambience.setup(self, zone, id)
+
+## Réapparition après une défaite : point sûr de la zone (entrée de la crypte, place du bourg).
+func _on_player_respawned() -> void:
+	var sp := "entrance" if zone_id == "dungeon" else "player_start"
+	_spawn_at(sp)
+	_last_safe = player.global_position
 
 ## Points des bâtiments : les prefabs portent des IDs locaux (« entrance »...) ; dans la zone,
 ## ils deviennent « <région>:<lot>:<point> », IDs stables tirés du plan validé.
@@ -147,50 +197,29 @@ func _physics_process(delta: float) -> void:
 func _zone_title() -> String:
 	return "%s · %s" % [region.get("name", ""), {"overworld": "le bourg et ses environs", "dungeon": "la crypte"}.get(zone_id, zone_id)]
 
-# --- HUD -----------------------------------------------------------------------------
+# --- HUD ---------------------------------------------------------------------------
+
+var rpg_hud: RpgHud
+var menus: GameMenus
 
 func _build_hud() -> void:
-	var hud := CanvasLayer.new()
-	add_child(hud)
-	var root := Control.new()
-	root.theme = EternalTheme.get_theme()
-	root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	root.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	hud.add_child(root)
-	var info := VBoxContainer.new()
-	info.position = Vector2(28, 22)
-	root.add_child(info)
-	_zone_label = Label.new()
-	_zone_label.text = _zone_title()
-	_zone_label.add_theme_font_override("font", EternalTheme.title_font(600))
-	_zone_label.add_theme_font_size_override("font_size", 24)
-	_zone_label.add_theme_color_override("font_color", EternalTheme.GOLD)
-	_zone_label.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.7))
-	info.add_child(_zone_label)
-	_status = Label.new()
-	_status.add_theme_font_size_override("font_size", 15)
-	_status.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.7))
-	info.add_child(_status)
-	var buttons := HBoxContainer.new()
-	buttons.add_theme_constant_override("separation", 12)
-	buttons.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
-	buttons.offset_left = -400
-	buttons.offset_top = 22
-	buttons.offset_right = -28
-	buttons.alignment = BoxContainer.ALIGNMENT_END
-	root.add_child(buttons)
-	for pair in [["Sauvegarder", _on_save_pressed], ["Menu", _to_title]]:
-		var b := Button.new()
-		b.text = pair[0]
-		b.custom_minimum_size = Vector2(170, EternalTheme.TOUCH_MIN)
-		b.pressed.connect(pair[1])
-		buttons.add_child(b)
+	rpg_hud = RpgHud.new()
+	rpg_hud.name = "RpgHud"
+	add_child(rpg_hud)
+	rpg_hud.setup(self, player)
+	menus = GameMenus.new()
+	menus.name = "Menus"
+	add_child(menus)
+	menus.setup(self, player, rpg_hud)
+	rpg_hud.show_zone(_zone_title())
+	EventBus.player_died.connect(func(): rpg_hud.notify("Vous êtes à terre...", "warning"))
 
 func _on_save_pressed() -> void:
 	SaveService.save_current()
 
 func _on_saved(slot: int, _ok: bool) -> void:
-	_status.text = "Sauvegardé · emplacement %d · %.1f ms" % [slot + 1, SaveService.last_save_ms]
+	if rpg_hud:
+		rpg_hud.notify("Partie sauvegardée", "info")
 
 func _to_title() -> void:
 	SaveService.save_current()
@@ -198,5 +227,10 @@ func _to_title() -> void:
 	SceneRouter.goto(TITLE_SCENE)
 
 func handle_back() -> bool:
-	_to_title()
+	# Retour Android : ferme l'écran ouvert, sinon ouvre la pause (jamais de sortie brutale).
+	if menus and menus.is_open():
+		menus.current.queue_free()
+		menus._closed()
+	elif menus:
+		menus.open_pause()
 	return true

@@ -1,0 +1,43 @@
+{
+ "name": "Quaternius — Ultimate RPG Pack (sélection)",
+ "author": "Quaternius",
+ "license": "CC0-1.0",
+ "upstream": "https://quaternius.com/packs/ultimaterpg.html",
+ "verified_against": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/rpg_items_pack (LICENSES.md : CC0-1.0)",
+ "reason": "Étape 4 : butin des morts-vivants (os, crâne), gemme, récompenses du gardien (anneau, amulette, couronne), lingots, parchemin de quête. Seuls les 8 modèles utilisés sont copiés.",
+ "transformations": "aucune",
+ "files": [
+  {
+   "file": "Bone.glb",
+   "sha256": "390d953550c2cc3fabe1cecd88b8e8dd803bdaa51e2d1fe6be609fef1beb2b35"
+  },
+  {
+   "file": "Crown.glb",
+   "sha256": "615e631235ef61af91a14131f537640111018e0f445211fba8f2a4fefc336e9d"
+  },
+  {
+   "file": "Crystal1.glb",
+   "sha256": "9858671248a3b70bd953074b4596ad49d4fa62ec58bad5d7644d096693ce01c8"
+  },
+  {
+   "file": "Gold_Ingots.glb",
+   "sha256": "fea904965ac800dde95a79dc5de4c5c4bf8f6532f21ea515e6d87c76cb3e4bb4"
+  },
+  {
+   "file": "Necklace1.glb",
+   "sha256": "37312414537eb4ae36e9db05e7928f83af99d8bbb24335944fc5568802d6c4fb"
+  },
+  {
+   "file": "Parchment.glb",
+   "sha256": "b6a9af0edf312acd17bd44fec9665a8906f4cee394885f113073ec72b111f4b5"
+  },
+  {
+   "file": "Ring1.glb",
+   "sha256": "c8c0413e14d5a137eb6da8eb7ecd74c1903fc649745d3ce604bdb981b417bfa4"
+  },
+  {
+   "file": "Skull.glb",
+   "sha256": "5e29b14ddb0c3aeb48a68645b5395e10930e2d065c81caed97304d7fa85f9dfe"
+  }
+ ]
+}

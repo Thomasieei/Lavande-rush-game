@@ -1,0 +1,55 @@
+{
+ "note": "Prise en main des objets tenus (repère de l'os hand_r / hand_l). Calée par captures (tools/capture_combat.gd). scale : les armes Quaternius du pack Modular Weapons sont en centimètres.",
+ "_weapon_glb": {
+  "rot": [
+   90,
+   0,
+   0
+  ],
+  "pos": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0
+ },
+ "_weapon_gltf": {
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "pos": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0
+ },
+ "_shield_glb": {
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "pos": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0
+ },
+ "_shield_gltf": {
+  "rot": [
+   0,
+   0,
+   0
+  ],
+  "pos": [
+   0,
+   0,
+   0
+  ],
+  "scale": 1.0
+ }
+}

@@ -7,6 +7,7 @@ extends Node3D
 
 signal rebuilt
 
+const CHARACTER_LAYER := 1 << 1
 const SOCKETS := {&"hand_r": "hand_r", &"hand_l": "hand_l", &"back": "spine_03", &"head": "Head"}
 
 var body := "male"
@@ -93,6 +94,61 @@ func _create_rig(base_path: String) -> void:
 		skeleton.add_child(att)
 		sockets[socket_name] = att
 
+## Objets tenus (arme en main droite, bouclier en main gauche) : modèle réel de l'objet,
+## mis à l'échelle et orienté selon data/weapon_grips.json (calé en capture).
+var held: Dictionary = {}      # socket -> Node3D
+static var _grips: Dictionary = {}
+
+func set_held(socket: StringName, item_id: String) -> void:
+	if held.has(socket) and is_instance_valid(held[socket]):
+		held[socket].queue_free()
+	held.erase(socket)
+	if item_id.is_empty() or not sockets.has(socket):
+		return
+	var item := GameData.get_entry(&"items", item_id)
+	if item.is_empty():
+		return
+	if _grips.is_empty():
+		_grips = JSON.parse_string(FileAccess.get_file_as_string("res://data/weapon_grips.json"))
+	var model := (load("res://" + str(item.model)) as PackedScene).instantiate() as Node3D
+	var kind := "shield" if str(item.get("type", "")) == "shield" else "weapon"
+	var g: Dictionary = _grips.get(item_id, _grips.get("_" + kind + "_" + str(item.model).get_extension(), _grips.get("_" + kind, {})))
+	var holder := Node3D.new()
+	holder.name = "Held_" + String(socket)
+	var rot: Array = g.get("rot", [0, 0, 0])
+	var pos: Array = g.get("pos", [0, 0, 0])
+	holder.transform = Transform3D(Basis.from_euler(Vector3(deg_to_rad(rot[0]), deg_to_rad(rot[1]), deg_to_rad(rot[2]))), Vector3(pos[0], pos[1], pos[2]))
+	holder.scale = Vector3.ONE * float(g.get("scale", 1.0))
+	holder.add_child(model)
+	for mi in model.find_children("*", "MeshInstance3D", true, false):
+		(mi as MeshInstance3D).gi_mode = GeometryInstance3D.GI_MODE_DISABLED
+	(sockets[socket] as Node3D).add_child(holder)
+	held[socket] = holder
+	# Échelle réelle : la plus grande dimension de l'objet ramenée à sa taille cible (m),
+	# indépendamment des unités du fichier et de l'échelle du squelette.
+	var target := float(g.get("length", item.get("length", _default_length(item))))
+	if target > 0.0 and is_inside_tree():
+		var box := AABB()
+		var first := true
+		for mi in model.find_children("*", "MeshInstance3D", true, false):
+			var b: AABB = (mi as MeshInstance3D).global_transform * (mi as MeshInstance3D).get_aabb()
+			box = b if first else box.merge(b)
+			first = false
+		var cur := maxf(box.size.x, maxf(box.size.y, box.size.z))
+		if cur > 0.001:
+			holder.scale *= target / cur
+
+static func _default_length(item: Dictionary) -> float:
+	var m := str(item.model).get_file().get_basename().to_lower()
+	if str(item.get("type", "")) == "shield":
+		return 0.62 if m.contains("round") else 0.8
+	for pair in [["claymore", 1.5], ["sword_big", 1.35], ["sword_golden", 1.1], ["sword", 1.0], ["dagger", 0.45],
+			["axe_double", 1.15], ["axe_small", 0.55], ["axe", 0.8], ["hammer_double", 1.15], ["hammer", 0.75],
+			["spear", 2.0], ["scythe", 1.6], ["pickaxe", 0.85]]:
+		if m.contains(pair[0]):
+			return pair[1]
+	return 0.9
+
 func _replace(category: StringName, path: String) -> void:
 	for mi in _parts.get(category, []):
 		mi.queue_free()
@@ -109,5 +165,6 @@ func _replace(category: StringName, path: String) -> void:
 		mi.skin = skin
 		mi.skeleton = NodePath("..")
 		mi.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
+		mi.layers = 1 | CHARACTER_LAYER   # lumière d'appoint des personnages (couche 2 seulement)
 		_parts[category].append(mi)
 	src.free()

@@ -1,0 +1,27 @@
+{
+ "name": "Quaternius — Animated Knight Pack (casques et épaulières seulement)",
+ "author": "Quaternius",
+ "license": "CC0-1.0",
+ "upstream": "https://quaternius.com/packs/knightcharacter.html",
+ "verified_against": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/single_knight_pack (LICENSES.md : CC0-1.0)",
+ "inspection": "Étape 4 : importé dans Godot 4.7.2, rig et clips listés, taille et vitesses mesurées par tools/analyze_creature.gd, testé en capture près du joueur.",
+ "transformations": "aucune sur le fichier ; échelle et boucles réglées dans data/creatures.json",
+ "files": [
+  {
+   "file": "Helmet1.glb",
+   "sha256": "4ced9cee6ac296d6765484d5e652f899678a36d7c0df9d86cd798076b1b86ff7"
+  },
+  {
+   "file": "Helmet2.glb",
+   "sha256": "2ed9db5510254cec06b5f5a2cb958692e4a8cb59fd8fc01d110cafa87539dba4"
+  },
+  {
+   "file": "Helmet3.glb",
+   "sha256": "b8e8ad38e47ea4662379c1075bd212ceb94cf7b3ac544cc031f775be388e8fbc"
+  },
+  {
+   "file": "ShoulderPads.glb",
+   "sha256": "407e3f439cfd8ac71a1603f68daaf61ef4178c740b233dee89b0b2994abcf014"
+  }
+ ]
+}

@@ -18,6 +18,8 @@ EventBus="*res://core/event_bus.gd"
 Settings="*res://core/settings_service.gd"
 GameData="*res://core/game_data.gd"
 SaveService="*res://core/save_service.gd"
+RPG="*res://core/rpg_service.gd"
+Quests="*res://core/quest_service.gd"
 SceneRouter="*res://core/scene_router.gd"
 PerfMonitor="*res://core/perf_monitor.gd"
 

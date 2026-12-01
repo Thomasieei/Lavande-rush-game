@@ -82,6 +82,18 @@ func _update_camera(delta: float, snap: bool) -> void:
 	current_distance = minf(current_distance, zoom)
 	global_position = _pivot
 	camera.global_transform = Transform3D(rot, _pivot + back * maxf(current_distance, 0.3))
+	# Secousse d'impact : petite, amortie, décalage latéral/vertical seulement (jamais dans un mur).
+	if _shake > 0.001:
+		_shake_t += delta * 38.0
+		var off := Vector3(sin(_shake_t * 1.3), cos(_shake_t * 1.7), 0.0) * _shake
+		camera.position += camera.transform.basis * off * 0.5
+		_shake = move_toward(_shake, 0.0, delta * 0.9)
+
+var _shake := 0.0
+var _shake_t := 0.0
+
+func shake(amount: float) -> void:
+	_shake = clampf(maxf(_shake, amount), 0.0, 0.3)
 
 ## Le pivot (épaules) peut se retrouver dans un mur ou un plafond bas : on le ramène
 ## sur la ligne libre qui part du centre du corps (toujours dégagé, dans la capsule).

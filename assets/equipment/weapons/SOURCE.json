@@ -1,0 +1,107 @@
+{
+ "name": "Quaternius — Modular Weapons Pack (Low Poly Medieval Weapons)",
+ "author": "Quaternius",
+ "license": "CC0-1.0",
+ "upstream": "https://quaternius.com/packs/medievalweapons.html",
+ "verified_against": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/medieval_weapons_pack (LICENSES.md : CC0-1.0, vérifié le 2026-10-10 contre quaternius.com)",
+ "verification": "Empreintes SHA-256 identiques octet pour octet aux 24 fichiers du miroir (2026-12-01, Claude). Provenance établie : REQ-004 résolue sans remplacement.",
+ "transformations": "aucune (fichiers d'origine)",
+ "files": [
+  {
+   "file": "Arrow.glb",
+   "sha256": "f9a2bef6b536abd78a3fac5cc768fbded5e6c431811f774e35e262be7018e7db"
+  },
+  {
+   "file": "Axe.glb",
+   "sha256": "6bf561bb3d4c1d1cfbc32d925f2afb47fa06b1ddabe180426d4cc4d3cfd12ee1"
+  },
+  {
+   "file": "Axe_Double.glb",
+   "sha256": "932421cd009c116bd97c9b97f6fde87631a879975f8370d43b25054d4e771458"
+  },
+  {
+   "file": "Axe_Small.glb",
+   "sha256": "62a45672638b821ffc1a9398a4954be3c1a84c891efc35fbf4d166c7fd175f81"
+  },
+  {
+   "file": "Bow_Evil.glb",
+   "sha256": "7406211a4acbf2663816f63fac396bee1c51457fc1829ba0c3631eca43008127"
+  },
+  {
+   "file": "Bow_Golden.glb",
+   "sha256": "e20a1ffe6ee31e69c50cebe87f9bf9b4c5e84a9e28f24505075a1a38267b06a3"
+  },
+  {
+   "file": "Bow_Wooden.glb",
+   "sha256": "70b781f976324b3f698cca5c6406e67c90ab44a9d1dfa80929f0dd3b56f2e26b"
+  },
+  {
+   "file": "Bow_Wooden2.glb",
+   "sha256": "1d20495bc81ac76cac03e7da08695fab81b374c17370da4ec8e51bbe3668ee5d"
+  },
+  {
+   "file": "Claymore.glb",
+   "sha256": "a3ea019a6ac39dfdffd90f115e480122deffea802a120a5a842c165085f5be89"
+  },
+  {
+   "file": "Dagger.glb",
+   "sha256": "7b9a26d5c5b1f267669c476cbd801af5ff10cede7610cbee28994efe3d254266"
+  },
+  {
+   "file": "Dagger_2.glb",
+   "sha256": "d3f6af0b5b7192cbaf785cabce58df68d85166470ce9616f87f166980f064068"
+  },
+  {
+   "file": "Hammer_Double.glb",
+   "sha256": "5ebe511952f2f7806cce9f2e586742c6744b140f008b37c57bf1b723c04809cc"
+  },
+  {
+   "file": "Hammer_Small.glb",
+   "sha256": "aa313ac5b683dee8f75fbfd4f391ad44b762ce1c8598808cae9b22f601340d3c"
+  },
+  {
+   "file": "Scythe.glb",
+   "sha256": "e3c710901b23224e5dd7b6555e40d2c3e6f044f1c67e5cd0afe66549408a198b"
+  },
+  {
+   "file": "Shield_Celtic_Golden.glb",
+   "sha256": "189ae922fd481230b35042676a6b4a081fc078fc2ddebcf0b0094374b87af236"
+  },
+  {
+   "file": "Shield_Heater.glb",
+   "sha256": "457649d10c3e29555814ee796a6aa90f2a8f5bab33240ffd23f327de32c6ebe3"
+  },
+  {
+   "file": "Shield_Heater_2.glb",
+   "sha256": "0421c6a6bcca2cdd5a18f72f6436e5679a423744979c6019b60bb3139347180f"
+  },
+  {
+   "file": "Shield_Round.glb",
+   "sha256": "562d6101149ff5fe33cbb46e3ea2dd91542421da89ab9a41e9ab9a0dde5fc3ca"
+  },
+  {
+   "file": "Shield_Round_2.glb",
+   "sha256": "d84f41cd0eb8dd77089b82fdf5a9ee3b6ced7d0e8e0ee05711113d2ccd640c39"
+  },
+  {
+   "file": "Spear.glb",
+   "sha256": "782d0df743960a7e5151e646be151272a30d3ed3698af4b7d1b713c41cc445f0"
+  },
+  {
+   "file": "Sword.glb",
+   "sha256": "c70d6eb917b8a740727e238e28b8c7d1a87dd1ee47d77faf6e5b78227039f28c"
+  },
+  {
+   "file": "Sword_2.glb",
+   "sha256": "eb3e9037c0579e2f05662442da58b8998541f6b07c460182930fe3dab8dbbccd"
+  },
+  {
+   "file": "Sword_Big.glb",
+   "sha256": "2cc50215b851e80821559e76ba7b1d459dfa3fe59a4c9f3bedb61b330f14c222"
+  },
+  {
+   "file": "Sword_Golden.glb",
+   "sha256": "5d49392aa725967e36accaddac4740183a092570efc6977db280b884cd607269"
+  }
+ ]
+}

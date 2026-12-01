@@ -1,0 +1,15 @@
+{
+ "name": "Quaternius — Ultimate Animated Animal Pack",
+ "author": "Quaternius",
+ "license": "CC0-1.0",
+ "upstream": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+ "verified_against": "https://github.com/trebeljahr/quaternius-showcase/tree/main/public/glb/animals_pack (LICENSES.md : CC0-1.0)",
+ "inspection": "Étape 4 : importé dans Godot 4.7.2, rig et clips listés, taille et vitesses mesurées par tools/analyze_creature.gd, testé en capture près du joueur.",
+ "transformations": "aucune sur le fichier ; échelle et boucles réglées dans data/creatures.json",
+ "files": [
+  {
+   "file": "Stag.glb",
+   "sha256": "34818768f3e9298c9580ea79bfca2b79854a36877888a5e1e5df374b015f9e89"
+  }
+ ]
+}

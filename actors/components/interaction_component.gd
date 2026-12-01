@@ -41,7 +41,7 @@ func _physics_process(_delta: float) -> void:
 func interact() -> bool:
 	if focus == null or not focus.can_interact(motor):
 		return false
-	if not motor.start_action(focus.action_anim, focus.global_position):
+	if not focus.action_anim.is_empty() and not motor.start_action(focus.action_anim, focus.global_position):
 		return false
 	focus.interact(motor)
 	return true

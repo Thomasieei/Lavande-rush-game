@@ -1,0 +1,17 @@
+{
+ "author": "ETERNAL (synthèse originale, tools/synth_audio.py)",
+ "license": "Œuvre originale du projet ETERNAL",
+ "method": "Synthèse numérique reproductible (graine 20261201) : bruits filtrés, oscillateurs, réverbération par convolution. Aucun enregistrement tiers.",
+ "format": "OGG Vorbis 44,1 kHz",
+ "files": [
+  "crypt.ogg",
+  "fire.ogg",
+  "forest.ogg",
+  "forge.ogg",
+  "fountain.ogg",
+  "stream.ogg",
+  "tavern.ogg",
+  "village.ogg"
+ ],
+ "note": "À remplacer par des enregistrements CC0 vérifiés quand ils seront livrés (REQ-002/007)."
+}

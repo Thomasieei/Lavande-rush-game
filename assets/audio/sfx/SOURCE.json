@@ -1,0 +1,23 @@
+{
+ "author": "ETERNAL (synthèse originale, tools/synth_audio.py)",
+ "license": "Œuvre originale du projet ETERNAL",
+ "method": "Synthèse numérique reproductible (graine 20261201) : bruits filtrés, oscillateurs, réverbération par convolution. Aucun enregistrement tiers.",
+ "format": "OGG Vorbis 44,1 kHz",
+ "files": [
+  "boss_roar.ogg",
+  "fire_cast.ogg",
+  "fire_explode.ogg",
+  "growl.ogg",
+  "heal.ogg",
+  "level_up.ogg",
+  "quest.ogg",
+  "reward.ogg",
+  "shockwave.ogg",
+  "whimper.ogg",
+  "whoosh_1.ogg",
+  "whoosh_2.ogg",
+  "whoosh_3.ogg",
+  "whoosh_heavy.ogg"
+ ],
+ "note": "À remplacer par des enregistrements CC0 vérifiés quand ils seront livrés (REQ-002/007)."
+}

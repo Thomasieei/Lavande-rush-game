@@ -11,7 +11,7 @@ signal landed(fall_time: float)
 signal dodged
 signal action_started(anim_id: String)
 
-enum Mode { GROUND, AIR, DODGE, ACTION }
+enum Mode { GROUND, AIR, DODGE, ACTION, ATTACK, HURT, BLOCK, CAST, DEAD }
 
 const GRAVITY := 18.0
 const FALL_MULTIPLIER := 1.15
@@ -30,6 +30,9 @@ var animator: CharacterAnimator
 var stats: StatsComponent
 var foot_ik: FootIK
 var equipment: EquipmentComponent
+var combat: CombatBody            # null pour les acteurs non combattants
+var combatant: Combatant
+var dodge_cost_mult := 1.0
 
 var _coyote := 0.0
 var _jump_buffer := 0.0
@@ -91,6 +94,19 @@ func setup_actor(id: String, appearance_override := {}, equipment_override := {}
 	add_child(foot_ik)
 	foot_ik.setup(self)
 
+## Rend l'acteur combattant : encaissement (Combatant) et actions (CombatBody).
+func setup_combat(faction: StringName) -> void:
+	combatant = Combatant.new()
+	combatant.name = "Combatant"
+	add_child(combatant)
+	combatant.setup(self, stats, faction)
+	combatant.radius = float(move_def.capsule_radius)
+	combatant.height = float(move_def.capsule_height)
+	combat = CombatBody.new()
+	combat.name = "CombatBody"
+	add_child(combat)
+	combat.setup(self, combatant)
+
 func _on_equipped(slot: StringName, item_id: String) -> void:
 	if slot == &"outfit":
 		visual.set_outfit(item_id)
@@ -104,11 +120,17 @@ func _physics_process(delta: float) -> void:
 	intent.jump = false
 	var want_dodge: bool = intent.dodge
 	intent.dodge = false
+	# L'esquive interrompt la garde et la fin d'une attaque (fenêtre d'annulation).
+	if want_dodge and combat and mode in [Mode.BLOCK, Mode.ATTACK] and on_floor:
+		if mode == Mode.BLOCK or combat.t >= float(combat.def.get("cancel", 9.0)) or combat._recovering:
+			combat.interrupt()
 	match mode:
 		Mode.DODGE:
 			_process_dodge(delta)
 		Mode.ACTION:
 			_process_action(delta, on_floor)
+		Mode.ATTACK, Mode.HURT, Mode.BLOCK, Mode.CAST, Mode.DEAD:
+			combat.process(delta)
 		_:
 			if want_dodge and on_floor and _can_dodge():
 				_start_dodge()
@@ -253,7 +275,7 @@ func _update_visual_offset(delta: float) -> void:
 # --- Esquive -----------------------------------------------------------------
 
 func _can_dodge() -> bool:
-	return not _dodge_curve.is_empty() and stats.spend(&"stamina", stats.value("dodge_cost"))
+	return not _dodge_curve.is_empty() and stats.spend(&"stamina", stats.value("dodge_cost") * dodge_cost_mult)
 
 func _start_dodge() -> void:
 	var move: Vector3 = intent.move
@@ -264,6 +286,8 @@ func _start_dodge() -> void:
 	mode = Mode.DODGE
 	_mode_time = 0.0
 	animator.restart(&"dodge_roll", 0.08)
+	if combatant:
+		combatant.dodge_since = Combatant.clock()
 	dodged.emit()
 
 func _process_dodge(delta: float) -> void:

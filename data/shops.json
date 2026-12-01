@@ -1,0 +1,11 @@
+[
+ {"id": "shop_smith", "name": "Forge de Gunnar", "npc": "npc_smith", "buys": ["weapon", "shield", "material"],
+  "stock": [["weapon_sword", 2], ["weapon_axe", 2], ["weapon_axe_small", 2], ["weapon_dagger", 2], ["weapon_hammer_small", 1], ["weapon_spear", 1],
+            ["weapon_sword_2", 1], ["weapon_shield_round", 2], ["weapon_shield_heater", 1], ["weapon_claymore", 1], ["prop_whetstone", 5]]},
+ {"id": "shop_healer", "name": "Remèdes de Mireille", "npc": "npc_healer", "buys": ["material", "consumable"],
+  "stock": [["prop_potion_1", 10], ["prop_potion_2", 6], ["prop_potion_4", 6], ["prop_scroll_2", 1]]},
+ {"id": "shop_inn", "name": "Auberge du Bourg", "npc": "npc_innkeeper", "buys": ["consumable"],
+  "stock": [["prop_mug", 20], ["prop_carrot", 20], ["prop_bottle_1", 20]]},
+ {"id": "shop_market", "name": "Étal d'Odile", "npc": "npc_merchant", "buys": ["valuable", "material", "consumable", "weapon", "shield", "accessory"],
+  "stock": [["prop_rope_1", 5], ["prop_bag", 5], ["prop_book_5", 1], ["prop_potion_1", 4]]}
+]

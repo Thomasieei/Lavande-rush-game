@@ -11,6 +11,16 @@ const JUMP := &"jump"
 const SPRINT := &"sprint"
 const DODGE := &"dodge"
 const INTERACT := &"interact"
+const ATTACK := &"attack"
+const HEAVY := &"attack_heavy"
+const BLOCK := &"block"
+const SKILL_1 := &"skill_1"
+const SKILL_2 := &"skill_2"
+const SKILL_3 := &"skill_3"
+const LOCK_ON := &"lock_on"
+const POTION := &"potion"
+const INVENTORY := &"inventory"
+const JOURNAL := &"journal"
 
 static func ensure() -> void:
 	_add(MOVE_LEFT, [KEY_A, KEY_Q, KEY_LEFT], [[JOY_AXIS_LEFT_X, -1.0]])
@@ -21,6 +31,16 @@ static func ensure() -> void:
 	_add(SPRINT, [KEY_SHIFT], [], [JOY_BUTTON_LEFT_STICK])
 	_add(DODGE, [KEY_CTRL, KEY_C], [], [JOY_BUTTON_B])
 	_add(INTERACT, [KEY_E, KEY_F], [], [JOY_BUTTON_X])
+	_add(ATTACK, [KEY_J], [], [JOY_BUTTON_RIGHT_SHOULDER])
+	_add(HEAVY, [KEY_K], [], [JOY_BUTTON_Y])
+	_add(BLOCK, [KEY_L], [], [JOY_BUTTON_LEFT_SHOULDER])
+	_add(SKILL_1, [KEY_1], [], [])
+	_add(SKILL_2, [KEY_2], [], [])
+	_add(SKILL_3, [KEY_3], [], [])
+	_add(LOCK_ON, [KEY_TAB], [], [JOY_BUTTON_RIGHT_STICK])
+	_add(POTION, [KEY_H], [], [JOY_BUTTON_DPAD_UP])
+	_add(INVENTORY, [KEY_I], [], [JOY_BUTTON_BACK])
+	_add(JOURNAL, [KEY_U], [], [])
 
 static func _add(action: StringName, keys: Array, axes: Array, buttons: Array = []) -> void:
 	if InputMap.has_action(action):

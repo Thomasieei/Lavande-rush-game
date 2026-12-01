@@ -5,7 +5,7 @@ extends AudioStreamPlayer3D
 ## de hauteur et de volume, aucun son en l'air. Échantillons Kenney (CC0) déjà importés.
 
 const DIR := "res://assets/audio/impacts/Audio/"
-const SETS := {"grass": "footstep_grass_00%d.ogg", "stone": "footstep_concrete_00%d.ogg", "wood": "footstep_carpet_00%d.ogg"}
+const SETS := {"grass": "footstep_grass_00%d.ogg", "stone": "footstep_concrete_00%d.ogg", "wood": "footstep_wood_00%d.ogg"}
 const STRIDE := {&"walk": 0.72, &"jog": 1.35, &"sprint": 1.9}
 
 var motor: CharacterMotor
@@ -53,6 +53,6 @@ func _surface() -> String:
 func _play(surface: String) -> void:
 	var arr: Array = _streams[surface]
 	stream = arr[_rng.randi() % arr.size()]
-	pitch_scale = _rng.randf_range(0.9, 1.1) * (0.85 if surface == "wood" else 1.0)
+	pitch_scale = _rng.randf_range(0.9, 1.1)
 	volume_db = _rng.randf_range(-9.0, -6.0) + (2.0 if motor.gait == &"sprint" else 0.0)
 	play()

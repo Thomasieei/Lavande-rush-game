@@ -10,12 +10,22 @@ var camera_rig: ThirdPersonCamera
 var interaction: InteractionComponent
 var hud: TouchControls
 var _sprint_toggle := false
+var fight: PlayerCombat
 
 func _ready() -> void:
 	collision_layer = 1 << 1   # couche 2 : personnages
 	collision_mask = 1         # monde
 	var save: Dictionary = SaveService.data.get("player", {}) if persist else {}
 	setup_actor("player_default", save.get("appearance", {}), save.get("equipment", {}))
+	setup_combat(&"player")
+	var fx := CombatFx.new()
+	fx.name = "CombatFx"
+	add_child(fx)
+	fx.setup(self)
+	fight = PlayerCombat.new()
+	fight.name = "PlayerCombat"
+	add_child(fight)
+	fight.setup(self)
 	interaction = InteractionComponent.new()
 	interaction.name = "Interaction"
 	add_child(interaction)
@@ -54,6 +64,31 @@ func _read_input() -> void:
 		intent.dodge = true
 	if Input.is_action_just_pressed(InputActions.INTERACT):
 		interaction.interact()
+	if Input.is_action_just_pressed(InputActions.ATTACK):
+		fight.attack("light")
+	if Input.is_action_just_pressed(InputActions.HEAVY):
+		fight.attack("heavy")
+	if Input.is_action_just_pressed(InputActions.BLOCK):
+		fight.set_block(true)
+	elif Input.is_action_just_released(InputActions.BLOCK):
+		fight.set_block(false)
+	for i in 3:
+		if Input.is_action_just_pressed([InputActions.SKILL_1, InputActions.SKILL_2, InputActions.SKILL_3][i]):
+			var sk := hud_skill(i)
+			if not sk.is_empty():
+				fight.use_skill(sk)
+	if Input.is_action_just_pressed(InputActions.LOCK_ON):
+		fight.toggle_lock()
+	if Input.is_action_just_pressed(InputActions.POTION):
+		fight.quick_potion()
+
+## Compétence affichée dans l'emplacement i du HUD : les compétences actives débloquées, dans l'ordre.
+func hud_skill(i: int) -> String:
+	var unlocked := []
+	for sk in PlayerCombat.SKILL_SLOTS:
+		if RPG.skill_unlocked(sk):
+			unlocked.append(sk)
+	return unlocked[i] if i < unlocked.size() else ""
 
 func is_sprinting() -> bool:
 	return gait == &"sprint"
