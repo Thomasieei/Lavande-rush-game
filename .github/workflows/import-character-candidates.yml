@@ -1,0 +1,58 @@
+name: Import compatible character candidates
+on:
+  push:
+    paths:
+      - '.github/workflows/import-character-candidates.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch documented CC0 character files
+        run: |
+          set -euo pipefail
+          git clone --depth=1 --filter=blob:none --sparse https://github.com/tomoponz/novel-game-prototype.git /tmp/eternal-characters
+          git -C /tmp/eternal-characters sparse-checkout set --skip-checks 'assets/models/Universal Base Characters[Standard]'
+      - name: Copy Godot exports and check dependency closure
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, shutil, urllib.parse, hashlib
+          src=pathlib.Path('/tmp/eternal-characters/assets/models/Universal Base Characters[Standard]')
+          dst=pathlib.Path('quarantine/characters/universal_base')
+          license=(src/'License_Standard.txt').read_text()
+          assert 'CC0' in license
+          roots=['Base Characters/Godot - UE','Base Characters/Textures','Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)','Hairstyles/Textures']
+          for root in roots:
+            for p in (src/root).rglob('*'):
+              if p.is_file() and p.suffix.lower() in {'.gltf','.glb','.bin','.png','.jpg','.txt'}:
+                target=dst/p.relative_to(src)
+                target.parent.mkdir(parents=True,exist_ok=True)
+                shutil.copy2(p,target)
+          shutil.copy2(src/'License_Standard.txt',dst/'License_Standard.txt')
+          models=[]
+          for p in sorted(dst.rglob('*.gltf')):
+            d=json.loads(p.read_text())
+            deps=[]
+            for item in d.get('images',[])+d.get('buffers',[]):
+              uri=item.get('uri')
+              if not uri or uri.startswith('data:'): continue
+              dep=p.parent/urllib.parse.unquote(uri)
+              assert dep.is_file(),f'{p}: missing {dep}'
+              deps.append(str(dep))
+            models.append({'path':str(p),'skins':len(d.get('skins',[])),'meshes':len(d.get('meshes',[])),'dependencies':deps,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+          assert len([m for m in models if 'FullBody.gltf' in m['path']])==2
+          pathlib.Path('docs/CHARACTER_CANDIDATES.json').write_text(json.dumps({'source':'https://github.com/tomoponz/novel-game-prototype','original':'https://quaternius.com/packs/universalbasecharacters.html','license':'CC0','status':'quarantined_pending_fit_and_visual_test','models':models},indent=2))
+          print('Validated',len(models),'glTF files and their external dependencies')
+          PY
+      - name: Commit candidate character family
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add quarantine/characters docs/CHARACTER_CANDIDATES.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Import CC0 character family candidates with dependency checks"
+            git push
+          fi
