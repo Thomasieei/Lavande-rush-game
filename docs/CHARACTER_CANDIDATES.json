@@ -1,0 +1,128 @@
+{
+  "source": "https://github.com/tomoponz/novel-game-prototype",
+  "original": "https://quaternius.com/packs/universalbasecharacters.html",
+  "license": "CC0",
+  "status": "quarantined_pending_fit_and_visual_test",
+  "models": [
+    {
+      "path": "quarantine/characters/universal_base/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf",
+      "skins": 1,
+      "meshes": 3,
+      "dependencies": [
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Hair_2_Normal.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Hair_2_BaseColor.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Eye_Normal_png.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Eye_Brown.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Superhero_Female_Normal.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Superhero_Female_Dark_BaseColor.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/Superhero_Female_FullBody.bin"
+      ],
+      "sha256": "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4"
+    },
+    {
+      "path": "quarantine/characters/universal_base/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf",
+      "skins": 1,
+      "meshes": 3,
+      "dependencies": [
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Hair_1_Normal_png.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Hair_1_BaseColor.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Eye_Normal_png.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Eye_Brown.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Superhero_Male_Normal.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Superhero_Male_Dark.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/T_Superhero_Male_Roughness.png",
+        "quarantine/characters/universal_base/Base Characters/Godot - UE/Superhero_Male_FullBody.bin"
+      ],
+      "sha256": "e7fcea214ecf8855afbf910b50de6f9c7d1decfb71ca28bad8a4481452dafeb4"
+    },
+    {
+      "path": "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.gltf",
+      "skins": 1,
+      "meshes": 1,
+      "dependencies": [
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.bin"
+      ],
+      "sha256": "ec294eb3dbe1b2027090e336255fa34ade5f2182c8964530404f3af7ad45939e"
+    },
+    {
+      "path": "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.gltf",
+      "skins": 1,
+      "meshes": 1,
+      "dependencies": [
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_BaseColor.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.bin"
+      ],
+      "sha256": "ced6afcce12cc72a27e30fc06880401aff2b3fe883a01739299a5b49e5f7509e"
+    },
+    {
+      "path": "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.gltf",
+      "skins": 1,
+      "meshes": 1,
+      "dependencies": [
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_BaseColor.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.bin"
+      ],
+      "sha256": "80013b9791ce12c65fbe693cf669b02ef5c38091c653bf13b9415d2d8380e0ce"
+    },
+    {
+      "path": "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.gltf",
+      "skins": 1,
+      "meshes": 1,
+      "dependencies": [
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin"
+      ],
+      "sha256": "cbdd6f509ec8f1021361b53da6fa1a077b95762ebc8bc2d8acae59bb0cb263c1"
+    },
+    {
+      "path": "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.gltf",
+      "skins": 1,
+      "meshes": 1,
+      "dependencies": [
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_BaseColor.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.bin"
+      ],
+      "sha256": "6e709c691d4feccda9788df917bf9604e751f02da21cee2bc81bcc3d26b3b580"
+    },
+    {
+      "path": "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.gltf",
+      "skins": 1,
+      "meshes": 1,
+      "dependencies": [
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_BaseColor.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.bin"
+      ],
+      "sha256": "096a7a4ea5bcadc588f4c1e95f04b3461f8a20f3643a0308cfd23e81e180ab32"
+    },
+    {
+      "path": "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.gltf",
+      "skins": 1,
+      "meshes": 1,
+      "dependencies": [
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.bin"
+      ],
+      "sha256": "27e2c63e8f98c79fb600268ffcc92b36c621b8653b5a7dcbadb08328f3f887a9"
+    },
+    {
+      "path": "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.gltf",
+      "skins": 1,
+      "meshes": 1,
+      "dependencies": [
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_BaseColor.png",
+        "quarantine/characters/universal_base/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin"
+      ],
+      "sha256": "fe0f354d7f95d83d38e15c60794dcc063fa4d60550706f3d7ba51491cdc07c56"
+    }
+  ]
+}
