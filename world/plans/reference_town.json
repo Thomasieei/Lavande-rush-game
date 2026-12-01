@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "units": "meters",
+  "name": "Bourg de référence — ETERNAL",
+  "world_bounds": {
+    "x": 0,
+    "z": 0,
+    "w": 160,
+    "d": 132
+  },
+  "roads": [
+    {
+      "id": "north_south",
+      "x": 0,
+      "z": 0,
+      "w": 8,
+      "d": 108
+    },
+    {
+      "id": "east_west",
+      "x": 0,
+      "z": 0,
+      "w": 128,
+      "d": 8
+    },
+    {
+      "id": "west_ring",
+      "x": -60,
+      "z": 0,
+      "w": 8,
+      "d": 108
+    },
+    {
+      "id": "east_ring",
+      "x": 60,
+      "z": 0,
+      "w": 8,
+      "d": 108
+    },
+    {
+      "id": "north_ring",
+      "x": 0,
+      "z": -50,
+      "w": 128,
+      "d": 8
+    },
+    {
+      "id": "south_ring",
+      "x": 0,
+      "z": 50,
+      "w": 128,
+      "d": 8
+    }
+  ],
+  "plaza": {
+    "id": "central_plaza",
+    "x": 0,
+    "z": 0,
+    "w": 24,
+    "d": 24
+  },
+  "lots": [
+    {
+      "id": "lot_1_1",
+      "prefab": "smithy",
+      "x": -40,
+      "z": -35,
+      "w": 16,
+      "d": 14,
+      "yaw": 180,
+      "frontage_road": "north_ring",
+      "entrance": [
+        -40,
+        -42
+      ]
+    },
+    {
+      "id": "lot_1_2",
+      "prefab": "warehouse",
+      "x": -20,
+      "z": -35,
+      "w": 16,
+      "d": 14,
+      "yaw": 180,
+      "frontage_road": "north_ring",
+      "entrance": [
+        -20,
+        -42
+      ]
+    },
+    {
+      "id": "lot_1_3",
+      "prefab": "guild_hall",
+      "x": 20,
+      "z": -35,
+      "w": 16,
+      "d": 14,
+      "yaw": 180,
+      "frontage_road": "north_ring",
+      "entrance": [
+        20,
+        -42
+      ]
+    },
+    {
+      "id": "lot_1_4",
+      "prefab": "tavern",
+      "x": 40,
+      "z": -35,
+      "w": 16,
+      "d": 14,
+      "yaw": 180,
+      "frontage_road": "north_ring",
+      "entrance": [
+        40,
+        -42
+      ]
+    },
+    {
+      "id": "lot_2_1",
+      "prefab": "housing_a",
+      "x": -40,
+      "z": -17,
+      "w": 16,
+      "d": 14,
+      "yaw": 0,
+      "frontage_road": "east_west",
+      "entrance": [
+        -40,
+        -10
+      ]
+    },
+    {
+      "id": "lot_2_2",
+      "prefab": "bakery",
+      "x": -20,
+      "z": -17,
+      "w": 16,
+      "d": 14,
+      "yaw": 0,
+      "frontage_road": "east_west",
+      "entrance": [
+        -20,
+        -10
+      ]
+    },
+    {
+      "id": "lot_2_3",
+      "prefab": "clinic",
+      "x": 20,
+      "z": -17,
+      "w": 16,
+      "d": 14,
+      "yaw": 0,
+      "frontage_road": "east_west",
+      "entrance": [
+        20,
+        -10
+      ]
+    },
+    {
+      "id": "lot_2_4",
+      "prefab": "housing_b",
+      "x": 40,
+      "z": -17,
+      "w": 16,
+      "d": 14,
+      "yaw": 0,
+      "frontage_road": "east_west",
+      "entrance": [
+        40,
+        -10
+      ]
+    },
+    {
+      "id": "lot_3_1",
+      "prefab": "housing_b",
+      "x": -40,
+      "z": 17,
+      "w": 16,
+      "d": 14,
+      "yaw": 180,
+      "frontage_road": "east_west",
+      "entrance": [
+        -40,
+        10
+      ]
+    },
+    {
+      "id": "lot_3_2",
+      "prefab": "market_shop",
+      "x": -20,
+      "z": 17,
+      "w": 16,
+      "d": 14,
+      "yaw": 180,
+      "frontage_road": "east_west",
+      "entrance": [
+        -20,
+        10
+      ]
+    },
+    {
+      "id": "lot_3_3",
+      "prefab": "scribe",
+      "x": 20,
+      "z": 17,
+      "w": 16,
+      "d": 14,
+      "yaw": 180,
+      "frontage_road": "east_west",
+      "entrance": [
+        20,
+        10
+      ]
+    },
+    {
+      "id": "lot_3_4",
+      "prefab": "housing_a",
+      "x": 40,
+      "z": 17,
+      "w": 16,
+      "d": 14,
+      "yaw": 180,
+      "frontage_road": "east_west",
+      "entrance": [
+        40,
+        10
+      ]
+    },
+    {
+      "id": "lot_4_1",
+      "prefab": "stable",
+      "x": -40,
+      "z": 35,
+      "w": 16,
+      "d": 14,
+      "yaw": 0,
+      "frontage_road": "south_ring",
+      "entrance": [
+        -40,
+        42
+      ]
+    },
+    {
+      "id": "lot_4_2",
+      "prefab": "farm_shop",
+      "x": -20,
+      "z": 35,
+      "w": 16,
+      "d": 14,
+      "yaw": 0,
+      "frontage_road": "south_ring",
+      "entrance": [
+        -20,
+        42
+      ]
+    },
+    {
+      "id": "lot_4_3",
+      "prefab": "guardhouse",
+      "x": 20,
+      "z": 35,
+      "w": 16,
+      "d": 14,
+      "yaw": 0,
+      "frontage_road": "south_ring",
+      "entrance": [
+        20,
+        42
+      ]
+    },
+    {
+      "id": "lot_4_4",
+      "prefab": "housing_c",
+      "x": 40,
+      "z": 35,
+      "w": 16,
+      "d": 14,
+      "yaw": 0,
+      "frontage_road": "south_ring",
+      "entrance": [
+        40,
+        42
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "north_gate",
+      "x": 0,
+      "z": -58
+    },
+    {
+      "id": "south_gate",
+      "x": 0,
+      "z": 58
+    },
+    {
+      "id": "west_gate",
+      "x": -68,
+      "z": 0
+    },
+    {
+      "id": "east_gate",
+      "x": 68,
+      "z": 0
+    }
+  ],
+  "notes": "Plan 2D de blocage. Origine des prefabs au centre du sol, façade vers +Z. Les parcelles ne sont pas des dimensions mesurées des assets."
+}
