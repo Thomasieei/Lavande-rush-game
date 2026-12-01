@@ -1,0 +1,22 @@
+name: Validate town plans
+on:
+  push:
+    paths:
+      - 'world/plans/**'
+      - 'tools/validate_town.py'
+      - '.github/workflows/validate-town.yml'
+  pull_request:
+    paths:
+      - 'world/plans/**'
+      - 'tools/validate_town.py'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for plan in world/plans/*.json; do
+            python3 tools/validate_town.py "$plan" || exit 1
+          done
