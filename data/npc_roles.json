@@ -1,0 +1,7 @@
+[
+  {"id": "farmer", "produces": "food", "quantity": 4},
+  {"id": "woodcutter", "produces": "wood", "quantity": 3},
+  {"id": "smith", "produces": "tools", "quantity": 1, "consumes": "wood"},
+  {"id": "merchant", "produces": "coins", "quantity": 2},
+  {"id": "guard", "produces": "security", "quantity": 1}
+]

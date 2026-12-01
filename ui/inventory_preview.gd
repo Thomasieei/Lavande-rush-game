@@ -1,10 +1,10 @@
 extends Control
 # Inventory showcase, not a live RPG inventory.
-const GOLD := Color("#d5be8c")
-const LIGHT := Color("#e9edf0")
-const DARK := Color("#111820")
-const PANEL := Color("#202a35")
-const LINE := Color("#465260")
+const GOLD := EternalTheme.GOLD
+const LIGHT := EternalTheme.LIGHT
+const DARK := EternalTheme.DARK
+const PANEL := EternalTheme.PANEL
+const LINE := EternalTheme.LINE
 var entries: Array = []
 var filter: String = "all"
 var grid: GridContainer
@@ -90,7 +90,7 @@ func _ready() -> void:
 	detail.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	detail.text = "Sélectionne un objet.\n\nBibliothèque 3D · prototype visuel"
 	sidebar.add_child(detail)
-	var f := FileAccess.open("res://ui/item_sources.json",FileAccess.READ)
+	var f := FileAccess.open("res://data/items.json",FileAccess.READ)
 	if f != null:
 		var parsed = JSON.parse_string(f.get_as_text())
 		if parsed is Array:

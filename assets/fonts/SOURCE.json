@@ -1,0 +1,9 @@
+{
+  "license": "SIL Open Font License 1.1 (OFL-*.txt)",
+  "fonts": [
+    {"file": "Cinzel-Variable.ttf", "source": "https://github.com/google/fonts/tree/main/ofl/cinzel", "use": "titres"},
+    {"file": "NotoSans-Variable.ttf", "source": "https://github.com/google/fonts/tree/main/ofl/notosans", "use": "interface et texte"}
+  ],
+  "modification": "Sous-ensemble latin (pyftsubset U+0020-017F + ponctuation) pour réduire le poids de l'APK ; aucun nom réservé.",
+  "reason": "Aucune police dans le dépôt ; ajout documenté pour une interface lisible avec accents."
+}

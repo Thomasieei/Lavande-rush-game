@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'simulation/**'
+      - 'data/npc_roles.json'
       - '.github/workflows/test-simulation.yml'
   workflow_dispatch:
 permissions:

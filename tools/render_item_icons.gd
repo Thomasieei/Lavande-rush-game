@@ -41,7 +41,7 @@ func _run() -> void:
 	camera.far = 100.0
 	stage.add_child(camera)
 	camera.current = true
-	var file := FileAccess.open("res://ui/item_sources.json", FileAccess.READ)
+	var file := FileAccess.open("res://data/items.json", FileAccess.READ)
 	if file == null:
 		quit(1)
 		return

@@ -1,10 +1,12 @@
 """ETERNAL deterministic offline NPC simulation prototype, standard library only."""
 from dataclasses import dataclass, field, asdict
 import json
+import pathlib
 
-ROLES = {"farmer": ("food", 4), "woodcutter": ("wood", 3),
-         "smith": ("tools", 1), "merchant": ("coins", 2),
-         "guard": ("security", 1)}
+# Source unique partagée avec Godot (GameData, table npc_roles).
+_ROLES_FILE = pathlib.Path(__file__).resolve().parent.parent / "data" / "npc_roles.json"
+ROLES = {r["id"]: (r["produces"], r["quantity"])
+         for r in json.loads(_ROLES_FILE.read_text(encoding="utf-8"))}
 
 @dataclass
 class NPC:

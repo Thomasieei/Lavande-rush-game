@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id_pattern": "^[a-z][a-z0-9_]{1,63}$",
+  "tables": {
+    "items": {
+      "source": "data/items.json",
+      "required": ["id", "model", "category"],
+      "files": ["model"],
+      "file_patterns": ["assets/ui/eternal_items/{id}.png"],
+      "enums": {"category": ["equipment", "items"]}
+    },
+    "skills": {
+      "source": "assets/ui/skills_draft/catalog.json",
+      "required": ["id", "name", "category", "icon"],
+      "files": ["icon"]
+    },
+    "prefabs": {
+      "source": "world/prefabs_draft/catalog.json",
+      "id_field": "role",
+      "required": ["role", "path", "size_m", "activity_points"],
+      "files": ["path"]
+    },
+    "npc_roles": {
+      "source": "data/npc_roles.json",
+      "required": ["id", "produces", "quantity"]
+    },
+    "regions": {
+      "source": "data/regions.json",
+      "required": ["id", "name", "plan", "zones"],
+      "files": ["plan"]
+    },
+    "town_lots": {
+      "source": "world/plans/reference_town.json",
+      "key": "lots",
+      "required": ["id", "prefab", "x", "z", "yaw"],
+      "refs": {"prefab": "prefabs"}
+    }
+  }
+}
