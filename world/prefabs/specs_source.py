@@ -173,7 +173,7 @@ SPECS.append({
     "windows": {"front": [0, 2], "back": [0, 2], "right": [1], "left": [1]}, "chimneys": [[-1.6, -1.2, 0.55]],
     "exterior": [it("Bench", -1.9, 0, 3.75), it("Cabinet", 2.2, 0, 3.4, 0), it("Potion_1", 2.0, 1.0, 3.4), it("Potion_2", 2.4, 1.0, 3.4),
                  it("arch:Prop_Vine1", 3.08, 0, 0.0, 90), it("Banner_2", 1.15, 2.85, 3.13), lantern(-1.0, 3.08, 0)],
-    "points": [pt("entrance", "entrance", 0.0, 4.4, 180), pt("work_healer", "work", 0.0, 0.0), pt("rest_bench", "rest", -1.9, 4.3)],
+    "points": [pt("entrance", "entrance", 0.0, 4.4, 180), pt("work_healer", "work", 1.15, 4.15, 0), pt("rest_bench", "rest", -1.9, 4.3)],
 })
 SPECS.append({
     "id": "market_shop", "role": "market_shop", "function": "échoppe : achat et vente d'objets",

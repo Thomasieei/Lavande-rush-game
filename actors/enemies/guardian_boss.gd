@@ -68,6 +68,17 @@ func _check_phase(_h: HitInfo, _r: String) -> void:
 		Sfx.at("roar", global_position, 4.0, 0.0)
 		VfxLibrary.ring(global_position, 6.0, Color(1.0, 0.3, 0.2), 0.8)
 		(brain as BossBrain).on_phase2()
+		_rune_tint(Color(1.0, 0.25, 0.15), 0.9)
+
+## Le cercle runique de l'arène suit l'état du combat (bleu, puis rouge en phase 2).
+func _rune_tint(c: Color, intensity: float) -> void:
+	var zone := get_tree().current_scene.get("zone") as Node
+	var runes := zone.find_child("RuneCircle", true, false) as MeshInstance3D if zone else null
+	if runes == null or not runes.material_override is ShaderMaterial:
+		return
+	var m := runes.material_override as ShaderMaterial
+	var tw := create_tween()
+	tw.tween_method(func(v: float): m.set_shader_parameter("tint", Color(m.get_shader_parameter("tint")).lerp(c, v)); m.set_shader_parameter("intensity", lerpf(float(m.get_shader_parameter("intensity")), intensity, v)), 0.0, 1.0, 1.2)
 
 func reset_fight() -> void:
 	phase = 1
@@ -75,6 +86,7 @@ func reset_fight() -> void:
 	_aura.light_energy = 0.8
 	combat.weapon_damage = float(def.damage)
 	stats.restore(&"health", stats.max_of(&"health"))
+	_rune_tint(Color(0.35, 0.6, 1.0), 0.55)
 	EventBus.boss_state.emit(creature_id, "reset")
 
 
@@ -138,7 +150,9 @@ class BossBrain extends EnemyBrain:
 		if boss.combat.start_attack(choice, rate):
 			if choice in ["bs_shockwave", "bs_charge", "bs_slam"]:
 				_since_special = 0.0
-			boss._cooldown = (1.4 if boss.phase == 1 else 0.9) + (0.8 if choice == "bs_slam" else 0.0)
+			# Ouvertures lisibles : après chaque attaque le gardien reprend son souffle (plus
+			# longtemps après le coup au sol, lame plantée) ; c'est là que le joueur frappe.
+			boss._cooldown = (2.3 if boss.phase == 1 else 1.5) + (1.0 if choice == "bs_slam" else 0.0)
 			if choice == "bs_shockwave":
 				body.get_tree().create_timer(0.3 / rate + 0.1).timeout.connect(func(): Sfx.at("shockwave", body.global_position, 3.0, 0.0))
 			_set_state(State.ATTACK)

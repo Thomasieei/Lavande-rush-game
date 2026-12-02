@@ -1,5 +1,5 @@
 [
- {"id": "enc_wolves_north", "zone": "overworld", "point": "spawn_wolves", "creatures": [["wolf", 4]], "spread": 5.0, "respawn_s": 90},
+ {"id": "enc_wolves_north", "zone": "overworld", "point": "spawn_wolves", "creatures": [["wolf", 3]], "spread": 5.0, "respawn_s": 90},
  {"id": "enc_wolves_wood", "zone": "overworld", "point": "res_wood_2", "creatures": [["wolf", 2]], "spread": 4.0, "respawn_s": 120, "offset": [6, -8]},
  {"id": "enc_spiders", "zone": "overworld", "point": "spawn_spiders", "creatures": [["spider", 2]], "spread": 4.0, "respawn_s": 120},
  {"id": "enc_deer_west", "zone": "overworld", "point": "spawn_deer", "creatures": [["deer", 3]], "spread": 6.0, "respawn_s": 120},

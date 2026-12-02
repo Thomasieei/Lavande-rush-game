@@ -56,6 +56,7 @@ func _spawn_npcs() -> void:
 		label.modulate = Color(1.0, 0.93, 0.75)
 		label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 		label.position.y = 2.15
+		label.visibility_range_end = 16.0   # noms affichés à proximité seulement
 		label.visibility_range_end = 11.0
 		label.no_depth_test = false
 		w.add_child(label)

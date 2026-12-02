@@ -126,6 +126,24 @@ func _pad_dist(x: float, z: float) -> float:
 		best = minf(best, e.length())
 	return best
 
+## Distance (m) à l'emprise du bâtiment le plus proche (toiture débordante comprise) :
+## la végétation des cours n'entre jamais dans les murs ni les toits.
+func building_dist(x: float, z: float) -> float:
+	var best := INF
+	for lot in plan.lots:
+		var sp: Dictionary = specs[lot.prefab]
+		var eave_front: bool = str(sp.door.side) in ["right", "left"]
+		var w := float(sp.length) if eave_front else float(sp.gable_width)
+		var d := float(sp.gable_width) if eave_front else float(sp.length)
+		var c := building_center(lot)
+		var yaw := deg_to_rad(float(lot.yaw))
+		var dx := x - c.x
+		var dz := z - c.z
+		var l := Vector2(absf(dx * cos(yaw) - dz * sin(yaw)), absf(dx * sin(yaw) + dz * cos(yaw)))
+		var e := Vector2(maxf(l.x - w * 0.5 - 0.7, 0.0), maxf(l.y - d * 0.5 - 0.7, 0.0))
+		best = minf(best, e.length())
+	return best
+
 ## Parvis de terre battue devant chaque façade (entre la rue et la porte).
 func _forecourt(x: float, z: float) -> float:
 	for pad in _pads:
@@ -162,7 +180,9 @@ func _height_raw(x: float, z: float) -> float:
 	var er: Dictionary = L.edge_rise
 	if edge < float(er.width):
 		var t := 1.0 - edge / float(er.width)
-		h += float(er.height) * t * t
+		# Profil adouci (dérivée nulle aux deux bouts) modulé par le bruit : collines lointaines
+		# arrondies et irrégulières plutôt qu'une crête droite.
+		h += float(er.height) * (t * t * (3.0 - 2.0 * t)) * (0.8 + 0.4 * (noise.get_noise_2d(x * 0.6, z * 0.6) * 0.5 + 0.5))
 	for f in L.flats:
 		var dx := maxf(absf(x - float(f[0])) - float(f[2]) * 0.5, 0.0)
 		var dz := maxf(absf(z - float(f[1])) - float(f[3]) * 0.5, 0.0)
@@ -407,14 +427,21 @@ func _dress_lot(town: Node3D, lot: Dictionary, s: Dictionary, depth: float) -> v
 			_yard_fences.append(Transform3D(b * Basis(Vector3.UP, PI * 0.5), _ground_at(c + b * Vector3(side * hw, 0, rear + 1.03 + i * 2.06))))
 	var kind := str(lot.prefab)
 	var tree: String = ["CommonTree_3", "CommonTree_5", "CommonTree_3", "Pine_5"][int(abs(float(lot.x) + float(lot.z))) % 4]
-	var corner := c + b * Vector3(hw - 2.2, 0, rear + 2.2)
-	if not _extra_veg.has(tree):
-		_extra_veg[tree] = [] as Array[Transform3D]
-	_extra_veg[tree].append(Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3.ONE * rng.randf_range(0.8, 1.05)), Vector3(corner.x, height(corner.x, corner.z), corner.z)))
+	# Arbre d'angle : seulement si sa couronne (≈ 3,2 m) reste hors du bâtiment ; sinon l'autre angle.
+	for side in [1.0, -1.0]:
+		var corner := c + b * Vector3(side * (hw - 2.2), 0, rear + 2.2)
+		if building_dist(corner.x, corner.z) < 3.2:
+			continue
+		if not _extra_veg.has(tree):
+			_extra_veg[tree] = [] as Array[Transform3D]
+		_extra_veg[tree].append(Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3.ONE * rng.randf_range(0.8, 1.05)), Vector3(corner.x, height(corner.x, corner.z), corner.z)))
+		break
 	if kind.begins_with("housing") or kind in ["farm_shop", "bakery", "clinic"]:
 		for r in 3:
 			for k in 5:
 				var lp := c + b * Vector3(-hw + 1.6 + k * 1.1, 0, rear + 1.4 + r * 1.2)
+				if building_dist(lp.x, lp.z) < 1.0:
+					continue
 				_yard_crops.append(Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3.ONE * rng.randf_range(0.8, 1.1)), Vector3(lp.x, height(lp.x, lp.z), lp.z)))
 		_place_model(town, PROPS + "Bucket_Wooden_1.gltf", _ground_at(c + b * Vector3(-hw + 1.0, 0, rear + 4.8)), rng.randf() * 360.0)
 	else:
@@ -470,7 +497,26 @@ func _plaza(town: Node3D) -> void:
 	col.shape = cyl
 	col.position.y = 0.35
 	fb.add_child(col)
-	_place_model(basin, NATURE + "CommonTree_3.gltf", Vector3.ZERO, 0.0, Vector3.ONE * 0.9)
+	# Vasque centrale : margelle intérieure surélevée, colonne de moellons, vase-déversoir et
+	# jet d'eau (aucun arbre dans le bassin).
+	for k in 6:
+		var a := k * TAU / 6.0
+		_place_model(basin, ARCH + "Prop_ExteriorBorder_Straight1.gltf", Vector3(sin(a), 0.05, cos(a)) * 0.95, rad_to_deg(a) + 180.0, Vector3(0.42, 3.4, 0.6))
+	for k in 4:
+		_place_model(basin, ARCH + "Prop_Brick%d.gltf" % (k + 1), Vector3(0, 0.55 + k * 0.22, 0), k * 37.0, Vector3(2.2, 1.6, 2.2))
+	_place_model(basin, PROPS + "Vase_2.gltf", Vector3(0, 1.45, 0), 0.0, Vector3.ONE * 1.6)
+	var jet := MeshInstance3D.new()
+	var jm := CylinderMesh.new()
+	jm.top_radius = 0.05
+	jm.bottom_radius = 0.16
+	jm.height = 1.0
+	jm.radial_segments = 8
+	jm.rings = 1
+	jet.mesh = jm
+	jet.material_override = _water_material()
+	jet.position.y = 1.05
+	jet.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	basin.add_child(jet)
 	for k in 4:
 		var a := k * TAU / 4.0 + PI / 4.0
 		_place_model(basin, PROPS + "Bench.gltf", Vector3(sin(a), 0, cos(a)) * 4.6, rad_to_deg(a), Vector3.ONE, Vector3(2.8, 0.5, 0.6))
@@ -485,6 +531,23 @@ func _plaza(town: Node3D) -> void:
 		_place_model(plaza, PROPS + s[4][1] + ".gltf", p + b * Vector3(0.3, (0.95 if s[3] == "Stall_Empty" else 0.0), 0.9 if s[3] != "Stall_Empty" else 0.0), s[2])
 		_place_model(plaza, PROPS + "Crate_Wooden.gltf", p + b * Vector3(1.3, 0, 0.5), s[2] + 20)
 		_place_model(plaza, PROPS + "Barrel.gltf", p + b * Vector3(-1.4, 0, 0.6), 0)
+		# Garniture : marchandises empilées, sacs, panier, enseigne en tissu sur poteau.
+		_place_model(plaza, PROPS + "Crate_Wooden.gltf", p + b * Vector3(1.3, 0.62, 0.5), s[2] + 5, Vector3.ONE * 0.8)
+		_place_model(plaza, PROPS + "FarmCrate_Empty.gltf", p + b * Vector3(1.6, 0, -0.5), s[2] - 15)
+		_place_model(plaza, PROPS + "Bag.gltf", p + b * Vector3(-1.25, 0, -0.55), s[2] + 60)
+		_place_model(plaza, PROPS + "Bag.gltf", p + b * Vector3(-1.75, 0, -0.2), s[2] + 140, Vector3.ONE * 0.85)
+		_place_model(plaza, PROPS + "Bucket_Wooden_1.gltf", p + b * Vector3(0.9, 0, 1.25), 0)
+		_place_model(plaza, PROPS + "Stool.gltf", p + b * Vector3(-0.6, 0, -1.2), s[2])
+		_place_model(plaza, ARCH + "Prop_Support.gltf", p + b * Vector3(-2.2, 0, -0.9), s[2], Vector3(0.7, 1.35, 0.7))
+		_place_model(plaza, PROPS + "Banner_%d_Cloth.gltf" % (1 if int(s[0]) > 0 else 2), p + b * Vector3(-2.2, 2.65, -0.75), s[2] + 90, Vector3.ONE * 0.8)
+		_place_model(plaza, PROPS + "Lantern_Wall.gltf", p + b * Vector3(-2.2, 2.2, -0.7), s[2])
+	# Entre les étals : chariot de foin, tonneaux, caisses en attente (vie de marché).
+	for spot in [[-15, 0, 90], [15, 0, -90], [0, -15, 0], [0, 15, 180]]:
+		var q := Vector3(spot[0], height(spot[0], spot[1]), spot[1])
+		var qb := Basis(Vector3.UP, deg_to_rad(spot[2]))
+		_place_model(plaza, PROPS + "Barrel_Holder.gltf", q + qb * Vector3(-2.6, 0, 0), spot[2])
+		_place_model(plaza, PROPS + "Barrel.gltf", q + qb * Vector3(2.4, 0, 0.3), 0)
+		_place_model(plaza, PROPS + "Crate_Wooden.gltf", q + qb * Vector3(2.5, 0, -0.9), spot[2] + 12)
 
 func _gates_and_fences(town: Node3D) -> void:
 	var fence := Node3D.new()
@@ -784,13 +847,18 @@ func _build_vegetation() -> void:
 			var s := rng.randf_range(0.9, 1.35)
 			_bucket(buckets, model, Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3.ONE * s), Vector3(p.x, height(p.x, p.y) - 0.1, p.y)))
 			count += 1
-			# Sous-bois : buissons et fougères autour des arbres.
-			if rng.randf() < 0.55:
-				var o := p + Vector2(rng.randf_range(-3, 3), rng.randf_range(-3, 3))
-				if not _blocked(o, 1.5):
-					var under: String = ["Bush_Common_Flowers", "Bush_Common_Flowers", "Fern_1", "Rock_Medium_3", "Bush_Common"][rng.randi() % 5]
-					var us := rng.randf_range(0.7, 1.2) * (0.25 if under == "Fern_1" else (0.6 if under.begins_with("Rock") else 1.0))
-					_bucket(buckets, under, Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3.ONE * us), Vector3(o.x, height(o.x, o.y), o.y)))
+			# Sous-bois : 2 à 4 éléments par arbre (fougères, buissons, plantes, champignons,
+			# souches de pierre), en touffes au pied et en lisière de couronne.
+			var under_pool := ["Fern_1", "Fern_1", "Fern_1", "Bush_Common", "Bush_Common_Flowers", "Plant_1", "Plant_7", "Mushroom_Common", "Rock_Medium_3", "Grass_Wispy_Tall"]
+			var under_scale := {"Fern_1": 0.3, "Bush_Common": 0.9, "Bush_Common_Flowers": 0.85, "Plant_1": 0.8, "Plant_7": 0.8, "Mushroom_Common": 0.55, "Rock_Medium_3": 0.5, "Grass_Wispy_Tall": 0.9}
+			for k in rng.randi_range(2, 4):
+				var ang := rng.randf() * TAU
+				var o := p + Vector2(cos(ang), sin(ang)) * rng.randf_range(0.8, 3.6)
+				if _blocked(o, 1.4):
+					continue
+				var under: String = under_pool[rng.randi() % under_pool.size()]
+				var us := rng.randf_range(0.75, 1.25) * float(under_scale[under])
+				_bucket(buckets, under, Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3.ONE * us), Vector3(o.x, height(o.x, o.y) - 0.03, o.y)))
 	stats.trees = count
 	# Arbres et haies posés à la main dans le bourg et aux portes.
 	var town_trees := [[-28, -46, "CommonTree_3"], [28, -26, "CommonTree_5"], [-28, 26, "CommonTree_3"], [30, 44, "CommonTree_3"],
@@ -798,12 +866,14 @@ func _build_vegetation() -> void:
 		[-12, -30, "Bush_Common_Flowers"], [12, 30, "Bush_Common_Flowers"], [-30, -10, "Bush_Common_Flowers"], [30, 12, "Bush_Common_Flowers"],
 		[8, -60, "Bush_Common_Flowers"], [-8, 60, "Bush_Common_Flowers"], [-74, 8, "CommonTree_3"], [74, -8, "CommonTree_5"]]
 	for t in town_trees:
+		if building_dist(t[0], t[1]) < (3.2 if not str(t[2]).begins_with("Bush") else 1.0):
+			continue
 		_bucket(buckets, t[2], Transform3D(Basis(Vector3.UP, rng.randf() * TAU), Vector3(t[0], height(t[0], t[1]), t[1])))
 	for model in _extra_veg:
 		for t in _extra_veg[model]:
 			_bucket(buckets, model, t)
 	for model in buckets:
-		var small: bool = model.begins_with("Bush") or model.begins_with("Fern") or model.begins_with("Plant") or model.begins_with("Rock")
+		var small: bool = model.begins_with("Bush") or model.begins_with("Fern") or model.begins_with("Plant") or model.begins_with("Rock") or model.begins_with("Mushroom") or model.begins_with("Grass")
 		_chunked_multimesh(veg, model, NATURE + model + ".gltf", buckets[model], 60.0 if small else 190.0, not small)
 	_tree_collisions(veg, buckets)
 	_build_ground_cover(veg)
@@ -834,7 +904,10 @@ func _build_ground_cover(parent: Node3D) -> void:
 	var buckets := {}
 	var b: Dictionary = L.bounds
 	var pool := ["Grass_Common_Short", "Grass_Common_Short", "Grass_Common_Short", "Grass_Common_Tall", "Flower_3_Single", "Clover_1"]
-	var scale_of := {"Grass_Common_Short": 0.75, "Grass_Common_Tall": 0.6, "Flower_3_Single": 0.4, "Clover_1": 0.35}
+	# Sol forestier : herbes folles, fougères basses, trèfles, pétales et cailloux (sol varié).
+	var forest_pool := ["Grass_Wispy_Short", "Grass_Wispy_Short", "Grass_Wispy_Tall", "Fern_1", "Clover_2", "Petal_1", "Pebble_Round_2", "Grass_Common_Short"]
+	var scale_of := {"Grass_Common_Short": 0.75, "Grass_Common_Tall": 0.6, "Flower_3_Single": 0.4, "Clover_1": 0.35,
+		"Grass_Wispy_Short": 0.8, "Grass_Wispy_Tall": 0.7, "Fern_1": 0.2, "Clover_2": 0.4, "Petal_1": 0.5, "Pebble_Round_2": 0.5}
 	var n := int((float(b.x1) - float(b.x0)) * (float(b.z1) - float(b.z0)) * 0.05)
 	for i in n:
 		var p := Vector2(rng.randf_range(b.x0 + 20, b.x1 - 20), rng.randf_range(b.z0 + 20, b.z1 - 20))
@@ -845,7 +918,8 @@ func _build_ground_cover(parent: Node3D) -> void:
 			continue
 		if _pad_dist(p.x, p.y) < 1.5 or _forecourt(p.x, p.y) > 0.2:
 			continue
-		var model: String = pool[rng.randi() % pool.size()]
+		var in_forest := p.y < -70.0 or absf(p.x) > 120.0
+		var model: String = (forest_pool if in_forest else pool)[rng.randi() % (forest_pool if in_forest else pool).size()]
 		var s := rng.randf_range(0.8, 1.2) * float(scale_of[model])
 		_bucket(buckets, model, Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3.ONE * s), Vector3(p.x, height(p.x, p.y) - 0.02, p.y)))
 	for model in buckets:
@@ -917,9 +991,24 @@ func _windify(mesh: ArrayMesh, path: String) -> void:
 	var model := path.get_file().get_basename()
 	var hgt := maxf(mesh.get_aabb().end.y, 0.3)
 	var grass := model.begins_with("Grass") or model.begins_with("Flower") or model.begins_with("Clover") or model.begins_with("Fern") or model.begins_with("Plant")
+	var tree := model.contains("Tree") or model.begins_with("Pine") or model.begins_with("Birch") or model.begins_with("Willow")
 	for i in mesh.get_surface_count():
 		var m := mesh.surface_get_material(i) as BaseMaterial3D
-		if m == null or not (m.resource_name.begins_with("Leaves") or m.resource_name in ["Grass", "Flowers"]):
+		if m == null:
+			continue
+		if tree and not (m.resource_name.begins_with("Leaves") or m.resource_name in ["Grass", "Flowers"]):
+			# Tronc : s'efface en tramé quand la caméra s'en approche (jamais de tronc plein
+			# écran entre la caméra et le joueur) ; même seuils que le feuillage.
+			var bkey := "bark|" + m.resource_name
+			if not _wind_mats.has(bkey):
+				var bm := m.duplicate() as BaseMaterial3D
+				bm.distance_fade_mode = BaseMaterial3D.DISTANCE_FADE_PIXEL_DITHER
+				bm.distance_fade_min_distance = 1.2
+				bm.distance_fade_max_distance = 2.6
+				_wind_mats[bkey] = bm
+			mesh.surface_set_material(i, _wind_mats[bkey])
+			continue
+		if not (m.resource_name.begins_with("Leaves") or m.resource_name in ["Grass", "Flowers"]):
 			continue
 		var key := "%s|%s" % [m.resource_name, model]
 		if not _wind_mats.has(key):

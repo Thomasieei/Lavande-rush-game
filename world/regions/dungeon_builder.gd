@@ -41,9 +41,88 @@ func build(layout: Dictionary) -> Node3D:
 	_dais()
 	_exit()
 	_props()
+	_guardian_room()
 	_lights()
 	_points()
 	return root
+
+## Salle du gardien : identité propre (repères de combat lisibles) — cercle runique au sol qui
+## délimite l'arène, deux braseros allumés, ossements et crânes au pied de l'estrade, trône
+## d'ossements derrière le point d'apparition du gardien.
+const RPG := "res://assets/props/rpg/"
+
+func _guardian_room() -> void:
+	var a: Dictionary = area_of.get("salle_du_gardien", {})
+	if a.is_empty():
+		return
+	var lvl := float(a.get("level", 0))
+	var arena := Vector3(8.0, lvl + 0.03, 52.0)
+	# Cercle runique (sous root : matériau émissif conservé, hors fusion de la géométrie).
+	var runes := MeshInstance3D.new()
+	runes.name = "RuneCircle"
+	var pm := PlaneMesh.new()
+	pm.size = Vector2(10.5, 10.5)
+	runes.mesh = pm
+	var mat := ShaderMaterial.new()
+	mat.shader = load("res://assets/shaders/rune_circle.gdshader")
+	mat.set_shader_parameter("tint", Color(0.35, 0.6, 1.0))
+	mat.set_shader_parameter("intensity", 0.55)
+	runes.material_override = mat
+	runes.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	runes.position = arena
+	root.add_child(runes)
+	# Braseros : chaudron sur trépied de pierre, trois flammes chacun, lumière chaude propre.
+	var fire_xf: Array[Transform3D] = []
+	for bp in [Vector3(1.4, lvl, 50.0), Vector3(14.6, lvl, 50.0)]:
+		var cau := _place(PROPS + "Cauldron.gltf", bp, 0.0, Vector3.ONE * 1.25)
+		var top := _aabb(cau).end.y
+		for k in 3:
+			# Trois langues de feu croisées au-dessus de la vasque.
+			fire_xf.append(Transform3D(Basis(Vector3.UP, k * PI / 3.0), Vector3(bp.x, top - 0.12, bp.z)))
+		_box(bp + Vector3(0, 0.5, 0), Vector3(1.1, 1.0, 1.1))
+		torches.append(Transform3D(Basis(), bp + Vector3(0, 1.2, -0.6)))
+	var mm := MultiMesh.new()
+	mm.transform_format = MultiMesh.TRANSFORM_3D
+	var q := QuadMesh.new()
+	q.size = Vector2(0.75, 1.05)
+	q.center_offset = Vector3(0, 0.45, 0)
+	var fm := ShaderMaterial.new()
+	fm.shader = load("res://assets/shaders/torch_flame.gdshader")
+	q.material = fm
+	mm.mesh = q
+	mm.instance_count = fire_xf.size()
+	for i in fire_xf.size():
+		mm.set_instance_transform(i, fire_xf[i])
+	var fire := MultiMeshInstance3D.new()
+	fire.name = "BrazierFire"
+	fire.multimesh = mm
+	fire.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	root.add_child(fire)
+	# Trône d'ossements : rochers sombres et crânes derrière l'apparition du gardien.
+	var throne := Vector3(8.0, lvl + 0.5, 63.2)
+	var bones := [[throne + Vector3(-0.6, 0.15, 0.0), 0.24, "Skull", 20.0], [throne + Vector3(0.3, 0.12, -0.2), 0.22, "Skull", -35.0],
+		[throne + Vector3(1.0, 0.45, 0.4), 0.2, "Skull", 80.0], [throne + Vector3(-1.2, 0.5, 0.4), 0.2, "Skull", -60.0],
+		[throne + Vector3(0.0, 0.05, 0.5), 0.45, "Bone", 15.0], [throne + Vector3(-0.9, 0.05, -0.4), 0.42, "Bone", 100.0]]
+	# Ossements épars au pied de l'estrade et le long de l'arène.
+	var scatter := [[2.5, 56.4], [5.2, 57.2], [11.5, 56.8], [13.8, 57.4], [-3.0, 48.5], [18.0, 60.0], [-4.5, 61.0], [16.4, 47.6], [0.4, 66.5], [15.2, 67.2]]
+	for i in scatter.size():
+		var sp: Array = scatter[i]
+		bones.append([Vector3(sp[0], lvl, sp[1]), 0.42 if i % 3 else 0.22, "Bone" if i % 3 else "Skull", i * 47.0])
+		bones.append([Vector3(sp[0] + 0.35, lvl, sp[1] - 0.25), 0.38, "Bone", i * 83.0 + 40.0])
+	for bspec in bones:
+		_place_sized(RPG + str(bspec[2]) + ".glb", bspec[0], float(bspec[3]), float(bspec[1]))
+	_place(PROPS + "Chain_Coil.gltf", Vector3(-0.2, lvl, 56.0), 120.0)
+	_place(PROPS + "Chain_Coil.gltf", Vector3(16.2, lvl, 57.0), 300.0)
+	stats.guardian_room = bones.size() + 8
+
+## Modèle mis à l'échelle sur sa plus grande dimension (modèles RPG en unités inconnues).
+func _place_sized(path: String, pos: Vector3, yaw_deg: float, size_m: float) -> void:
+	var inst := _place(path, pos, yaw_deg)
+	var box := _aabb(inst)
+	var cur := maxf(box.size.x, maxf(box.size.y, box.size.z))
+	if cur > 0.0001:
+		inst.scale = Vector3.ONE * (size_m / cur)
+		inst.position.y = pos.y - (box.position.y - inst.position.y) * (size_m / cur)
 
 func _collect() -> void:
 	for a in L.areas:

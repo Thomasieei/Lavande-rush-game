@@ -99,7 +99,7 @@ func start_attack(attack_id: String, extra_rate := 1.0) -> bool:
 	var tele := float(d.get("telegraph", 0.0))
 	if tele > 0.0:
 		_telegraph_left = tele
-		telegraph.emit(attack_id, tele / rate, float(d.get("aoe", 0.0)))
+		telegraph.emit(attack_id, tele, float(d.get("aoe", 0.0)))
 	attack_started.emit(attack_id)
 	return true
 
@@ -153,12 +153,20 @@ func process(delta: float) -> void:
 
 func _process_attack(delta: float) -> void:
 	var prev := t
-	t += delta * rate
+	var first_hit := float(def.hits[0][0])
 	if _telegraph_left > 0.0:
+		# Attaque annoncée : la préparation est ralentie pour que le premier impact tombe
+		# exactement à la fin de l'annonce (cercle au sol, posture) — toujours esquivable.
+		var eff := clampf((first_hit - t) / maxf(_telegraph_left, delta), 0.0, rate)
 		_telegraph_left -= delta
+		t += delta * eff
+		motor.animator.set_play_rate(StringName(def.anim), eff)
+		if _telegraph_left <= 0.0:
+			motor.animator.set_play_rate(StringName(def.anim), rate)
+	else:
+		t += delta * rate
 	motor.animator.tick(delta)
 	# Orientation : libre avant le premier impact (vise la cible), figée ensuite.
-	var first_hit := float(def.hits[0][0])
 	if t < first_hit:
 		_face_target(TURN_SPEED * delta)
 	# Élan court, calé sur la fenêtre de l'attaque ; jamais à travers la cible.
@@ -269,8 +277,13 @@ func _apply_window(index: int, mult: float) -> void:
 			_on_parried()
 			return
 
+## Temps écoulé dans la réaction en cours : l'esquive peut l'interrompre après HURT_ESCAPE s.
+const HURT_ESCAPE := 0.28
+var hurt_elapsed := 0.0
+
 func _process_hurt(delta: float) -> void:
 	_hurt_left -= delta
+	hurt_elapsed += delta
 	_brake(delta, 9.0)
 	motor.animator.tick(delta)
 	if _hurt_left <= 0.0:
@@ -314,7 +327,7 @@ func _finish() -> void:
 	action_finished.emit()
 
 func interrupt() -> void:
-	if motor.mode in [CharacterMotor.Mode.ATTACK, CharacterMotor.Mode.CAST, CharacterMotor.Mode.BLOCK]:
+	if motor.mode in [CharacterMotor.Mode.ATTACK, CharacterMotor.Mode.CAST, CharacterMotor.Mode.BLOCK, CharacterMotor.Mode.HURT]:
 		combatant.set_blocking(false)
 		_finish()
 
@@ -341,6 +354,7 @@ func _stagger(hit: HitInfo, strong: bool) -> void:
 	_queued = ""
 	_cast_skill = ""
 	motor.mode = CharacterMotor.Mode.HURT
+	hurt_elapsed = 0.0
 	var anim: StringName = &"hit_knockback" if strong else [&"hit_chest", &"hit_head"][int(Combatant.clock() * 10.0) % 2]
 	motor.animator.restart(anim, 0.06)
 	_hurt_left = float(motor.animator.lengths.get(anim, 0.5)) * (0.9 if strong else 1.1)

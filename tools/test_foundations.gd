@@ -41,7 +41,7 @@ func _test_project_settings() -> void:
 func _test_data() -> void:
 	var gd := _svc("GameData")
 	_ok(gd.loaded, "données chargées sans erreur %s" % [gd.errors])
-	var expected := {&"items": 56, &"skills": 18, &"prefabs": 14, &"npc_roles": 5, &"regions": 1, &"town_lots": 16}
+	var expected := {&"items": 66, &"skills": 18, &"prefabs": 14, &"npc_roles": 5, &"regions": 1, &"town_lots": 16}
 	for t in expected:
 		_ok(gd.count(t) == expected[t], "table %s : %d attendu, %d lu" % [t, expected[t], gd.count(t)])
 	_ok(gd.has(&"items", "weapon_axe"), "lookup objet")

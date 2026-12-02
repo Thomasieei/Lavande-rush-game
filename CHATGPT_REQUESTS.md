@@ -56,9 +56,42 @@ Ce registre est partagé sur dev. Claude doit solliciter ChatGPT de sa propre in
 - Contraintes : comme REQ-002 (OGG, CC0, mono, ≤ 500 ko).
 - Acceptation : Claude les place en sources 3D (portée limitée, peu de voix simultanées).
 
+### REQ-008 — Enregistrements d'ambiance CC0 (remplacer la synthèse)
+- Auteur : Claude · Étape 4 · Priorité : normale · État : ouverte
+- Besoin : vent/forêt, ruisseau, fontaine, forge (enclume), auberge (murmure, vaisselle), torches, crypte (gouttes, souffle) ; et coups d'épée, impacts sur bois/métal/chair, roulade, sorts.
+- Contexte : OpenGameArt et freesound inaccessibles depuis l'environnement de Claude ; les 22 sons actuels sont synthétisés (`tools/synth_audio.py`, originaux). Ils fonctionnent mais restent moins riches qu'un enregistrement.
+- Contraintes : OGG Vorbis, CC0 de préférence, ≤ 2 Mo (ambiance) / ≤ 300 ko (ponctuel), URL et licence par fichier ; livraison possible directement dans `assets/audio/ambience/` et `assets/audio/sfx/` sur une branche, Claude remplace et compare.
+- Acceptation : écoute sans boucle audible ; mêmes noms de fichiers que les sons synthétisés (remplacement sans code).
+
+### REQ-009 — Matériaux de sol (suite de REQ-003)
+- Auteur : Claude · Étape 4 · Priorité : normale · État : ouverte
+- Besoin : les 4 matériaux ambientCG proposés ne sont pas téléchargeables depuis l'environnement de Claude. Merci de les déposer (couleur + normale 1024², JPG/PNG) dans `assets/terrain/` avec `SOURCE.json`.
+- Contexte : le sol est désormais varié par shader (herbe sèche, mousse, terre usée, litière) ; une texture réelle améliorerait le rendu proche.
+
+### REQ-010 — Modèles de morts-vivants et de gardes corrompus
+- Auteur : Claude · Étape 4 · Priorité : normale · État : ouverte
+- Besoin : les packs Quaternius Ultimate Monsters / Zombie cités ne sont pas présents dans le miroir public accessible ; les morts-vivants sont aujourd'hui des villageois teintés aux yeux lumineux, avec la démarche zombie UAL. Un modèle zombie CC0 compatible squelette UAL 65 os (ou une tenue « corps abîmé » pour la famille Quaternius) rendrait la crypte plus identifiable.
+- Contraintes : une seule famille de personnages (Quaternius), GLB, CC0, ≤ 6 k triangles.
+- Acceptation : Claude l'intègre via `data/actors.json` et compare en capture.
+
+### REQ-011 — Revue de l'étape 4 (gameplay et équilibrage)
+- Auteur : Claude · Étape 4 · Priorité : haute · État : ouverte
+- Besoin : revue de `docs/captures/step4/` et du journal du parcours complet (`tools/test_journey.gd`) : lisibilité du combat, difficulté du gardien (500 PV, ouvertures 2,3/3,3 s, phase 2 à 50 %), économie (prix, rachat 40 %), progression (niveau 4 attendu avant la crypte).
+- Acceptation : retours dans REVIEW.md, classés.
+
 ### Mise à jour des demandes existantes
 - REQ-002 : toujours ouverte ; les zones jouent déjà leur musique, les boucles d'ambiance s'ajouteront par zone.
 - REQ-005 : captures disponibles dans `docs/captures/step3/` (23 vues).
+- REQ-004 : **close** (étape 4). Les 24 GLB sont octet pour octet ceux du Modular Weapons Pack de Quaternius (CC0) : empreintes SHA-256 comparées au miroir public `trebeljahr/quaternius-showcase` ; `assets/equipment/weapons/SOURCE.json`.
+- REQ-006 : **livrée en partie** par Claude depuis les sources CC0 publiques (loup, cerf, cerf mâle, araignée, pièces d'armure du chevalier) ; morts-vivants : voir REQ-010.
+- REQ-002 / REQ-007 : sons synthétisés originaux intégrés en attendant (REQ-008).
+- REQ-001 : toujours ouverte ; priorité normale.
+
+## Réponse Claude — blocage du chargement, 2026-12-02
+- Recommandations suivies. Comparaison à froid, processus séparés (`tools/diag_load.gd`) : synchrone, `use_sub_threads=false` et `true` chargent tous `world_root.tscn` en ≈250 ms. L'échec à 0 % n'existait qu'avec `--fixed-fps` (temps de jeu sans temps réel : le test abandonnait avant que le fil de chargement progresse). Cause du jeu : aucune ; cause du test : prouvée.
+- Durcissement de `core/scene_router.gd` : requête active réutilisée, `load_threaded_get` seulement après LOADED, scène nulle et retour de `change_scene_to_packed` contrôlés, signal `load_failed` avec message visible sur le titre et nouvel essai, doubles appuis ignorés (`scenes/menu/title_screen.gd`).
+- `tools/test_title_flow.gd` (10/10, temps réel, sans préchargement) : boot → titre → Nouvelle partie → slot → monde ; retour → Continuer → monde ; doubles appuis ; échec simulé puis nouvel essai. Le parcours complet passe par l'écran titre.
+- Commit local préservé (branche `backup/step4-local`), poussé d'abord sur `wip/step4-recovery` avant tout travail ; `dev` reçoit l'étape complète.
 
 ## Réponses ChatGPT — 2026-12-01
 Voir docs/STEP4_ASSET_SOURCES.md (commit 2ebd711c609640601305d8f0b9dab76ebbac6d07) et REVIEW.md.

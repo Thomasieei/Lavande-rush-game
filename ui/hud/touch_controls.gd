@@ -29,7 +29,8 @@ var buttons: Array[TouchButton] = []
 var enabled := true
 var _finger_button: Dictionary = {}
 var _camera_fingers: Dictionary = {}
-var _skill_icons := {}
+var _skill_paths := {}
+var painter: ButtonPainter
 
 func bind(p: Player) -> void:
 	player = p
@@ -40,6 +41,9 @@ func bind(p: Player) -> void:
 	root.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(root)
 	_build_joystick()
+	# Peintre unique de tous les boutons (au-dessus d'eux dans l'ordre de dessin).
+	painter = ButtonPainter.new()
+	painter.name = "ButtonPainter"
 	btn_attack = _button("res://ui/icons/attack.svg", 62.0, ATTACK_CENTER)
 	btn_heavy = _button("res://ui/icons/heavy.svg", 38.0, Vector2(-268, -128))
 	btn_block = _button("res://ui/icons/block.svg", 40.0, Vector2(-222, -236))
@@ -69,6 +73,8 @@ func bind(p: Player) -> void:
 	for i in 4:
 		skill_buttons[i].pressed.connect(func(): _use_skill(i))
 	btn_interact.visible = false
+	painter.buttons = buttons
+	root.add_child(painter)
 	prompt = Label.new()
 	prompt.add_theme_font_size_override("font_size", 19)
 	prompt.add_theme_color_override("font_color", EternalTheme.LIGHT)
@@ -135,7 +141,7 @@ func set_enabled(on: bool) -> void:
 		_camera_fingers.clear()
 
 func _process(_delta: float) -> void:
-	if player == null:
+	if player == null or not root.visible:
 		return
 	if btn_interact.visible and player.interaction.focus:
 		prompt.text = player.interaction.focus.prompt
@@ -156,9 +162,9 @@ func _process(_delta: float) -> void:
 		b.visible = not sk.is_empty()
 		if sk.is_empty():
 			continue
-		if not _skill_icons.has(sk):
-			_skill_icons[sk] = load("res://" + str(GameData.get_entry(&"skills", sk).icon))
-		b.icon = _skill_icons[sk]
+		if _skill_paths.get(i, "") != sk:
+			_skill_paths[i] = sk
+			b.set_icon_path("res://" + str(GameData.get_entry(&"skills", sk).icon))
 		var cd := GameData.get_entry(&"skills", sk)
 		b.cooldown = player.fight.cooldown_left(sk) / maxf(float(cd.get("cooldown", 1.0)), 0.01)
 		b.dimmed = not player.fight.skill_ready(sk) and b.cooldown <= 0.0

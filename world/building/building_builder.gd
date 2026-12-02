@@ -342,8 +342,11 @@ static func merge_list(list: Array, relative_to: Node3D) -> ArrayMesh:
 	for key in tools:
 		var st: SurfaceTool = tools[key]
 		st.index()
-		st.generate_tangents()
 		var arrays := st.commit_to_arrays()
+		if arrays[Mesh.ARRAY_TEX_UV] != null:   # modèles sans UV (accessoires RPG) : pas de tangentes
+			st.create_from_arrays(arrays)
+			st.generate_tangents()
+			arrays = st.commit_to_arrays()
 		importer.add_surface(Mesh.PRIMITIVE_TRIANGLES, arrays, [], {}, mats[key], key)
 	importer.generate_lods(25.0, 60.0, [])
 	return importer.get_mesh()

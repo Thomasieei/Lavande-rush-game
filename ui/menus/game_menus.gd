@@ -47,7 +47,7 @@ func open_inventory() -> void:
 	var s := InventoryScreen.new()
 	s.closed.connect(_closed)
 	_show(s)
-	s.open(player, hud.portrait.texture)
+	s.open(player, hud.ident.portrait_tex)
 
 func open_journal() -> void:
 	var s := JournalScreen.new()

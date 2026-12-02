@@ -13,21 +13,11 @@ var _tex: Texture2D
 var _bounds := Rect2()
 var _zone := ""
 var _font: Font
-var _frame: Control
 
 func setup(wr: Node, p: Node3D) -> void:
 	world_root = wr
 	player = p
 	_font = EternalTheme.get_theme().default_font
-	if not full:
-		var m := ShaderMaterial.new()
-		m.shader = load("res://ui/hud/circle_mask.gdshader")
-		material = m
-		_frame = Control.new()
-		_frame.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-		_frame.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		_frame.draw.connect(_draw_frame)
-		add_child(_frame)
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 func _load_zone(z: String) -> void:
@@ -45,9 +35,14 @@ func _process(_d: float) -> void:
 		return
 	if world_root.zone_id != _zone:
 		_load_zone(world_root.zone_id)
-	queue_redraw()
-	if _frame:
-		_frame.queue_redraw()
+	# 15 rafraîchissements par seconde suffisent à une mini-carte (moins de travail 2D).
+	_acc += _d
+	if _acc >= 1.0 / 15.0 or full:
+		_acc = 0.0
+		queue_redraw()
+
+var _acc := 0.0
+var _labels: Array = []
 
 func world_to_map(p: Vector3, center: Vector3) -> Vector2:
 	var s := size.x * 0.5 / radius_m
@@ -57,25 +52,43 @@ func _draw() -> void:
 	if player == null:
 		return
 	var c := player.global_position
-	draw_rect(Rect2(Vector2.ZERO, size), Color("#141c24"))
-	if _tex:
-		# Région de texture correspondant au carré visible.
-		var tw := float(_tex.get_width())
-		var th := float(_tex.get_height())
-		var u0 := (c.x - radius_m - _bounds.position.x) / _bounds.size.x * tw
-		var v0 := (c.z - radius_m - _bounds.position.y) / _bounds.size.y * th
-		var uw := radius_m * 2.0 / _bounds.size.x * tw
-		var vh := radius_m * 2.0 / _bounds.size.y * th
-		draw_texture_rect_region(_tex, Rect2(Vector2.ZERO, size), Rect2(u0, v0, uw, vh))
+	var saved_r := radius_m
+	if full and _tex:
+		# Carte plein écran : toute la zone, centrée sur ses limites (aucune bordure étirée).
+		c = Vector3(_bounds.get_center().x, 0.0, _bounds.get_center().y)
+		radius_m = maxf(_bounds.size.x, _bounds.size.y) * 0.5
+	_labels.clear()
+	# Carte : disque (ou carré en plein écran) texturé par la vue de dessus, découpé par la
+	# géométrie elle-même (aucun shader de masque).
+	var mid := size * 0.5
+	var pts := PackedVector2Array()
+	var uvs := PackedVector2Array()
+	var segs := 48
+	for i in segs:
+		var a := TAU * i / segs
+		var d := Vector2(cos(a), sin(a))
+		if full:
+			d = d / maxf(absf(d.x), absf(d.y))
+		pts.append(mid + d * mid.x)
+		var wpos := Vector2(c.x, c.z) + d * radius_m
+		uvs.append(((wpos - _bounds.position) / _bounds.size) if _tex else Vector2.ZERO)
+	if _tex and full:
+		var a := world_to_map(Vector3(_bounds.position.x, 0, _bounds.position.y), c)
+		var b := world_to_map(Vector3(_bounds.end.x, 0, _bounds.end.y), c)
+		draw_texture_rect(_tex, Rect2(a, b - a), false)
+	elif _tex:
+		draw_polygon(pts, PackedColorArray([Color.WHITE]), uvs, _tex)
+	else:
+		draw_colored_polygon(pts, Color("#141c24"))
 	var tree := get_tree()
 	# Ennemis proches (points rouges), butin (or).
 	for e in tree.get_nodes_in_group(&"enemy"):
 		var n := e as Node3D
-		if n and n.global_position.distance_to(c) < radius_m and not n.combatant.dead:
+		if n and n.global_position.distance_to(c) < radius_m * 0.93 and not n.combatant.dead:
 			var boss := n is GuardianBoss
-			draw_circle(world_to_map(n.global_position, c), 6.0 if boss else 3.2, Color("#e04848") if n.combatant.faction != &"beast" or n.brain.def.behavior != "passive" else Color("#c8c8a0"))
+			_dot(world_to_map(n.global_position, c), 6.0 if boss else 3.2, Color("#e04848") if n.combatant.faction != &"beast" or n.brain.def.behavior != "passive" else Color("#c8c8a0"))
 	for l in tree.get_nodes_in_group(&"loot"):
-		draw_circle(world_to_map((l as Node3D).global_position, c), 3.5, Color("#f0c860"))
+		_dot(world_to_map((l as Node3D).global_position, c), 3.5, Color("#f0c860"))
 	# PNJ de quête.
 	if world_root.population:
 		for id in world_root.population.npcs:
@@ -86,8 +99,12 @@ func _draw() -> void:
 			for q in Quests.quests_for(id):
 				mark = "?" if Quests.state(q) == "ready" else ("!" if mark.is_empty() else mark)
 			var mp := world_to_map(w.global_position, c)
+			if not full and mp.distance_to(mid) > mid.x - 6.0:
+				if mark.is_empty():
+					continue
+				mp = mid + (mp - mid).limit_length(mid.x - 10.0)   # quête hors champ : au bord
 			if mark.is_empty():
-				draw_circle(mp, 3.0, Color("#9fc3e0"))
+				_dot(mp, 3.0, Color("#9fc3e0"))
 			else:
 				_marker(mp, mark, Color("#f0c860") if mark == "!" else Color("#9fe08a"))
 	# Objectifs « atteindre ».
@@ -103,18 +120,26 @@ func _draw() -> void:
 	var f: float = player.get("facing")
 	var dir := Vector2(sin(f), cos(f))
 	var side := Vector2(dir.y, -dir.x)
-	var mid := size * 0.5
-	draw_colored_polygon(PackedVector2Array([mid + dir * 9.0, mid - dir * 6.0 + side * 6.0, mid - dir * 3.0, mid - dir * 6.0 - side * 6.0]), Color.WHITE)
+	var pp := world_to_map(player.global_position, c)
+	draw_colored_polygon(PackedVector2Array([pp + dir * 9.0, pp - dir * 6.0 + side * 6.0, pp - dir * 3.0, pp - dir * 6.0 - side * 6.0]), Color.WHITE)
+	if not full:
+		draw_texture_rect(IconAtlas.ring(2.5 * 63.0 / mid.x), Rect2(Vector2.ZERO, size), false, EternalTheme.GOLD)
+		_labels.append([Vector2(mid.x - 6, 16), "N", EternalTheme.GOLD, 14])
+	radius_m = saved_r
+	for l in _labels:
+		draw_string(_font, l[0], l[1], HORIZONTAL_ALIGNMENT_LEFT if l[1] == "N" else HORIZONTAL_ALIGNMENT_CENTER, -1 if l[1] == "N" else 16, l[3], l[2])
+
+## Point (texture d'atlas : regroupé avec les autres marqueurs en un seul appel).
+func _dot(p: Vector2, r: float, col: Color) -> void:
+	draw_texture_rect(IconAtlas.disc(), Rect2(p - Vector2(r, r), Vector2(r, r) * 2.0), false, col)
 
 func _marker(p: Vector2, s: String, col: Color) -> void:
-	draw_circle(p, 8.0, Color(0.05, 0.06, 0.08, 0.9))
-	draw_arc(p, 8.0, 0, TAU, 20, col, 1.5, true)
-	draw_string(_font, p + Vector2(-8, 6), s, HORIZONTAL_ALIGNMENT_CENTER, 16, 15, col)
+	_dot(p, 8.0, Color(0.05, 0.06, 0.08, 0.9))
+	draw_texture_rect(IconAtlas.ring(12.0), Rect2(p - Vector2(8, 8), Vector2(16, 16)), false, col)
+	_labels.append([p + Vector2(-8, 6), s, col, 15])
 
 func _diamond(p: Vector2, col: Color) -> void:
-	draw_colored_polygon(PackedVector2Array([p + Vector2(0, -7), p + Vector2(6, 0), p + Vector2(0, 7), p + Vector2(-6, 0)]), col)
+	draw_set_transform(p, PI * 0.25)
+	draw_texture_rect(IconAtlas.white(), Rect2(-4.5, -4.5, 9, 9), false, col)
+	draw_set_transform(Vector2.ZERO)
 
-func _draw_frame() -> void:
-	var r := size.x * 0.5
-	_frame.draw_arc(size * 0.5, r - 1.0, 0, TAU, 64, EternalTheme.GOLD, 2.5, true)
-	_frame.draw_string(_font, Vector2(r - 6, 16), "N", HORIZONTAL_ALIGNMENT_LEFT, -1, 14, EternalTheme.GOLD)

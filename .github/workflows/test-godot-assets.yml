@@ -11,6 +11,11 @@ on:
       - 'tools/test_foundations.gd'
       - 'tools/test_player.gd'
       - 'tools/test_region.gd'
+      - 'tools/test_rpg.gd'
+      - 'tools/test_title_flow.gd'
+      - 'tools/test_journey.gd'
+      - 'game/**'
+      - 'ui/**'
       - 'world/**'
       - 'assets/shaders/**'
       - 'actors/**'
@@ -29,7 +34,7 @@ permissions:
 jobs:
   smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - name: Fetch pinned Godot 4.7.2
@@ -52,6 +57,15 @@ jobs:
           if grep -Eq 'SCRIPT ERROR:|Parse Error:|Failed loading resource' /tmp/player.log; then exit 1; fi
           "$godot" --headless --fixed-fps 30 --path . --script tools/test_region.gd 2>&1 | tee /tmp/region.log
           if grep -Eq 'SCRIPT ERROR:|Parse Error:|Failed loading resource' /tmp/region.log; then exit 1; fi
+          # Étape 4 : règles RPG et sécurité des données, entrée réelle par l'écran titre
+          # (temps réel, sans --fixed-fps), parcours complet joué par les commandes du joueur.
+          "$godot" --headless --fixed-fps 30 --path . --script tools/test_rpg.gd 2>&1 | tee /tmp/rpg.log
+          if grep -Eq 'SCRIPT ERROR:|Parse Error:|FAIL:' /tmp/rpg.log; then exit 1; fi
+          "$godot" --headless --path . --script tools/test_title_flow.gd 2>&1 | tee /tmp/title.log
+          if grep -Eq 'SCRIPT ERROR:|Parse Error:|FAIL:' /tmp/title.log; then exit 1; fi
+          timeout 3300 "$godot" --headless --fixed-fps 30 --path . --script tools/test_journey.gd > /tmp/journey.log 2>&1
+          grep -E '^ *ok|FAIL:|PARCOURS|JOURNEY' /tmp/journey.log
+          if grep -Eq 'Parse Error:|FAIL:' /tmp/journey.log; then exit 1; fi
       - name: Upload diagnostics
         if: always()
         uses: actions/upload-artifact@v4
@@ -63,3 +77,6 @@ jobs:
             /tmp/foundations.log
             /tmp/player.log
             /tmp/region.log
+            /tmp/rpg.log
+            /tmp/title.log
+            /tmp/journey.log

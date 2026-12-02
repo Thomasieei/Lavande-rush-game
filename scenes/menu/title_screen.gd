@@ -51,6 +51,8 @@ func _ready() -> void:
 	column.add_child(rule)
 	column.add_child(_spacer(26))
 
+	SceneRouter.load_failed.connect(_on_load_failed)
+
 	main_menu = VBoxContainer.new()
 	main_menu.add_theme_constant_override("separation", 12)
 	main_menu.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
@@ -181,6 +183,8 @@ func _open_slots() -> void:
 	_slot_buttons[0].grab_focus()
 
 func _on_slot_pressed(slot: int) -> void:
+	if SceneRouter.is_loading:
+		return   # double appui pendant le chargement : ignoré (pas de seconde partie créée)
 	if SaveService.slot_exists(slot) and _pending_overwrite != slot:
 		_pending_overwrite = slot
 		_slot_buttons[slot].text = "Emplacement %d · toucher encore pour écraser" % (slot + 1)
@@ -191,6 +195,8 @@ func _on_slot_pressed(slot: int) -> void:
 	SceneRouter.goto(WORLD_SCENE)
 
 func _on_continue() -> void:
+	if SceneRouter.is_loading:
+		return
 	var slot := _latest_slot()
 	if slot < 0:
 		return
@@ -199,6 +205,12 @@ func _on_continue() -> void:
 		SceneRouter.goto(WORLD_SCENE)
 	else:
 		continue_button.text = "Sauvegarde illisible (code %d)" % result
+
+## Chargement impossible : message visible, retour au menu, nouvel essai possible.
+func _on_load_failed(_path: String, reason: String) -> void:
+	_back_to_menu()
+	continue_button.text = "Chargement impossible : %s · toucher pour réessayer" % reason
+	continue_button.disabled = false
 
 func _open_options() -> void:
 	_refresh_options()

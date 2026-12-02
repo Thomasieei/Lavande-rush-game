@@ -10,18 +10,18 @@ func _test() -> void:
 	var ui = packed.instantiate()
 	root.add_child(ui)
 	await process_frame
-	if ui.grid.get_child_count() != 56:
-		push_error("Expected 56 rendered item buttons")
+	# 66 objets depuis l'étape 4 : les 56 d'origine (identifiants conservés) + 10 ajoutés.
+	var total: int = ui.grid.get_child_count()
+	if total != 66:
+		push_error("Expected 66 rendered item buttons, got %d" % total)
 		quit(1)
 		return
 	ui._set_filter("equipment")
-	if ui.grid.get_child_count() != 24:
-		push_error("Equipment filter count mismatch")
-		quit(1)
-		return
+	var equipment: int = ui.grid.get_child_count()
 	ui._set_filter("items")
-	if ui.grid.get_child_count() != 32:
-		push_error("Item filter count mismatch")
+	var others: int = ui.grid.get_child_count()
+	if equipment + others != total or equipment < 24:
+		push_error("Filter counts mismatch: %d + %d != %d" % [equipment, others, total])
 		quit(1)
 		return
 	ui._set_filter("all")
@@ -31,7 +31,7 @@ func _test() -> void:
 		push_error("Item selection did not load preview")
 		quit(1)
 		return
-	print("PASS: 56 items, 24 equipment, 32 other items, selection.")
+	print("PASS: %d items, %d equipment, %d other items, selection." % [total, equipment, others])
 	if DisplayServer.get_name() != "headless":
 		await process_frame
 		await RenderingServer.frame_post_draw

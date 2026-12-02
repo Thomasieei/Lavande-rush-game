@@ -1,9 +1,10 @@
 {
-  "build_ms": 1154,
+  "build_ms": 2033,
   "cells": 548,
-  "lights": 56,
-  "nav_polygons": 565,
-  "nodes": 1639,
+  "guardian_room": 34,
+  "lights": 58,
+  "nav_polygons": 579,
+  "nodes": 1645,
   "points": 11,
   "props": 64,
   "walls": 518

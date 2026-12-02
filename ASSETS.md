@@ -10,22 +10,27 @@ Mis à jour à chaque étape. Niveaux d'intégration : **importé** (Godot l'imp
 | `assets/animations/ual1`, `ual2` | 2 × 43 clips (sur place + root-motion), importés en bibliothèques d'animation | Quaternius Universal Animation Library 1 et 2 (CC0, `License.txt`) | **intégré** : 13 clips utilisés (`data/animations.json`), courbe root-motion de la roulade |
 | `assets/fonts/` | Cinzel, Noto Sans (sous-ensemble latin) | Google Fonts, OFL 1.1 (`SOURCE.json`) | **intégré** |
 | `ui/icons/` | 4 icônes de contrôle (saut, sprint, esquive, interaction) | Originales ETERNAL | **intégré** |
-| `assets/shaders/` | `terrain_region`, `water_mobile`, `foliage_wind` (texture d'origine + vent), `megakit_array`, `torch_flame`, `prototype_grid` ; `portal_mobile` | Code original | **intégrés** sauf `portal_mobile` |
+| `assets/shaders/` | `terrain_region`, `water_mobile`, `foliage_wind`, `megakit_array`, `torch_flame`, `prototype_grid`, `fx_additive`, `telegraph`, `rune_circle` ; `portal_mobile` | Code original | **intégrés** sauf `portal_mobile` |
 | `assets/architecture/array/` | 3 bandes (albédo 1024, normales 1024, ORM 512) × 13 couches + `layers.json` + matériau | Dérivées des textures MegaKit (CC0) par `tools/build_material_array.gd` ; sources intactes | **intégré** (bâtiments et décors fusionnés) |
 | `assets/audio/music`, `assets/audio/impacts` | 5 musiques, pas Kenney | voir plus bas | **intégrés** : musique du bourg et de la crypte, pas herbe/pierre/bois |
 | `world/prefabs/` | 14 bâtiments `.scn` (coque, intérieur, HLOD, collisions, points) | `tools/build_prefabs.gd` depuis `specs_source.py` (MegaKit + props) | **intégré** (bourg) |
 | `world/regions/bourg_reference/` | `overworld.scn`, `dungeon.scn`, plans sources, points d'activité, rapports | `tools/build_region.gd`, `tools/build_dungeon.gd` | **intégré**, test `test_region.gd` |
 | `assets/props/` | 94 modèles d'objets | Quaternius, licence `License_Standard.txt` (CC0) | **intégrés** : mobilier des intérieurs, étals, accessoires du bourg et de la crypte (~45 modèles) |
-| `data/items.json` + `assets/ui/eternal_items/` | 56 objets, 56 vignettes 512 px rendues depuis les modèles | Rendus originaux (`tools/render_item_icons.gd`) | importé, aperçu d'inventaire testé ; pas encore en jeu |
+| `data/items.json` + `assets/ui/eternal_items/` | 66 objets (56 IDs d'origine + 10), 66 vignettes rendues depuis les modèles 3D | Rendus originaux (`tools/render_item_icons.gd`, `tools/items_source.py`) | **intégré** : inventaire, boutiques, butin, HUD (tests RPG 86/86) |
+| `assets/equipment/weapons/` | 24 armes GLB | Quaternius Modular Weapons Pack, CC0 — empreintes SHA-256 identiques au miroir `trebeljahr/quaternius-showcase` (`SOURCE.json`) | **intégré** : épées, haches, lances, boucliers en main (joueur et gardes) |
+| `assets/creatures/` | loup, cerf, cerf mâle, araignée ; casques et épaulières (gardien) | Quaternius Ultimate Animated Animals, Easy Enemy, Knight (CC0, `SOURCE.json` par dossier ; sources publiques, rien de `quarantine/`) | **intégré** : créatures de la forêt, gardien |
+| `assets/props/rpg/` | 8 objets (os, crâne, cristal, lingots…) | Quaternius Ultimate RPG Pack (CC0, `SOURCE.json`) | **intégré** : butin, salle du gardien |
+| `assets/audio/sfx/`, `assets/audio/ambience/` | 14 sons d'action, 8 ambiances bouclées | Synthèse originale ETERNAL (`tools/synth_audio.py`, `SOURCE.json`) — en attendant des enregistrements CC0 (REQ-008) | **intégré** : combat, interface, ambiances spatialisées |
+| `assets/ui/maps/` | vues de dessus bourg et crypte | Rendus originaux (`tools/bake_minimap.gd`) | **intégré** : mini-carte, carte |
+| `ui/icons/` (ajouts) | attaque, lourde, garde, verrouillage, menu, sac, journal, carte, potion | Originales ETERNAL | **intégré** |
+| `assets/ui/skills_draft/` | 18 icônes de compétences | Originales | **intégré** : 6 compétences jouables ; 12 pouvoirs exceptionnels prévus (étape 8) |
 
 ## Importés, pas encore utilisés en jeu
 
 | Dossier | Contenu | Source / licence | Prévu |
 |---|---|---|---|
-| `assets/equipment/weapons/` | 24 armes GLB | Source non documentée dans le dépôt : **à préciser avant intégration** | Étape 4 (sockets de main déjà prêts) |
 | `assets/audio/` | 282 sons OGG (RPG, impacts, interface) + 5 musiques MP3 | Kenney (CC0) ; musiques OpenGameArt (CC0, `docs/MUSIC_IMPORT.json`, écoute à valider) | Étapes 3–4 |
 | `assets/vfx/` | 195 textures de particules + 6 effets Godot | Kenney Particle Pack (CC0) ; scènes générées | Étape 4 |
-| `assets/ui/skills_draft/` | 18 icônes de compétences SVG | Originales, brouillons | Étape 4 |
 
 ## Quarantaine (`quarantine/`, exclue du jeu)
 

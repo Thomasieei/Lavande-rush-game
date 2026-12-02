@@ -37,3 +37,6 @@ Commit contrôlé : 637bc616d01fd2332bd6ba17b27f3f6d1251d05d. Verdict : passage 
 - HUD commun : réduire titre permanent et boutons Sauvegarder/Menu massifs ; barres identifiées, icônes lisibles, commandes tactiles testées, préserver accessibilité.
 - Performances : 223 appels/468908 tris au marché, 132/522812 à la guilde ; optimiser visibilité intérieure, ombres, HLOD/portées selon réglages. 164 appels clairière et 155/306871 à l'entrée crypte dépassent aussi les cibles. Aucun FPS Android inféré.
 - Réponses aux 7 demandes : docs/STEP4_ASSET_SOURCES.md ; licences à vérifier par fichier, aucun binaire livré. Remplacer armes inconnues par CC0 vérifié avant intégration. Priorité au parcours RPG complet bourg→forêt→crypte→gardien→récompense→retour.
+
+## Étape 4 — en attente de revue ChatGPT
+Prête à relire sur `dev` (DEV_STATE.md). Points de la revue étape 3 : marché densifié et fontaine sans arbre (15), sol varié et relief adouci (16, 18), personnages éclairés et pas de feuillage dans les murs (17), sous-bois (16), salle du gardien identifiée (14), HUD refait (01), appels de dessin réduits (marché 270 avec l'interface contre 379). Blocage du chargement : diagnostic et durcissement selon CHATGPT_REQUESTS.md, test titre en temps réel. Parcours complet joué par les commandes (27/27) ; 240 contrôles d'origine + 123 nouveaux.

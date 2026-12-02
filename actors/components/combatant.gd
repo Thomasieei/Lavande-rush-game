@@ -17,6 +17,10 @@ var power := 0.0                 # bonus de dégâts additif
 var defense := 0.0
 var poise_max := 30.0
 var poise := 30.0
+## Après une mise à terre / un déséquilibre, brève protection contre un nouveau déséquilibre
+## (les dégâts passent toujours) : aucun enchaînement d'étourdissements sans issue.
+const STAGGER_GUARD := 1.1
+var stagger_guard_until := -100.0
 var radius := 0.4
 var height := 1.8
 var blocking := false
@@ -106,9 +110,10 @@ func receive(hit: HitInfo) -> String:
 	if result == "hit":
 		poise -= hit.poise
 		var heavy := hit.reaction in ["heavy", "knockback"]
-		if poise <= 0.0 or (heavy and not super_armor):
+		if (poise <= 0.0 or (heavy and not super_armor)) and clock() >= stagger_guard_until:
 			poise = poise_max
 			result = "stagger"
+			stagger_guard_until = clock() + STAGGER_GUARD
 	if stats.current[&"health"] <= 0.0:
 		dead = true
 		result = "killed"

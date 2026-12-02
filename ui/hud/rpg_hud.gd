@@ -15,13 +15,8 @@ const BAR_W := 236.0
 var world_root: Node
 var player: Player
 var root: Control
-var portrait: TextureRect
-var name_label: Label
-var level_label: Label
+var ident: IdentityPanel
 var bars := {}
-var xp_fill: ColorRect
-var xp_back: Panel
-var coins_label: Label
 var minimap: Minimap
 var tracker: VBoxContainer
 var notify_box: VBoxContainer
@@ -60,7 +55,7 @@ func setup(wr: Node, p: Player) -> void:
 		_on_resource(r, player.stats.current[r], player.stats.max_of(r))
 	EventBus.xp_changed.connect(func(_x, _l, _n): _refresh_xp())
 	EventBus.level_up.connect(_on_level_up)
-	EventBus.coins_changed.connect(func(c): coins_label.text = "%d" % c)
+	EventBus.coins_changed.connect(func(_c): _refresh_xp())
 	EventBus.notify.connect(notify)
 	EventBus.quest_changed.connect(func(_q): _refresh_tracker())
 	EventBus.combat_hit.connect(_on_combat_hit)
@@ -68,118 +63,21 @@ func setup(wr: Node, p: Player) -> void:
 	EventBus.equipment_changed.connect(func(_s, _i): refresh_portrait())
 	player.fight.lock_changed.connect(func(_t): pass)
 	_refresh_xp()
-	coins_label.text = "%d" % RPG.coins()
 	_refresh_tracker()
 	refresh_portrait()
 
 # --- Identité et ressources ---------------------------------------------------------------
 
 func _build_identity() -> void:
-	var frame := Control.new()
-	frame.position = Vector2(18, 14)
-	root.add_child(frame)
-	var ring := Panel.new()
-	ring.size = Vector2(92, 92)
-	ring.add_theme_stylebox_override("panel", EternalTheme.style(Color(0.05, 0.07, 0.09, 0.85), EternalTheme.GOLD, 46, 2))
-	frame.add_child(ring)
-	portrait = TextureRect.new()
-	portrait.position = Vector2(4, 4)
-	portrait.size = Vector2(84, 84)
-	portrait.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	portrait.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
-	var mask := ShaderMaterial.new()
-	mask.shader = load("res://ui/hud/circle_mask.gdshader")
-	portrait.material = mask
-	frame.add_child(portrait)
-	var badge := Panel.new()
-	badge.position = Vector2(62, 64)
-	badge.size = Vector2(34, 30)
-	badge.add_theme_stylebox_override("panel", EternalTheme.style(Color(0.1, 0.08, 0.05, 0.95), EternalTheme.GOLD, 8, 2))
-	frame.add_child(badge)
-	level_label = Label.new()
-	level_label.position = Vector2(62, 64)
-	level_label.size = Vector2(34, 30)
-	level_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	level_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	level_label.add_theme_font_override("font", _font_title)
-	level_label.add_theme_font_size_override("font_size", 17)
-	level_label.add_theme_color_override("font_color", EternalTheme.GOLD)
-	frame.add_child(level_label)
-	name_label = Label.new()
-	name_label.position = Vector2(104, 0)
-	name_label.text = "Habitant du bourg"
-	name_label.add_theme_font_override("font", _font_title)
-	name_label.add_theme_font_size_override("font_size", 17)
-	name_label.add_theme_color_override("font_color", EternalTheme.GOLD)
-	name_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.8))
-	name_label.add_theme_constant_override("outline_size", 5)
-	frame.add_child(name_label)
-	var y := 26.0
-	var defs := [[&"health", "PV", Color("#c4454f"), 15.0], [&"mana", "MANA", Color("#4c8fd6"), 11.0], [&"stamina", "END", Color("#d8b45a"), 11.0]]
-	for d in defs:
-		var stat: StringName = d[0]
-		var back := Panel.new()
-		back.position = Vector2(104, y)
-		back.size = Vector2(BAR_W, d[3])
-		back.add_theme_stylebox_override("panel", EternalTheme.style(Color(0.03, 0.05, 0.07, 0.78), Color(EternalTheme.LINE, 0.9), 4))
-		frame.add_child(back)
-		var fill := ColorRect.new()
-		fill.color = d[2]
-		fill.position = Vector2(2, 2)
-		fill.size = Vector2(BAR_W - 4, d[3] - 4)
-		back.add_child(fill)
-		var tag := Label.new()
-		tag.text = d[1]
-		tag.position = Vector2(104 + BAR_W + 6, y - 5)
-		tag.add_theme_font_size_override("font_size", 12)
-		tag.add_theme_color_override("font_color", Color(d[2], 1.0).lightened(0.25))
-		tag.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.9))
-		tag.add_theme_constant_override("outline_size", 4)
-		frame.add_child(tag)
-		var val := Label.new()
-		val.position = Vector2(110, y - 4)
-		val.add_theme_font_size_override("font_size", 12 if stat == &"health" else 10)
-		val.add_theme_color_override("font_color", Color(1, 1, 1, 0.95))
-		val.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.9))
-		val.add_theme_constant_override("outline_size", 4)
-		frame.add_child(val)
-		bars[stat] = {"fill": fill, "back": back, "value": val}
-		y += d[3] + 5.0
-	xp_back = Panel.new()
-	xp_back.position = Vector2(104, y + 1)
-	xp_back.size = Vector2(BAR_W, 6)
-	xp_back.add_theme_stylebox_override("panel", EternalTheme.style(Color(0.03, 0.05, 0.07, 0.7), Color(EternalTheme.LINE, 0.6), 3))
-	frame.add_child(xp_back)
-	xp_fill = ColorRect.new()
-	xp_fill.color = Color("#a46ae0")
-	xp_fill.position = Vector2(1, 1)
-	xp_fill.size = Vector2(0, 4)
-	xp_back.add_child(xp_fill)
-	var coin := TextureRect.new()
-	coin.texture = load("res://assets/ui/eternal_items/prop_coin.png")
-	coin.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	coin.position = Vector2(102, y + 9)
-	coin.size = Vector2(22, 22)
-	frame.add_child(coin)
-	coins_label = Label.new()
-	coins_label.position = Vector2(126, y + 9)
-	coins_label.add_theme_font_size_override("font_size", 15)
-	coins_label.add_theme_color_override("font_color", EternalTheme.GOLD)
-	coins_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.9))
-	coins_label.add_theme_constant_override("outline_size", 4)
-	frame.add_child(coins_label)
+	ident = IdentityPanel.new()
+	root.add_child(ident)
 
 func _on_resource(stat: StringName, value: float, max_value: float) -> void:
-	if not bars.has(stat):
-		return
-	var b: Dictionary = bars[stat]
-	b.fill.size.x = (BAR_W - 4.0) * clampf(value / max_value, 0.0, 1.0)
-	b.value.text = "%d / %d" % [int(ceil(value)), int(max_value)]
+	ident.set_value(stat, value, max_value)
 
 func _refresh_xp() -> void:
-	level_label.text = str(RPG.level())
 	var need := RPG.xp_to_next()
-	xp_fill.size.x = (BAR_W - 2.0) * (float(RPG.xp()) / need if need > 0 else 1.0)
+	ident.set_info(RPG.level(), float(RPG.xp()) / need if need > 0 else 1.0, RPG.coins())
 
 func _on_level_up(l: int) -> void:
 	_refresh_xp()
@@ -196,7 +94,7 @@ func refresh_portrait() -> void:
 	vp.size = Vector2i(192, 192)
 	vp.own_world_3d = true
 	vp.transparent_bg = false
-	vp.render_target_update_mode = SubViewport.UPDATE_ONCE
+	vp.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 	add_child(vp)
 	_portrait_vp = vp
 	var env := WorldEnvironment.new()
@@ -234,7 +132,35 @@ func refresh_portrait() -> void:
 	cam.position = Vector3(0.12, 1.62, 0.9)
 	cam.look_at(Vector3(0.0, 1.55, 0.0))
 	cam.current = true
-	portrait.texture = vp.get_texture()
+	# Rendu une seule fois, puis découpé en disque et copié dans l'atlas : le portrait est
+	# dessiné dans le même lot que le reste du bloc d'identité ; le sous-viewport est libéré.
+	# Quelques images de rendu (squelette posé, textures chargées), puis capture unique.
+	var img: Image = null
+	for k in 12:
+		await RenderingServer.frame_post_draw
+		if not is_instance_valid(vp) or vp != _portrait_vp:
+			return
+		if k < 2:
+			continue
+		img = vp.get_texture().get_image()
+		var mid := img.get_pixel(img.get_width() / 2, img.get_height() / 2)
+		if mid.r + mid.g + mid.b > 0.25:   # visage rendu (pas seulement le fond)
+			break
+	vp.render_target_update_mode = SubViewport.UPDATE_DISABLED
+	img.convert(Image.FORMAT_RGBA8)
+	img.resize(IconAtlas.CELL, IconAtlas.CELL, Image.INTERPOLATE_LANCZOS)
+	var cc := Vector2(IconAtlas.CELL, IconAtlas.CELL) * 0.5
+	for y in IconAtlas.CELL:
+		for x in IconAtlas.CELL:
+			var d := Vector2(x + 0.5, y + 0.5).distance_to(cc)
+			var a := clampf(cc.x - 1.0 - d, 0.0, 1.0)
+			if a < 1.0:
+				var col := img.get_pixel(x, y)
+				col.a *= a
+				img.set_pixel(x, y, col)
+	ident.set_portrait(IconAtlas.put("#portrait", img))
+	vp.queue_free()
+	_portrait_vp = null
 
 # --- Mini-carte, menu, suivi -----------------------------------------------------------------
 
@@ -261,6 +187,9 @@ func _build_minimap() -> void:
 		var sig: Signal = signals[i]
 		b.pressed.connect(func(): Sfx.ui("ui_click"); sig.emit())
 		_menu_buttons.append(b)
+	var painter := ButtonPainter.new()
+	painter.buttons = _menu_buttons
+	root.add_child(painter)
 
 func _build_tracker() -> void:
 	tracker = VBoxContainer.new()

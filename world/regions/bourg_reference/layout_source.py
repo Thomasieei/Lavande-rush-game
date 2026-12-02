@@ -24,7 +24,7 @@ L = {
     [-30, -130, 40, 6], [55, -120, 35, 7],
   ],
   "noise": {"amp": 2.2, "freq": 0.018},
-  "edge_rise": {"width": 34, "height": 22},                   # remparts naturels aux bords du monde
+  "edge_rise": {"width": 56, "height": 24},                   # remparts naturels aux bords du monde
   # Zones aplanies : rectangles (cx, cz, w, d, hauteur, fondu)
   "flats": [
     [0, 0, 176, 146, 0.0, 14],          # bourg
@@ -57,6 +57,9 @@ L = {
     {"id": "foret_nord", "kind": "mixed", "density": 0.013, "poly": [[-170, -72], [170, -72], [172, -290], [-172, -290]]},
     {"id": "bosquet_ouest", "kind": "broadleaf", "density": 0.010, "poly": [[-178, -60], [-120, -60], [-125, 60], [-178, 70]]},
     {"id": "bosquet_est", "kind": "broadleaf", "density": 0.009, "poly": [[118, -60], [178, -60], [178, 140], [120, 140]]},
+    # Lisières qui ferment l'horizon au sud et à l'ouest (pas de crête nue derrière les champs).
+    {"id": "lisiere_sud", "kind": "broadleaf", "density": 0.008, "poly": [[-178, 134], [178, 134], [178, 150], [-178, 150]]},
+    {"id": "lisiere_ouest", "kind": "mixed", "density": 0.009, "poly": [[-178, 70], [-150, 70], [-150, 134], [-178, 134]]},
   ],
   "clear_radius": [[-40, -150, 13], [45, -95, 11], [8, -232, 16], [-106, 34, 18], [0, -66, 10]],
   # Champs cultivés (cx, cz, w, d, culture)

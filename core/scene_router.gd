@@ -5,8 +5,12 @@ extends Node
 
 const FADE_TIME := 0.25
 
+signal load_failed(path: String, reason: String)
+
 var is_loading := false
+var last_error := ""
 var _target := ""
+var _started_ms := 0
 var _layer: CanvasLayer
 var _veil: ColorRect
 var _bar: ProgressBar
@@ -45,18 +49,21 @@ func goto(path: String) -> void:
 		push_error("SceneRouter: scène introuvable " + path)
 		return
 	is_loading = true
+	last_error = ""
 	_target = path
+	_started_ms = Time.get_ticks_msec()
 	EventBus.scene_change_started.emit(path)
 	_bar.value = 0.0
 	_veil.visible = true
 	var tw := create_tween()
 	tw.tween_property(_veil, "modulate:a", 1.0, FADE_TIME)
 	await tw.finished
-	if ResourceLoader.load_threaded_request(path, "PackedScene", true) != OK:
-		push_error("SceneRouter: requête de chargement refusée " + path)
-		is_loading = false
-		_veil.visible = false
-		return
+	# Une requête déjà active pour ce chemin (tentative précédente) est réutilisée, jamais doublée.
+	var st := ResourceLoader.load_threaded_get_status(path)
+	if st != ResourceLoader.THREAD_LOAD_IN_PROGRESS and st != ResourceLoader.THREAD_LOAD_LOADED:
+		if ResourceLoader.load_threaded_request(path, "PackedScene", true) != OK:
+			_fail("requête de chargement refusée")
+			return
 	set_process(true)
 
 func _process(_delta: float) -> void:
@@ -70,13 +77,26 @@ func _process(_delta: float) -> void:
 			_finish(ResourceLoader.load_threaded_get(_target) as PackedScene)
 		ResourceLoader.THREAD_LOAD_FAILED, ResourceLoader.THREAD_LOAD_INVALID_RESOURCE:
 			set_process(false)
-			push_error("SceneRouter: échec du chargement " + _target)
-			is_loading = false
-			_fade_out()
+			_fail("échec du chargement (statut %d)" % status)
+
+## Échec : message visible, état remis à zéro, la scène courante reste utilisable (nouvel essai possible).
+func _fail(reason: String) -> void:
+	last_error = reason
+	push_error("SceneRouter: %s %s" % [reason, _target])
+	is_loading = false
+	load_failed.emit(_target, reason)
+	_fade_out()
 
 func _finish(packed: PackedScene) -> void:
+	if packed == null:
+		_fail("scène chargée invalide")
+		return
 	get_tree().paused = false
-	get_tree().change_scene_to_packed(packed)
+	var err := get_tree().change_scene_to_packed(packed)
+	if err != OK:
+		_fail("changement de scène refusé (%s)" % error_string(err))
+		return
+	print("SceneRouter: %s chargé en %d ms" % [_target.get_file(), Time.get_ticks_msec() - _started_ms])
 	await get_tree().process_frame
 	await get_tree().process_frame
 	is_loading = false

@@ -121,8 +121,9 @@ func _physics_process(delta: float) -> void:
 	var want_dodge: bool = intent.dodge
 	intent.dodge = false
 	# L'esquive interrompt la garde et la fin d'une attaque (fenêtre d'annulation).
-	if want_dodge and combat and mode in [Mode.BLOCK, Mode.ATTACK] and on_floor:
-		if mode == Mode.BLOCK or combat.t >= float(combat.def.get("cancel", 9.0)) or combat._recovering:
+	if want_dodge and combat and mode in [Mode.BLOCK, Mode.ATTACK, Mode.HURT] and on_floor:
+		if mode == Mode.BLOCK or (mode == Mode.HURT and combat.hurt_elapsed >= CombatBody.HURT_ESCAPE and not combatant.dead) \
+				or (mode == Mode.ATTACK and (combat.t >= float(combat.def.get("cancel", 9.0)) or combat._recovering)):
 			combat.interrupt()
 	match mode:
 		Mode.DODGE:

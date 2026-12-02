@@ -5,7 +5,7 @@
  "per_level": {"max_health": 14, "max_stamina": 7, "max_mana": 8, "power": 1.5, "defense": 1.0},
  "base": {"power": 0, "defense": 0},
  "inventory_slots": 40,
- "death": {"coin_loss_ratio": 0.1, "coin_loss_max": 200, "respawn_health": 0.6, "invulnerable_s": 3.0},
+ "death": {"coin_loss_ratio": 0.1, "coin_loss_max": 200, "respawn_health": 1.0, "invulnerable_s": 3.0},
  "sell_ratio": 0.4,
  "rarity_colors": {"common": "#c9c4b8", "uncommon": "#6fbf6a", "rare": "#4f8fd8", "epic": "#a46ae0", "legendary": "#e59a3c"},
  "rarity_names": {"common": "Commun", "uncommon": "Peu commun", "rare": "Rare", "epic": "Épique", "legendary": "Légendaire"}

@@ -166,5 +166,9 @@ func _replace(category: StringName, path: String) -> void:
 		mi.skeleton = NodePath("..")
 		mi.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
 		mi.layers = 1 | CHARACTER_LAYER   # lumière d'appoint des personnages (couche 2 seulement)
+		# Niveaux de détail : cheveux et barbe disparaissent au-delà de 26 m (invisibles à
+		# cette distance), le personnage entier au-delà de 95 m.
+		mi.visibility_range_end = 26.0 if category in [&"hair", &"facial"] else 95.0
+		mi.visibility_range_end_margin = 2.0
 		_parts[category].append(mi)
 	src.free()

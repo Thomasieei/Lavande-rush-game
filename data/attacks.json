@@ -399,8 +399,8 @@
   ],
   "stamina": 0,
   "arc": 140,
-  "poise": 30,
-  "reaction": "heavy",
+  "poise": 16,
+  "reaction": "light",
   "rate": 0.8,
   "telegraph": 0.6
  },

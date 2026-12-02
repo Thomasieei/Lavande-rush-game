@@ -53,9 +53,9 @@
   "id": "bourg_reference:crypte:gardien",
   "kind": "boss_spawn",
   "p": [
-   7.0,
+   8.0,
    -1.95,
-   58.0
+   54.5
   ],
   "zone": "dungeon"
  },
