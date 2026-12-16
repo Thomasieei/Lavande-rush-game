@@ -1,0 +1,49 @@
+name: Humanoid animation lab
+on:
+  push:
+    branches: [animation-lab-humanoides]
+    paths:
+      - '.github/workflows/animation-lab-humanoides.yml'
+      - 'tools/animation_lab_retarget.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            assets/animations
+            quarantine/characters/universal_base
+            quarantine/equipment/outfits
+            quarantine/animations/kinemiq
+      - uses: actions/checkout@v4
+        with:
+          repository: Thomasieei/Valdbrume-
+          path: valdbrume-source
+          sparse-checkout: vendor/quaternius/animations
+          persist-credentials: false
+      - name: Transfer animations and preserve original textures
+        run: |
+          python3 -m py_compile tools/animation_lab_retarget.py
+          python3 tools/animation_lab_retarget.py --lavande . --valdbrume valdbrume-source --out animation-output
+      - name: Include source licenses
+        if: always()
+        run: |
+          mkdir -p animation-output/licenses
+          cp 'quarantine/characters/universal_base/License_Standard.txt' animation-output/licenses/base.txt
+          cp 'quarantine/equipment/outfits/License_Standard.txt' animation-output/licenses/outfits.txt
+          cp 'assets/animations/ual1/Universal Animation Library[Standard]/License.txt' animation-output/licenses/ual1.txt
+          cp 'assets/animations/ual2/Universal Animation Library 2[Standard]/License.txt' animation-output/licenses/ual2.txt
+          cp 'valdbrume-source/vendor/quaternius/animations/License.txt' animation-output/licenses/valdbrume.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: humanoid-animation-lab
+          path: animation-output/
+          if-no-files-found: error
+          retention-days: 7
