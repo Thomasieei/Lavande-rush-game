@@ -26,7 +26,12 @@ jobs:
           path: animated
       - run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq blender ffmpeg xvfb libgl1-mesa-dri
+          sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri libxkbcommon0 libxi6 libxxf86vm1
+          curl --fail --location --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender-official
+          tar -xf /tmp/blender.tar.xz --strip-components=1 -C /tmp/blender-official
+          /tmp/blender-official/blender -b --python-expr 'import numpy; print(numpy.__version__)' --python-exit-code 1
+          echo /tmp/blender-official >> "$GITHUB_PATH"
       - run: |
           mkdir -p output
           xvfb-run -a blender -b --python-exit-code 1 --python tools/cinema_demo_5min.py -- . animated 0 "$PWD/output/preview.mp4" preview
@@ -62,7 +67,12 @@ jobs:
           path: animated
       - run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq blender ffmpeg xvfb libgl1-mesa-dri
+          sudo apt-get install -y -qq ffmpeg xvfb libgl1-mesa-dri libxkbcommon0 libxi6 libxxf86vm1
+          curl --fail --location --retry 3 https://download.blender.org/release/Blender4.3/blender-4.3.2-linux-x64.tar.xz -o /tmp/blender.tar.xz
+          mkdir -p /tmp/blender-official
+          tar -xf /tmp/blender.tar.xz --strip-components=1 -C /tmp/blender-official
+          /tmp/blender-official/blender -b --python-expr 'import numpy; print(numpy.__version__)' --python-exit-code 1
+          echo /tmp/blender-official >> "$GITHUB_PATH"
       - run: |
           mkdir -p output
           xvfb-run -a blender -b --python-exit-code 1 --python tools/cinema_demo_5min.py -- . animated ${{ matrix.shot }} "$PWD/output/shot.mp4"
