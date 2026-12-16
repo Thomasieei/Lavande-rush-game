@@ -1,0 +1,97 @@
+name: Cinema demo 5 minutes
+on:
+  push:
+    branches: [cinema-demo-5min]
+    paths: ['.github/workflows/cinema-demo-5min.yml', 'tools/cinema_demo_5min.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            assets/nature
+            assets/props
+            assets/architecture
+      - uses: actions/download-artifact@v4
+        with:
+          name: humanoid-animation-lab
+          run-id: 49847822129
+          github-token: ${{ github.token }}
+          path: animated
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq blender ffmpeg xvfb libgl1-mesa-dri
+      - run: |
+          mkdir -p output
+          xvfb-run -a blender -b --python-exit-code 1 --python tools/cinema_demo_5min.py -- . animated 0 "$PWD/output/preview.mp4" preview
+          f=$(find output -type f -name '*.mp4' -print -quit)
+          test -n "$f"
+          ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames -of json "$f"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cinema-preview
+          path: output/
+  scenes:
+    needs: preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        shot: [0,1,2,3,4,5,6,7,8,9]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            assets/nature
+            assets/props
+            assets/architecture
+      - uses: actions/download-artifact@v4
+        with:
+          name: humanoid-animation-lab
+          run-id: 49847822129
+          github-token: ${{ github.token }}
+          path: animated
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq blender ffmpeg xvfb libgl1-mesa-dri
+      - run: |
+          mkdir -p output
+          xvfb-run -a blender -b --python-exit-code 1 --python tools/cinema_demo_5min.py -- . animated ${{ matrix.shot }} "$PWD/output/shot.mp4"
+          f=$(find output -type f -name '*.mp4' -print -quit)
+          test -n "$f"
+          ffmpeg -v error -y -i "$f" -an -c:v libx264 -pix_fmt yuv420p -r 24 -movflags +faststart "scene-${{ matrix.shot }}.mp4"
+          python3 -c 'import json,subprocess,sys; j=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_format","-of","json",sys.argv[1]])); assert abs(float(j["format"]["duration"])-30)<0.15' "scene-${{ matrix.shot }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cinema-shot-${{ matrix.shot }}
+          path: scene-${{ matrix.shot }}.mp4
+          retention-days: 7
+  assemble:
+    needs: scenes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cinema-shot-*
+          merge-multiple: true
+          path: scenes
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          for i in $(seq 0 9); do test -f "scenes/scene-$i.mp4"; echo "file 'scenes/scene-$i.mp4'" >> concat.txt; done
+          ffmpeg -v error -f concat -safe 0 -i concat.txt -c copy -movflags +faststart Quaternius_Demo_5min.mp4
+          python3 -c 'import json,subprocess; j=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_format","-of","json","Quaternius_Demo_5min.mp4"])); print(j["format"]["duration"]); assert abs(float(j["format"]["duration"])-300)<0.2'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Quaternius-Demo-5min-MP4
+          path: Quaternius_Demo_5min.mp4
+          retention-days: 7
