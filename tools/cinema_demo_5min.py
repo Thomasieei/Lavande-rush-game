@@ -9,11 +9,12 @@ scene=bpy.context.scene
 scene.render.engine="BLENDER_WORKBENCH"
 scene.render.resolution_x=960; scene.render.resolution_y=540; scene.render.resolution_percentage=100
 scene.render.fps=24; scene.frame_start=1; scene.frame_end=48 if preview else 720
-scene.render.image_settings.file_format="FFMPEG"
-scene.render.ffmpeg.format="MPEG4"; scene.render.ffmpeg.codec="H264"; scene.render.ffmpeg.constant_rate_factor="MEDIUM"
-scene.render.filepath=output
+scene.render.image_settings.file_format="PNG"
+import tempfile, subprocess
+frames=tempfile.TemporaryDirectory(prefix="cinema_frames_")
+scene.render.filepath=frames.name+"/frame_"
 sh=scene.display.shading
-sh.light="STUDIO"; sh.studio_light="paint.sl"; sh.color_type="TEXTURE"; sh.show_shadows=True
+sh.light="STUDIO"; sh.color_type="TEXTURE"; sh.show_shadows=True
 sh.show_cavity=True; sh.cavity_type="BOTH"; sh.curvature_ridge_factor=1.1; sh.curvature_valley_factor=0.9
 sh.show_specular_highlight=True; sh.background_type="WORLD"
 scene.world.color=(0.20,0.27,0.38)
@@ -147,3 +148,5 @@ for f,loc in [(1,(4.8,-7,3.2)),(240,(3.4,-5.8,2.7)),(241,(-3.9,-6.5,2.8)),(480,(
     cam.keyframe_insert(data_path="location",frame=f);cam.keyframe_insert(data_path="rotation_euler",frame=f)
 scene.frame_set(1)
 bpy.ops.render.render(animation=True)
+subprocess.run(["ffmpeg","-v","error","-y","-framerate","24","-start_number","1","-i",frames.name+"/frame_%04d.png","-c:v","libx264","-pix_fmt","yuv420p","-movflags","+faststart",output],check=True)
+frames.cleanup()
